@@ -2358,5 +2358,1212 @@
 ]
 }
 ]
+},
+{
+"weekId": "2026-W49",
+"b2": [
+{
+"id": "b2-1",
+"level": "B2",
+"kind": "news",
+"title": "Leatherbacks Head South for Cooler Shores",
+"zh": "革龜南移尋找涼爽海岸",
+"source": {
+"name": "ScienceDaily：Facing extinction, the world's largest sea turtle is making a surprising move",
+"url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm"
+},
+"note": "學習用短文，依參考資料改寫成 B2 程度，延伸閱讀請看來源連結。",
+"paras": [
+"Eastern Pacific leatherbacks, the largest sea turtles on Earth, have declined by more than 90 percent since the 1980s, and some experts warn that they could disappear within 60 years. Traditionally, they have nested in Mexico and Costa Rica.",
+"During the 2025-2026 season, however, researchers recorded an unusual number of nests on beaches in Ecuador, over 1,000 miles away. After examining more than 45 years of records, they found that nesting there increased during La Niña years, when the sea is cooler.",
+"This suggests that the turtles may be adapting to warming oceans by searching for cooler coasts. Encouragingly, hatching success in Ecuador was similar to that at the older sites.",
+"Still, the turtles face serious threats, including fishing gear, plastic pollution and the loss of nesting beaches. Researchers argue that local communities should play a central role in protecting them."
+],
+"glossary": {
+"decline": {
+"pos": "v.",
+"ipa": "/dɪˈklaɪn/",
+"zh": "減少；衰退",
+"def": "to become smaller in number or amount",
+"ex": "Sales declined last year.",
+"g": "have declined by more than 90 percent：by 表示減少的幅度。"
+},
+"traditionally": {
+"pos": "adv.",
+"ipa": "/trəˈdɪʃənəli/",
+"zh": "傳統上；向來",
+"def": "in the way that has existed for a long time",
+"ex": "Traditionally, people eat dumplings at this festival.",
+"g": "放在句首修飾整句，後面加逗號。"
+},
+"unusual": {
+"pos": "adj.",
+"ipa": "/ʌnˈjuːʒuəl/",
+"zh": "不尋常的",
+"def": "different from what is normal or expected",
+"ex": "It's unusual for him to be late.",
+"g": "an unusual number of nests：un- 字首表示否定，母音開頭用 an。"
+},
+"examine": {
+"pos": "v.",
+"ipa": "/ɪɡˈzæmɪn/",
+"zh": "仔細檢查；研究",
+"def": "to look at something carefully to learn about it",
+"ex": "The doctor examined my knee.",
+"g": "After examining…：介系詞 after 後接 V-ing。"
+},
+"adapt": {
+"pos": "v.",
+"ipa": "/əˈdæpt/",
+"zh": "適應",
+"def": "to change your behavior to deal with a new situation",
+"ex": "Children adapt quickly to new schools.",
+"g": "adapting to warming oceans：adapt to 的 to 是介系詞，後接名詞。"
+},
+"encouragingly": {
+"pos": "adv.",
+"ipa": "/ɪnˈkɜːrɪdʒɪŋli/",
+"zh": "令人鼓舞的是",
+"def": "in a way that gives hope",
+"ex": "Encouragingly, more students joined this year.",
+"g": "句首副詞表達作者的態度：這是好消息。"
+},
+"threat": {
+"pos": "n.",
+"ipa": "/θret/",
+"zh": "威脅",
+"def": "something that may cause harm or danger",
+"ex": "Pollution is a threat to wildlife.",
+"g": "face serious threats：face 當動詞，表示「面臨」。"
+},
+"pollution": {
+"pos": "n.",
+"ipa": "/pəˈluːʃən/",
+"zh": "汙染",
+"def": "damage to air, water or land caused by harmful substances",
+"ex": "Air pollution is bad in big cities.",
+"g": "plastic pollution：plastic 修飾 pollution，表示汙染的種類。"
+}
+},
+"grammar": [
+{
+"pt": "could 表可能性",
+"zh": "could + 原形動詞表示未來可能發生的事。",
+"ex": "could disappear within 60 years"
+},
+{
+"pt": "關係副詞 when",
+"zh": "補充說明是什麼樣的年份。",
+"ex": "when the sea is cooler"
+},
+{
+"pt": "may be + V-ing",
+"zh": "推測某事正在發生。",
+"ex": "may be adapting to warming oceans"
+},
+{
+"pt": "including + 名詞",
+"zh": "列舉例子，表示「包括…」。",
+"ex": "including fishing gear"
+}
+],
+"questions": [
+{
+"q": "What did the long-term records from Ecuador show?",
+"opts": [
+"Nesting stopped after the 1980s.",
+"Nesting increased in cooler La Niña years.",
+"Turtles avoided Ecuador completely."
+],
+"a": 1
+},
+{
+"q": "How did hatching success in Ecuador compare with the older sites?",
+"opts": [
+"It was similar.",
+"It was much lower.",
+"It could not be measured."
+],
+"a": 0
+},
+{
+"q": "Who do researchers think should play a central role in protecting the turtles?",
+"opts": [
+"Tourists",
+"Fishing companies",
+"Local communities"
+],
+"a": 2
+}
+],
+"keySentences": [
+{
+"s": "Traditionally, they have nested in Mexico and Costa Rica.",
+"target": "Traditionally"
+},
+{
+"s": "Encouragingly, hatching success in Ecuador was similar to that at the older sites.",
+"target": "Encouragingly"
+}
+],
+"targetWords": [
+"decline",
+"traditionally",
+"unusual"
+]
+},
+{
+"id": "b2-2",
+"level": "B2",
+"kind": "news",
+"title": "Timing Matters in Children's Screen Use",
+"zh": "兒童使用螢幕，時機很重要",
+"source": {
+"name": "ScienceDaily：Scientists identify two ages when children may be most vulnerable to screen time",
+"url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm"
+},
+"note": "學習用短文，依參考資料改寫成 B2 程度，延伸閱讀請看來源連結。",
+"paras": [
+"Most advice about children's screen use focuses on how many hours they spend in front of a device. A new study from France's Inserm and the National University of Singapore suggests that the timing of that exposure may be just as important.",
+"Researchers analyzed data from 502 children who were followed for several years. Those who had more screen time at age 1 and around age 6, when formal schooling usually begins, tended to have lower academic achievement and poorer working memory later on.",
+"Interestingly, screen use at ages 2 and 3 showed no significant link. The authors believe screens may replace activities that build key skills, such as conversations with caregivers and imaginative play.",
+"Although the study cannot prove cause and effect, the researchers conclude that less is better and that healthy habits should start early, with extra attention when children begin school."
+],
+"glossary": {
+"timing": {
+"pos": "n.",
+"ipa": "/ˈtaɪmɪŋ/",
+"zh": "時機",
+"def": "the time when something happens or is done",
+"ex": "The timing of the meeting was perfect.",
+"g": "the timing of that exposure：of 說明是什麼的時機。"
+},
+"exposure": {
+"pos": "n.",
+"ipa": "/ɪkˈspoʊʒər/",
+"zh": "接觸；暴露",
+"def": "the state of being in contact with something",
+"ex": "Too much sun exposure is bad for your skin.",
+"g": "exposure 是 expose 的名詞，這裡指接觸螢幕的程度。"
+},
+"analyze": {
+"pos": "v.",
+"ipa": "/ˈænəlaɪz/",
+"zh": "分析",
+"def": "to study something in detail to understand it",
+"ex": "We analyzed the test results.",
+"g": "analyzed data from 502 children：from 說明資料來源。"
+},
+"formal": {
+"pos": "adj.",
+"ipa": "/ˈfɔːrməl/",
+"zh": "正式的",
+"def": "official and following accepted rules",
+"ex": "He has no formal training in art.",
+"g": "formal schooling 指正式的學校教育（上小學）。"
+},
+"achievement": {
+"pos": "n.",
+"ipa": "/əˈtʃiːvmənt/",
+"zh": "成就；成績",
+"def": "something good that you succeed in doing",
+"ex": "Winning the prize was a great achievement.",
+"g": "academic achievement 是「學業成績」的常見說法。"
+},
+"significant": {
+"pos": "adj.",
+"ipa": "/sɪɡˈnɪfɪkənt/",
+"zh": "顯著的；重要的",
+"def": "large or important enough to have an effect",
+"ex": "There was a significant change in prices.",
+"g": "no significant link：研究中常用，表示「沒有明顯關聯」。"
+},
+"caregiver": {
+"pos": "n.",
+"ipa": "/ˈkerˌɡɪvər/",
+"zh": "照顧者",
+"def": "a person who looks after a child or a sick person",
+"ex": "Grandparents are often caregivers.",
+"g": "conversations with caregivers：with 表示對象。"
+},
+"imaginative": {
+"pos": "adj.",
+"ipa": "/ɪˈmædʒɪnətɪv/",
+"zh": "富有想像力的",
+"def": "using new and creative ideas",
+"ex": "Kids enjoy imaginative games.",
+"g": "imaginative play 指假扮、想像的遊戲。"
+}
+},
+"grammar": [
+{
+"pt": "just as + 形容詞",
+"zh": "as…as 比較，表示「一樣…」，後面省略比較對象。",
+"ex": "may be just as important"
+},
+{
+"pt": "關係副詞 when",
+"zh": "補充說明 age 6 是什麼時候。",
+"ex": "when formal schooling usually begins"
+},
+{
+"pt": "tend to + 原形動詞",
+"zh": "表示「往往、傾向於」。",
+"ex": "tended to have lower academic achievement"
+},
+{
+"pt": "Although 讓步子句",
+"zh": "「雖然…，但是…」，主要子句不再加 but。",
+"ex": "Although the study cannot prove cause and effect"
+}
+],
+"questions": [
+{
+"q": "What is the main idea of the study?",
+"opts": [
+"Screens are harmless for all children.",
+"When children use screens may matter as much as how long.",
+"Older children need more screen time."
+],
+"a": 1
+},
+{
+"q": "What did researchers find about ages 2 and 3?",
+"opts": [
+"The link was the strongest.",
+"Those ages were not studied.",
+"There was no significant link."
+],
+"a": 2
+},
+{
+"q": "According to the authors, why might screens affect learning?",
+"opts": [
+"They may replace conversations and play.",
+"They damage children's eyes.",
+"They make children sleep too much."
+],
+"a": 0
+}
+],
+"keySentences": [
+{
+"s": "Interestingly, screen use at ages 2 and 3 showed no significant link.",
+"target": "significant"
+},
+{
+"s": "Researchers analyzed data from 502 children who were followed for several years.",
+"target": "analyzed"
+}
+],
+"targetWords": [
+"timing",
+"exposure",
+"analyze"
+]
+},
+{
+"id": "b2-3",
+"level": "B2",
+"kind": "news",
+"title": "NTU Chips Bring Generative AI to Devices",
+"zh": "台大晶片讓生成式 AI 在裝置上執行",
+"source": {
+"name": "Focus Taiwan：NTU team develops energy-efficient chips for on-device generative AI",
+"url": "https://focustaiwan.tw/sci-tech/202611250014"
+},
+"note": "學習用短文，依參考資料改寫成 B2 程度，延伸閱讀請看來源連結。",
+"paras": [
+"Researchers at National Taiwan University have developed two generations of energy-efficient chips that allow generative AI to run directly on devices instead of relying on distant data centers, Taiwan's National Science and Technology Council announced on November 25.",
+"The team, led by professor Yang Chia-hsiang, designed processors that cut unnecessary calculations. The council compared this to reading a long article by first picking out its keywords and main points rather than treating every word equally.",
+"Running AI on smartphones, robots or unmanned vehicles has clear advantages. Responses can be faster, personal data can stay on the device, and the system keeps working even when connections are unreliable.",
+"Building on this progress, the team produced a third chip in October 2026 using a more advanced 16-nanometer process. It aims to ease memory bottlenecks during AI tasks."
+],
+"glossary": {
+"efficient": {
+"pos": "adj.",
+"ipa": "/ɪˈfɪʃənt/",
+"zh": "有效率的",
+"def": "working well without wasting time or energy",
+"ex": "This car is very fuel-efficient.",
+"g": "energy-efficient：名詞 + efficient 組成複合形容詞，表示「…方面有效率的」。"
+},
+"rely": {
+"pos": "v.",
+"ipa": "/rɪˈlaɪ/",
+"zh": "依賴",
+"def": "to need someone or something in order to work or succeed",
+"ex": "Many people rely on their phones.",
+"g": "instead of relying on…：instead of 後接 V-ing；rely 固定搭配 on。"
+},
+"distant": {
+"pos": "adj.",
+"ipa": "/ˈdɪstənt/",
+"zh": "遙遠的",
+"def": "far away in space or time",
+"ex": "They live in a distant village.",
+"g": "distant data centers：形容詞放名詞前。"
+},
+"unnecessary": {
+"pos": "adj.",
+"ipa": "/ʌnˈnesəseri/",
+"zh": "不必要的",
+"def": "not needed",
+"ex": "Avoid unnecessary spending.",
+"g": "cut unnecessary calculations：un- 表否定。"
+},
+"advantage": {
+"pos": "n.",
+"ipa": "/ədˈvæntɪdʒ/",
+"zh": "優點；好處",
+"def": "something that helps you or makes you more successful",
+"ex": "Speaking two languages is an advantage.",
+"g": "has clear advantages：動名詞片語 Running AI… 當主詞，動詞用單數 has。"
+},
+"unreliable": {
+"pos": "adj.",
+"ipa": "/ˌʌnrɪˈlaɪəbəl/",
+"zh": "不可靠的",
+"def": "not able to be trusted to work well",
+"ex": "The old bus is unreliable.",
+"g": "connections are unreliable：rely → reliable → unreliable 的字形變化。"
+},
+"bottleneck": {
+"pos": "n.",
+"ipa": "/ˈbɑːtəlnek/",
+"zh": "瓶頸",
+"def": "something that slows down a process",
+"ex": "Slow approval is the main bottleneck.",
+"g": "memory bottlenecks：比喻資料像瓶口一樣卡住，流不過去。"
+},
+"ease": {
+"pos": "v.",
+"ipa": "/iːz/",
+"zh": "緩解；減輕",
+"def": "to make something less difficult or serious",
+"ex": "The medicine eased the pain.",
+"g": "aims to ease…：aim to + 原形動詞，表示目標。"
+}
+},
+"grammar": [
+{
+"pt": "instead of + V-ing",
+"zh": "「而不是…」，後面接動名詞。",
+"ex": "instead of relying on distant data centers"
+},
+{
+"pt": "過去分詞片語修飾名詞",
+"zh": "led by… 是省略的關係子句（who was led by）。",
+"ex": "led by professor Yang Chia-hsiang"
+},
+{
+"pt": "rather than + V-ing",
+"zh": "表示對比：「而不是…」。",
+"ex": "rather than treating every word equally"
+},
+{
+"pt": "分詞構句",
+"zh": "Building on… 說明在什麼基礎上，主詞與主要子句相同。",
+"ex": "Building on this progress"
+}
+],
+"questions": [
+{
+"q": "What do the NTU chips mainly make possible?",
+"opts": [
+"Bigger cloud data centers",
+"Running generative AI directly on devices",
+"Cheaper smartphones"
+],
+"a": 1
+},
+{
+"q": "What did the council compare the chips' method to?",
+"opts": [
+"Picking out the keywords of an article first",
+"Reading every word slowly",
+"Writing a summary at the end"
+],
+"a": 0
+},
+{
+"q": "Which advantage is NOT mentioned?",
+"opts": [
+"Faster responses",
+"Keeping data on the device",
+"Lower phone prices"
+],
+"a": 2
+}
+],
+"keySentences": [
+{
+"s": "It aims to ease memory bottlenecks during AI tasks.",
+"target": "bottlenecks"
+},
+{
+"s": "Running AI on smartphones, robots or unmanned vehicles has clear advantages.",
+"target": "advantages"
+}
+],
+"targetWords": [
+"efficient",
+"rely",
+"distant"
+]
+},
+{
+"id": "b2-4",
+"level": "B2",
+"kind": "ted",
+"title": "Rethinking Stress",
+"zh": "重新看待壓力",
+"source": {
+"name": "TED：Kelly McGonigal, How to make stress your friend",
+"url": "https://www.ted.com/talks/kelly_mcgonigal_how_to_make_stress_your_friend"
+},
+"note": "內容主題取自 TED 熱門演講。內文為學習用改寫，不是講者原話，請看原演講了解細節。",
+"paras": [
+"A pounding heart, rapid breathing and a sweaty forehead are familiar signs of stress, which is widely regarded as a threat to public health. In one of TED's most-watched talks, health psychologist Kelly McGonigal challenges this view.",
+"McGonigal admits that she once told people stress would make them ill. However, she describes research suggesting that stress may be harmful mainly for those who believe it is. In other words, our attitude toward stress may matter as much as the stress itself.",
+"Instead of trying to eliminate stress, she encourages listeners to see their body's reaction as a sign that it is preparing them to meet a challenge.",
+"She also highlights a less obvious way of coping: reaching out to others. Connecting with people and supporting them, she argues, can help us become more resilient under pressure."
+],
+"glossary": {
+"pounding": {
+"pos": "adj.",
+"ipa": "/ˈpaʊndɪŋ/",
+"zh": "猛烈跳動的",
+"def": "beating very hard and fast",
+"ex": "I woke up with a pounding headache.",
+"g": "A pounding heart：-ing 形容詞描述正在劇烈跳動的心臟。"
+},
+"regard": {
+"pos": "v.",
+"ipa": "/rɪˈɡɑːrd/",
+"zh": "認為；看待",
+"def": "to think of someone or something in a particular way",
+"ex": "She is regarded as a great writer.",
+"g": "is widely regarded as…：被動語態，as 後接身分或看法。"
+},
+"admit": {
+"pos": "v.",
+"ipa": "/ədˈmɪt/",
+"zh": "承認",
+"def": "to agree that something is true, often unwillingly",
+"ex": "He admitted that he was wrong.",
+"g": "admits that she once told…：admit 後接 that 子句。"
+},
+"eliminate": {
+"pos": "v.",
+"ipa": "/ɪˈlɪmɪneɪt/",
+"zh": "消除",
+"def": "to remove something completely",
+"ex": "We need to eliminate errors.",
+"g": "trying to eliminate stress：try to V 表示「設法…」。"
+},
+"encourage": {
+"pos": "v.",
+"ipa": "/ɪnˈkɜːrɪdʒ/",
+"zh": "鼓勵",
+"def": "to give someone support or advice to do something",
+"ex": "My parents encouraged me to travel.",
+"g": "encourages listeners to see…：encourage + 人 + to V。"
+},
+"obvious": {
+"pos": "adj.",
+"ipa": "/ˈɑːbviəs/",
+"zh": "明顯的",
+"def": "easy to see or understand",
+"ex": "The answer is obvious.",
+"g": "a less obvious way：less + 形容詞，表示「比較不…」。"
+},
+"cope": {
+"pos": "v.",
+"ipa": "/koʊp/",
+"zh": "應付；處理",
+"def": "to deal successfully with a difficult situation",
+"ex": "She coped well with the pressure.",
+"g": "a way of coping：of 後接 V-ing；cope 常搭配 with。"
+},
+"resilient": {
+"pos": "adj.",
+"ipa": "/rɪˈzɪliənt/",
+"zh": "有韌性的；能迅速恢復的",
+"def": "able to recover quickly from difficulties",
+"ex": "Children are often very resilient.",
+"g": "become more resilient under pressure：under pressure 表示「在壓力下」。"
+}
+},
+"grammar": [
+{
+"pt": "被動語態 be regarded as",
+"zh": "「被視為…」，常和 widely 連用。",
+"ex": "is widely regarded as a threat to public health"
+},
+{
+"pt": "現在分詞修飾名詞",
+"zh": "suggesting that… 修飾 research（= which suggests）。",
+"ex": "research suggesting that stress may be harmful"
+},
+{
+"pt": "Instead of + V-ing",
+"zh": "「與其…，不如…」。",
+"ex": "Instead of trying to eliminate stress"
+},
+{
+"pt": "插入語",
+"zh": "she argues 插在句中，說明是誰的觀點。",
+"ex": "Connecting with people and supporting them, she argues,"
+}
+],
+"questions": [
+{
+"q": "What common view does McGonigal challenge?",
+"opts": [
+"That stress is simply harmful",
+"That exercise is healthy",
+"That sleep is important"
+],
+"a": 0
+},
+{
+"q": "According to the research she describes, who may be harmed most by stress?",
+"opts": [
+"People who exercise",
+"People who believe stress is harmful",
+"People who live alone"
+],
+"a": 1
+},
+{
+"q": "Which way of coping does she highlight?",
+"opts": [
+"Avoiding all stress",
+"Working longer hours",
+"Reaching out to others"
+],
+"a": 2
+}
+],
+"keySentences": [
+{
+"s": "McGonigal admits that she once told people stress would make them ill.",
+"target": "admits"
+},
+{
+"s": "She also highlights a less obvious way of coping: reaching out to others.",
+"target": "obvious"
+}
+],
+"targetWords": [
+"pounding",
+"regard",
+"admit"
+]
+}
+],
+"c1": [
+{
+"id": "c1-1",
+"level": "C1",
+"kind": "news",
+"title": "A Giant in Retreat Finds Refuge Farther South",
+"zh": "瀕危巨龜向南尋找避風港",
+"source": {
+"name": "ScienceDaily：Facing extinction, the world's largest sea turtle is making a surprising move",
+"url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm"
+},
+"note": "學習用短文，依參考資料改寫成 C1 程度，延伸閱讀請看來源連結。",
+"paras": [
+"Few marine animals embody the precariousness of life in a warming ocean quite like the eastern Pacific leatherback. Having lost more than 90 percent of its numbers since the 1980s, the subspecies is, by some estimates, on course to vanish within six decades.",
+"Yet during the 2025-2026 nesting season, researchers documented an unprecedented number of nests along Ecuador's coast, more than 1,000 miles from the turtles' customary breeding grounds in Mexico and Costa Rica. Drawing on over 45 years of records, the team found that nesting there tended to rise during La Niña events, when surface waters cool.",
+"Not only were the turtles turning up in greater numbers, but their nests also fared well: egg counts and hatching rates matched those at established sites, and some nests outperformed them. The researchers interpret this as a sign that leatherbacks may be shifting their reproductive behavior in search of cooler conditions.",
+"None of this means the species is out of the woods. Fishing gear, plastic waste, ship strikes and habitat loss remain grave threats. One turtle, nicknamed Bella, was initially led astray by streetlights before nesting on a quieter beach, a vivid reminder that safeguarding these beaches is as vital as studying them."
+],
+"glossary": {
+"precarious": {
+"pos": "adj.",
+"ipa": "/prɪˈkeriəs/",
+"zh": "岌岌可危的",
+"def": "in a dangerous state and likely to get worse",
+"ex": "The company is in a precarious financial position.",
+"g": "文中用名詞 precariousness，指「不穩定、危險的處境」。"
+},
+"unprecedented": {
+"pos": "adj.",
+"ipa": "/ʌnˈpresɪdentɪd/",
+"zh": "前所未有的",
+"def": "never having happened before",
+"ex": "The storm caused unprecedented damage.",
+"g": "an unprecedented number of nests：強調數量創新高。"
+},
+"customary": {
+"pos": "adj.",
+"ipa": "/ˈkʌstəmeri/",
+"zh": "慣常的",
+"def": "usual for a particular person or group",
+"ex": "It is customary to bring a gift.",
+"g": "customary breeding grounds：指海龜一向使用的繁殖地。"
+},
+"fare": {
+"pos": "v.",
+"ipa": "/fer/",
+"zh": "（情況）進展",
+"def": "to succeed or fail in a particular way",
+"ex": "How did you fare in the exam?",
+"g": "their nests also fared well：fare well/badly 表示結果好或壞。"
+},
+"outperform": {
+"pos": "v.",
+"ipa": "/ˌaʊtpərˈfɔːrm/",
+"zh": "表現優於",
+"def": "to do better than someone or something",
+"ex": "Small firms often outperform big ones.",
+"g": "some nests outperformed them：out- 字首表示「勝過」。"
+},
+"out of the woods": {
+"pos": "idiom",
+"ipa": "/aʊt əv ðə wʊdz/",
+"zh": "脫離險境",
+"def": "no longer in danger or difficulty",
+"ex": "The patient is better but not out of the woods yet.",
+"g": "常以否定句出現：not out of the woods，表示危機未解除。"
+},
+"astray": {
+"pos": "adv.",
+"ipa": "/əˈstreɪ/",
+"zh": "迷途；走偏",
+"def": "away from the right direction",
+"ex": "The letter went astray in the post.",
+"g": "led astray by streetlights：lead astray 表示「把…引入歧途」，這裡用被動。"
+},
+"safeguard": {
+"pos": "v.",
+"ipa": "/ˈseɪfɡɑːrd/",
+"zh": "保護；捍衛",
+"def": "to protect something from harm",
+"ex": "Laws safeguard workers' rights.",
+"g": "safeguarding these beaches 動名詞當主詞，動詞用 is。"
+}
+},
+"grammar": [
+{
+"pt": "倒裝句 Not only + 助動詞 + 主詞",
+"zh": "否定副詞放句首時主詞與助動詞倒裝，正式文體常見。",
+"ex": "Not only were the turtles turning up in greater numbers"
+},
+{
+"pt": "完成式分詞構句",
+"zh": "Having + p.p. 表示早於主要子句的動作，說明原因。",
+"ex": "Having lost more than 90 percent of its numbers since the 1980s"
+},
+{
+"pt": "分詞構句表方法",
+"zh": "Drawing on… 表示研究依據，主詞為 the team。",
+"ex": "Drawing on over 45 years of records"
+},
+{
+"pt": "慣用語",
+"zh": "out of the woods：脫離險境。",
+"ex": "out of the woods"
+}
+],
+"questions": [
+{
+"q": "What can be inferred about why nesting in Ecuador rises during La Niña?",
+"opts": [
+"Fishing is banned during La Niña.",
+"Cooler water may suit the turtles better.",
+"Ecuador's beaches become brighter."
+],
+"a": 1
+},
+{
+"q": "Why does the writer mention Bella's story?",
+"opts": [
+"To show that tracking tags harm turtles",
+"To prove that turtles prefer cities",
+"To illustrate how human activity on beaches can disrupt nesting"
+],
+"a": 2
+},
+{
+"q": "Which best describes the writer's overall attitude?",
+"opts": [
+"Cautiously hopeful",
+"Completely pessimistic",
+"Indifferent"
+],
+"a": 0
+}
+],
+"keySentences": [
+{
+"s": "None of this means the species is out of the woods.",
+"target": "out of the woods"
+},
+{
+"s": "Few marine animals embody the precariousness of life in a warming ocean quite like the eastern Pacific leatherback.",
+"target": "precariousness"
+}
+],
+"targetWords": [
+"precarious",
+"unprecedented",
+"customary"
+]
+},
+{
+"id": "c1-2",
+"level": "C1",
+"kind": "news",
+"title": "It's Not Just How Much, but When",
+"zh": "不只是多久，還有什麼時候",
+"source": {
+"name": "ScienceDaily：Scientists identify two ages when children may be most vulnerable to screen time",
+"url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm"
+},
+"note": "學習用短文，依參考資料改寫成 C1 程度，延伸閱讀請看來源連結。",
+"paras": [
+"For years, debates over children's screen use have revolved around a single question: how many hours is too many? A study published in the World Journal of Pediatrics suggests that this framing may be incomplete, and that when children are exposed to screens could matter just as much.",
+"Drawing on data from 502 children in Singapore's GUSTO birth cohort, researchers from Inserm and the National University of Singapore tracked screen habits throughout early childhood. Heavier use at age 1, and again around age 6, when formal schooling kicks in, was associated with weaker academic performance and working memory years later.",
+"Strikingly, the effects were largest in infancy, which the authors describe as a window of heightened sensitivity. Curiously, no significant link emerged at ages 2 and 3, only for the association to resurface once children started school, a pattern the authors did not expect.",
+"The researchers are careful not to claim cause and effect. Their working explanation is that screens crowd out the conversations, play and hands-on exploration on which young minds thrive. A single extra hour may make little difference to one child, they note, but across a whole population, small shifts add up."
+],
+"glossary": {
+"revolve": {
+"pos": "v.",
+"ipa": "/rɪˈvɑːlv/",
+"zh": "圍繞（某主題）",
+"def": "to have something as the main subject",
+"ex": "The film revolves around a family secret.",
+"g": "have revolved around a single question：revolve around 表示討論以某事為中心。"
+},
+"cohort": {
+"pos": "n.",
+"ipa": "/ˈkoʊhɔːrt/",
+"zh": "（研究）世代群體",
+"def": "a group of people studied over a period of time",
+"ex": "The study followed a cohort of 1,000 babies.",
+"g": "birth cohort：同一時期出生、被長期追蹤的一群人。"
+},
+"heighten": {
+"pos": "v.",
+"ipa": "/ˈhaɪtən/",
+"zh": "提高；增強",
+"def": "to make a feeling or effect stronger",
+"ex": "The music heightened the tension.",
+"g": "heightened sensitivity：過去分詞當形容詞，表示「更高的敏感度」。"
+},
+"emerge": {
+"pos": "v.",
+"ipa": "/ɪˈmɜːrdʒ/",
+"zh": "浮現；出現",
+"def": "to become known or noticeable",
+"ex": "New evidence has emerged.",
+"g": "no significant link emerged：emerge 常用於研究結果「出現」。"
+},
+"resurface": {
+"pos": "v.",
+"ipa": "/ˌriːˈsɜːrfɪs/",
+"zh": "再次出現",
+"def": "to appear again after being hidden or absent",
+"ex": "Old problems resurfaced last year.",
+"g": "only for the association to resurface：only to/for…to 表示出乎意料的後續。"
+},
+"crowd out": {
+"pos": "phr. v.",
+"ipa": "/kraʊd aʊt/",
+"zh": "排擠；擠掉",
+"def": "to take the place of something by using up space or time",
+"ex": "Homework can crowd out time for sport.",
+"g": "screens crowd out the conversations：螢幕佔用時間，排擠掉其他活動。"
+},
+"thrive": {
+"pos": "v.",
+"ipa": "/θraɪv/",
+"zh": "茁壯成長",
+"def": "to grow and develop well",
+"ex": "Plants thrive in sunny places.",
+"g": "on which young minds thrive：thrive on 的 on 移到 which 之前。"
+},
+"add up": {
+"pos": "phr. v.",
+"ipa": "/æd ʌp/",
+"zh": "累積起來（變得可觀）",
+"def": "to increase gradually until it becomes large",
+"ex": "Small savings add up over time.",
+"g": "small shifts add up：表示小變化累積後影響變大。"
+}
+},
+"grammar": [
+{
+"pt": "分詞構句",
+"zh": "Drawing on… 說明研究依據。",
+"ex": "Drawing on data from 502 children"
+},
+{
+"pt": "慣用語 kick in",
+"zh": "「開始生效、開始」，口語但常見於新聞。",
+"ex": "when formal schooling kicks in"
+},
+{
+"pt": "only to / only for…to",
+"zh": "表示接著發生出乎意料的結果。",
+"ex": "only for the association to resurface"
+},
+{
+"pt": "介系詞 + which",
+"zh": "把 thrive on 的 on 移到關係代名詞前，較正式。",
+"ex": "on which young minds thrive"
+}
+],
+"questions": [
+{
+"q": "What does the writer imply about earlier debates on screen time?",
+"opts": [
+"They focused too narrowly on total hours.",
+"They ignored the number of hours.",
+"They were based on this study."
+],
+"a": 0
+},
+{
+"q": "Why might the age-6 result be linked to school?",
+"opts": [
+"Six-year-olds no longer watch screens.",
+"Schools ban all screens.",
+"Starting school may be another sensitive period for learning."
+],
+"a": 2
+},
+{
+"q": "What does the final sentence suggest?",
+"opts": [
+"One extra hour has a huge effect on every child.",
+"Small effects on individuals can matter across a population.",
+"Population studies are not useful."
+],
+"a": 1
+}
+],
+"keySentences": [
+{
+"s": "For years, debates over children's screen use have revolved around a single question: how many hours is too many?",
+"target": "revolved"
+},
+{
+"s": "Strikingly, the effects were largest in infancy, which the authors describe as a window of heightened sensitivity.",
+"target": "heightened"
+}
+],
+"targetWords": [
+"revolve",
+"cohort",
+"heighten"
+]
+},
+{
+"id": "c1-3",
+"level": "C1",
+"kind": "news",
+"title": "Thinking Small: Taiwan's Push for On-Device AI",
+"zh": "以小搏大：台灣推動裝置端 AI",
+"source": {
+"name": "Focus Taiwan：NTU team develops energy-efficient chips for on-device generative AI",
+"url": "https://focustaiwan.tw/sci-tech/202611250014"
+},
+"note": "學習用短文，依參考資料改寫成 C1 程度，延伸閱讀請看來源連結。",
+"paras": [
+"Generative AI has, for the most part, lived in the cloud, with every request shuttled off to power-hungry data centers and back. A team at National Taiwan University is betting that this need not be the case. Led by electrical engineering professor Yang Chia-hsiang, the researchers have built two generations of chips designed to run such models directly on devices.",
+"Their guiding idea is simple: do only the calculations that matter and shift as little data as possible. Rather than giving every piece of information equal weight, the chips first single out the key relationships, much as a seasoned reader skims a long article for its keywords before digging into the details.",
+"The payoff could be considerable. Freed from constant reliance on the cloud, smartphones, robots, factory machines and driverless vehicles could respond almost instantly, keep sensitive data on the device and carry on working where networks are patchy. Data transfers, after all, cost not only time but energy.",
+"The first-generation chip was reportedly the first learning processor able to speed up both the training and the use of Transformer models. A third chip, made in October 2026 with a 16-nanometer process, now targets memory bottlenecks, as part of a national program that aims to build on Taiwan's strength in semiconductors."
+],
+"glossary": {
+"shuttle": {
+"pos": "v.",
+"ipa": "/ˈʃʌtəl/",
+"zh": "來回運送",
+"def": "to move people or things regularly between two places",
+"ex": "Buses shuttle guests to the hotel.",
+"g": "every request shuttled off…：with + 受詞 + p.p. 的附帶狀況，表示請求被送出去。"
+},
+"bet": {
+"pos": "v.",
+"ipa": "/bet/",
+"zh": "押注；確信",
+"def": "to feel sure that something will happen",
+"ex": "I bet it will rain tomorrow.",
+"g": "is betting that…：比喻團隊把賭注押在某個看法上。"
+},
+"single out": {
+"pos": "phr. v.",
+"ipa": "/ˈsɪŋɡəl aʊt/",
+"zh": "挑出",
+"def": "to choose one thing from a group for special attention",
+"ex": "The teacher singled out her essay for praise.",
+"g": "single out the key relationships：受詞放在 out 後面。"
+},
+"seasoned": {
+"pos": "adj.",
+"ipa": "/ˈsiːzənd/",
+"zh": "經驗豐富的",
+"def": "having a lot of experience",
+"ex": "She is a seasoned traveler.",
+"g": "a seasoned reader：本義是「調味過的」，引申為「老練的」。"
+},
+"skim": {
+"pos": "v.",
+"ipa": "/skɪm/",
+"zh": "略讀；瀏覽",
+"def": "to read something quickly to get the main ideas",
+"ex": "I skimmed the report before the meeting.",
+"g": "skims a long article for its keywords：skim A for B 表示快速瀏覽 A 找 B。"
+},
+"payoff": {
+"pos": "n.",
+"ipa": "/ˈpeɪɔːf/",
+"zh": "回報；好處",
+"def": "an advantage or reward from an action",
+"ex": "The payoff for hard work is success.",
+"g": "The payoff could be considerable：could 表示可能性，語氣保留。"
+},
+"patchy": {
+"pos": "adj.",
+"ipa": "/ˈpætʃi/",
+"zh": "斷斷續續的；不完整的",
+"def": "existing only in some areas or at some times",
+"ex": "Mobile coverage is patchy in the mountains.",
+"g": "where networks are patchy：where 子句說明情境。"
+},
+"reliance": {
+"pos": "n.",
+"ipa": "/rɪˈlaɪəns/",
+"zh": "依賴",
+"def": "the state of needing someone or something",
+"ex": "Our reliance on oil is a problem.",
+"g": "Freed from constant reliance on the cloud：reliance 搭配介系詞 on。"
+}
+},
+"grammar": [
+{
+"pt": "過去分詞構句",
+"zh": "Led by… 放句首，說明研究團隊的領導者。",
+"ex": "Led by electrical engineering professor Yang Chia-hsiang"
+},
+{
+"pt": "need not + 原形動詞",
+"zh": "正式用法：「不一定要…」。",
+"ex": "this need not be the case"
+},
+{
+"pt": "過去分詞構句表條件",
+"zh": "Freed from… 表示「一旦擺脫…」。",
+"ex": "Freed from constant reliance on the cloud"
+},
+{
+"pt": "not only A but B",
+"zh": "對稱結構強調兩項代價。",
+"ex": "not only time but energy"
+}
+],
+"questions": [
+{
+"q": "What can be inferred about cloud-based AI from the first paragraph?",
+"opts": [
+"Sending data back and forth uses a lot of power.",
+"It is always faster than on-device AI.",
+"It is no longer used in Taiwan."
+],
+"a": 0
+},
+{
+"q": "What does the comparison with a seasoned reader suggest about the chips?",
+"opts": [
+"They read articles for users.",
+"They focus on the most important data instead of treating all data equally.",
+"They delete most of their data."
+],
+"a": 1
+},
+{
+"q": "Why does the writer mention the national program?",
+"opts": [
+"To show that the project has lost funding",
+"To argue that the cloud is unnecessary",
+"To place the work within a wider effort to build on Taiwan's chip strength"
+],
+"a": 2
+}
+],
+"keySentences": [
+{
+"s": "The payoff could be considerable.",
+"target": "payoff"
+},
+{
+"s": "A team at National Taiwan University is betting that this need not be the case.",
+"target": "betting"
+}
+],
+"targetWords": [
+"shuttle",
+"bet",
+"single out"
+]
+},
+{
+"id": "c1-4",
+"level": "C1",
+"kind": "ted",
+"title": "Making Peace with Pressure",
+"zh": "與壓力和平共處",
+"source": {
+"name": "TED：Kelly McGonigal, How to make stress your friend",
+"url": "https://www.ted.com/talks/kelly_mcgonigal_how_to_make_stress_your_friend"
+},
+"note": "內容主題取自 TED 熱門演講。內文為學習用改寫，不是講者原話，請看原演講了解細節。",
+"paras": [
+"Few things have been cast as villains of modern life quite as consistently as stress. We are routinely told that it raises our risk of illness, and health psychologist Kelly McGonigal, by her own admission, used to spread that very message.",
+"In her widely viewed TED talk, however, she turns the conventional wisdom on its head. Pointing to research on how people think about stress, she suggests that its harm may hinge largely on our beliefs: stress appears to be most damaging to those convinced that it is.",
+"Seen in this light, a racing heart and quickened breath need not signal that something is wrong. Far from being a malfunction, the response may be preparing us to perform. McGonigal invites us to reinterpret these sensations as the body gearing up to cope with whatever lies ahead.",
+"Equally striking is her claim that stress has a social side. Rather than retreating into ourselves when under pressure, she argues, we would do well to reach out, since seeking and offering support appears to make us more resilient. Stress, in her account, is less an enemy to be defeated than a signal to be understood."
+],
+"glossary": {
+"villain": {
+"pos": "n.",
+"ipa": "/ˈvɪlən/",
+"zh": "壞人；罪魁禍首",
+"def": "a person or thing blamed for causing problems",
+"ex": "Sugar is often seen as the villain in our diet.",
+"g": "be cast as villains：cast 原指選角，這裡比喻「被塑造成壞人」。"
+},
+"admission": {
+"pos": "n.",
+"ipa": "/ədˈmɪʃən/",
+"zh": "承認",
+"def": "a statement that something bad is true",
+"ex": "By his own admission, he was not ready.",
+"g": "by her own admission：慣用片語，「她自己也承認」。"
+},
+"conventional": {
+"pos": "adj.",
+"ipa": "/kənˈvenʃənəl/",
+"zh": "傳統的；一般認為的",
+"def": "following what most people do or believe",
+"ex": "Conventional wisdom says you should save money.",
+"g": "conventional wisdom：大眾普遍接受的看法。"
+},
+"hinge": {
+"pos": "v.",
+"ipa": "/hɪndʒ/",
+"zh": "取決於",
+"def": "to depend completely on something",
+"ex": "Everything hinges on the final vote.",
+"g": "hinge largely on our beliefs：hinge on 中間可插入副詞 largely。"
+},
+"malfunction": {
+"pos": "n.",
+"ipa": "/ˌmælˈfʌŋkʃən/",
+"zh": "故障；失常",
+"def": "a failure to work correctly",
+"ex": "A computer malfunction delayed the flight.",
+"g": "Far from being a malfunction：far from + V-ing 表示「根本不是…」。"
+},
+"reinterpret": {
+"pos": "v.",
+"ipa": "/ˌriːɪnˈtɜːrprɪt/",
+"zh": "重新詮釋",
+"def": "to understand something in a new or different way",
+"ex": "Historians reinterpret the past.",
+"g": "reinterpret A as B：把 A 重新理解為 B。"
+},
+"retreat": {
+"pos": "v.",
+"ipa": "/rɪˈtriːt/",
+"zh": "退縮；撤退",
+"def": "to move away from people or a difficult situation",
+"ex": "He retreated to his room after the argument.",
+"g": "Rather than retreating into ourselves：retreat into oneself 指封閉自己。"
+},
+"resilient": {
+"pos": "adj.",
+"ipa": "/rɪˈzɪliənt/",
+"zh": "有韌性的",
+"def": "able to recover quickly from difficulties",
+"ex": "The local economy proved resilient.",
+"g": "make us more resilient：make + 受詞 + 形容詞比較級。"
+}
+},
+"grammar": [
+{
+"pt": "慣用語 turn…on its head",
+"zh": "把原本的看法完全顛倒。",
+"ex": "turns the conventional wisdom on its head"
+},
+{
+"pt": "過去分詞構句",
+"zh": "Seen in this light 表示「從這個角度看」。",
+"ex": "Seen in this light"
+},
+{
+"pt": "補語倒裝",
+"zh": "形容詞片語 Equally striking 放句首，主詞 her claim 放後面。",
+"ex": "Equally striking is her claim"
+},
+{
+"pt": "less A than B",
+"zh": "「與其說是 A，不如說是 B」。",
+"ex": "is less an enemy to be defeated than a signal to be understood"
+}
+],
+"questions": [
+{
+"q": "What can be inferred about McGonigal's earlier view of stress?",
+"opts": [
+"She once saw stress mainly as harmful.",
+"She never studied stress.",
+"She always believed stress was useful."
+],
+"a": 0
+},
+{
+"q": "Based on the talk's argument, why might two people react differently to the same stress?",
+"opts": [
+"One of them exercises more.",
+"Their beliefs about stress differ.",
+"One of them has a faster heart."
+],
+"a": 1
+},
+{
+"q": "What does the writer imply by calling stress \"a signal to be understood\"?",
+"opts": [
+"Stress should simply be ignored.",
+"Stress can only be defeated by medicine.",
+"Stress may carry useful information rather than being purely harmful."
+],
+"a": 2
+}
+],
+"keySentences": [
+{
+"s": "Far from being a malfunction, the response may be preparing us to perform.",
+"target": "malfunction"
+},
+{
+"s": "Few things have been cast as villains of modern life quite as consistently as stress.",
+"target": "villains"
+}
+],
+"targetWords": [
+"villain",
+"admission",
+"conventional"
+]
+}
+]
 }
 ]
