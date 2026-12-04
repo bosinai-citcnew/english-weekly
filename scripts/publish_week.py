@@ -1,7 +1,7 @@
-"""每週 Claude 更新時事文章用：讀 /home/claude/raw.py（ARTICLES 與 LEVELS），檢查後寫入
+"""每週 Claude 更新時事文章用：讀 raw.py（ARTICLES 與 LEVELS），檢查後寫入
 week.json、archive/<週次>.json，並把 B2、C1 文章加進 bank_levels.json（讓題庫越來越多）。
 
-用法（在儲存庫根目錄）：python3 scripts/publish_week.py [raw.py 所在資料夾，預設 /home/claude]
+用法（在儲存庫根目錄）：python3 scripts/publish_week.py [raw.py 所在資料夾，預設 ./raw，可用 $RAW_DIR 指定]
 """
 import datetime as dt
 import json
@@ -10,7 +10,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
-sys.path.insert(0, sys.argv[1] if len(sys.argv) > 1 else "/home/claude")
+sys.path.insert(0, sys.argv[1] if len(sys.argv) > 1 else os.environ.get("RAW_DIR", os.path.join(ROOT, "raw")))
 import update_week as u  # noqa: E402
 import raw  # noqa: E402
 
