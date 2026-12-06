@@ -1,0 +1,1808 @@
+{
+ "weekId": "2026-W50",
+ "range": "12/07 - 12/13",
+ "level": "A2-B1",
+ "source": "claude",
+ "articles": [
+  {
+   "id": "a1",
+   "level": "A2-B1",
+   "kind": "news",
+   "title": "A Fish That Lives for 130 Years",
+   "zh": "能活 130 年的魚",
+   "source": {
+    "name": "ScienceDaily：Scientists discover fish from the 1800s still swimming in an American river",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
+   },
+   "note": "學習用短文，依參考資料改寫成 A2-B1 程度，延伸閱讀請看來源連結。",
+   "paras": [
+    "Scientists have found something surprising in a river in Montana, in the United States. A fish called the blue sucker can live for about 130 years. Before this study, experts believed these fish lived only about 40 years. Some of the fish swimming today hatched in the 1800s!",
+    "How did the team know their age? Fish have small ear stones. A new layer grows on these stones every year, like the rings in a tree. The scientists counted the layers. Then they checked their results with another dating method. The team studied nearly 50 fish from 2023 to 2026.",
+    "But the news is not all good. Most of the fish are very old, and young fish are almost missing. More than 60% of the fish were over 90 years old. The researchers say big dams have broken up the river habitat, so new fish cannot grow up easily."
+   ],
+   "glossary": {
+    "surprising": {
+     "pos": "adj.",
+     "ipa": "/sɚˈpraɪzɪŋ/",
+     "zh": "令人驚訝的",
+     "def": "unexpected and a little strange",
+     "ex": "The test results were surprising.",
+     "g": "-ing 形容詞形容「事物」令人驚訝；文中 something surprising 是「不定代名詞＋形容詞」的固定語序。"
+    },
+    "expert": {
+     "pos": "n.",
+     "ipa": "/ˈekspɝːt/",
+     "zh": "專家",
+     "def": "a person who knows a lot about a subject",
+     "ex": "Ask an expert for advice.",
+     "g": "文中用複數 experts 泛指一群專家，後面接過去式 believed 表示研究之前的看法。"
+    },
+    "hatch": {
+     "pos": "v.",
+     "ipa": "/hætʃ/",
+     "zh": "孵化",
+     "def": "to come out of an egg",
+     "ex": "The baby birds hatched this morning.",
+     "g": "文中 hatched in the 1800s 用過去式，說明這些魚在 1800 年代孵化。"
+    },
+    "layer": {
+     "pos": "n.",
+     "ipa": "/ˈleɪɚ/",
+     "zh": "一層",
+     "def": "a thin flat part that covers a surface or lies between other parts",
+     "ex": "The cake has three layers.",
+     "g": "a new layer grows 用現在簡單式，描述每年都會發生的事實。"
+    },
+    "method": {
+     "pos": "n.",
+     "ipa": "/ˈmeθəd/",
+     "zh": "方法",
+     "def": "a way of doing something",
+     "ex": "This is a good method for learning words.",
+     "g": "another dating method 意思是「另一種定年法」；another 後面接單數名詞。"
+    },
+    "missing": {
+     "pos": "adj.",
+     "ipa": "/ˈmɪsɪŋ/",
+     "zh": "不見的；缺少的",
+     "def": "not in the place where it should be",
+     "ex": "One of my socks is missing.",
+     "g": "almost missing 用 almost 修飾形容詞，表示「幾乎不見了」。"
+    },
+    "researcher": {
+     "pos": "n.",
+     "ipa": "/ˈriːsɝːtʃɚ/",
+     "zh": "研究人員",
+     "def": "a person who studies a subject carefully to find new facts",
+     "ex": "The researchers work in a lab.",
+     "g": "The researchers say... 後面直接接子句，說明研究人員的看法。"
+    },
+    "habitat": {
+     "pos": "n.",
+     "ipa": "/ˈhæbətæt/",
+     "zh": "棲息地",
+     "def": "the natural place where an animal or plant lives",
+     "ex": "The forest is the habitat of many birds.",
+     "g": "the river habitat 用名詞 river 修飾 habitat，表示「河流棲地」。"
+    }
+   },
+   "grammar": [
+    {
+     "pt": "情態助動詞 can",
+     "zh": "can 表示「能夠」，後面接原形動詞。",
+     "ex": "can live for about 130 years"
+    },
+    {
+     "pt": "like 表示比喻",
+     "zh": "like + 名詞，表示「像…一樣」。",
+     "ex": "like the rings in a tree"
+    },
+    {
+     "pt": "so 表示結果",
+     "zh": "so 連接兩個句子，後面是前面原因造成的結果。",
+     "ex": "so new fish cannot grow up easily"
+    },
+    {
+     "pt": "現在完成式",
+     "zh": "have + 過去分詞，表示到現在為止的結果。",
+     "ex": "Scientists have found something surprising"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How long can a blue sucker live?",
+     "opts": [
+      "About 40 years",
+      "About 90 years",
+      "About 130 years"
+     ],
+     "a": 2
+    },
+    {
+     "q": "How did scientists learn the age of the fish?",
+     "opts": [
+      "They counted layers on ear stones.",
+      "They measured the fish's length.",
+      "They asked local fishers."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What problem do the researchers point to?",
+     "opts": [
+      "The water is too cold.",
+      "Big dams have broken up the habitat.",
+      "People catch too many fish."
+     ],
+     "a": 1
+    }
+   ],
+   "keySentences": [
+    {
+     "s": "The scientists counted the layers.",
+     "target": "layers"
+    },
+    {
+     "s": "Some of the fish swimming today hatched in the 1800s!",
+     "target": "hatched"
+    }
+   ],
+   "targetWords": [
+    "surprising",
+    "expert",
+    "hatch"
+   ]
+  },
+  {
+   "id": "a2",
+   "level": "A2-B1",
+   "kind": "news",
+   "title": "Water Bears on Mars?",
+   "zh": "水熊蟲能在火星生存嗎？",
+   "source": {
+    "name": "Space.com：Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
+    "url": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say"
+   },
+   "note": "學習用短文，依參考資料改寫成 A2-B1 程度，延伸閱讀請看來源連結。",
+   "paras": [
+    "Tardigrades are tiny animals. People also call them water bears. They are small, but they are famously tough. A new study says they could stay alive on Mars for about 1,000 years. The study was led by Corien Bakermans, a professor at Penn State Altoona.",
+    "The scientists dried out 6,000 tardigrades. Dry tardigrades go into a sleep-like state. Then the team put them in boxes that copied conditions on Mars, such as the thin air and strong radiation. After 28 days, they added water and counted how many woke up.",
+    "Many tardigrades survived the thin air. Strong radiation killed most of them, but the toughest ones lived. Martian soil was a big problem, because something in it seems to be harmful. The animals would need protection from sunlight, for example by staying underground."
+   ],
+   "glossary": {
+    "tiny": {
+     "pos": "adj.",
+     "ipa": "/ˈtaɪni/",
+     "zh": "極小的",
+     "def": "very small",
+     "ex": "A tiny insect landed on my arm.",
+     "g": "tiny 比 small 更小；文中 tiny animals 是「形容詞＋名詞」。"
+    },
+    "tough": {
+     "pos": "adj.",
+     "ipa": "/tʌf/",
+     "zh": "強韌的；不易受傷的",
+     "def": "strong and able to deal with difficult conditions",
+     "ex": "This bag is tough and will last for years.",
+     "g": "文中 the toughest ones 是最高級，指「最強韌的那些」。"
+    },
+    "professor": {
+     "pos": "n.",
+     "ipa": "/prəˈfesɚ/",
+     "zh": "教授",
+     "def": "a teacher of the highest rank at a university",
+     "ex": "My professor teaches biology.",
+     "g": "a professor at Penn State Altoona 用介系詞 at 表示在某所大學任教。"
+    },
+    "dry": {
+     "pos": "v./adj.",
+     "ipa": "/draɪ/",
+     "zh": "使乾燥；乾的",
+     "def": "to remove water from something; without water",
+     "ex": "Dry your hands with a towel.",
+     "g": "dried out 是過去式片語「把…完全弄乾」；Dry tardigrades 的 dry 則是形容詞。"
+    },
+    "condition": {
+     "pos": "n.",
+     "ipa": "/kənˈdɪʃən/",
+     "zh": "環境；狀況",
+     "def": "the situation in which something lives or happens",
+     "ex": "Plants need good conditions to grow.",
+     "g": "conditions on Mars 常用複數，指火星上的各種環境條件。"
+    },
+    "radiation": {
+     "pos": "n.",
+     "ipa": "/ˌreɪdiˈeɪʃən/",
+     "zh": "輻射",
+     "def": "a kind of energy that can be harmful to living things",
+     "ex": "Too much radiation is dangerous.",
+     "g": "radiation 是不可數名詞，文中用 strong radiation 而不加 a。"
+    },
+    "harmful": {
+     "pos": "adj.",
+     "ipa": "/ˈhɑːrmfəl/",
+     "zh": "有害的",
+     "def": "causing damage or injury",
+     "ex": "Smoking is harmful to your health.",
+     "g": "seems to be harmful 用 seem to be + 形容詞，表示「似乎是…」。"
+    },
+    "protection": {
+     "pos": "n.",
+     "ipa": "/prəˈtekʃən/",
+     "zh": "保護",
+     "def": "something that keeps a person or thing safe",
+     "ex": "Wear a hat for protection from the sun.",
+     "g": "protection from 表示「免受…的保護」，介系詞用 from。"
+    }
+   },
+   "grammar": [
+    {
+     "pt": "被動語態（過去）",
+     "zh": "was + 過去分詞，強調動作的接受者。",
+     "ex": "The study was led by Corien Bakermans"
+    },
+    {
+     "pt": "such as 舉例",
+     "zh": "such as 後面列出例子。",
+     "ex": "such as the thin air and strong radiation"
+    },
+    {
+     "pt": "because 表示原因",
+     "zh": "because 引導原因子句。",
+     "ex": "because something in it seems to be harmful"
+    },
+    {
+     "pt": "would 表示假設情況",
+     "zh": "would + 原形動詞，談想像中的情況。",
+     "ex": "The animals would need protection from sunlight"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is another name for tardigrades?",
+     "opts": [
+      "Water bears",
+      "Sea dogs",
+      "Space ants"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did the team do after 28 days?",
+     "opts": [
+      "They sent the animals to Mars.",
+      "They added water and counted the living ones.",
+      "They gave the animals food."
+     ],
+     "a": 1
+    },
+    {
+     "q": "What was a big problem for the tardigrades?",
+     "opts": [
+      "The thin air",
+      "Martian soil",
+      "Cold water"
+     ],
+     "a": 1
+    }
+   ],
+   "keySentences": [
+    {
+     "s": "The scientists dried out 6,000 tardigrades.",
+     "target": "dried"
+    },
+    {
+     "s": "Dry tardigrades go into a sleep-like state.",
+     "target": "Dry"
+    }
+   ],
+   "targetWords": [
+    "tiny",
+    "tough",
+    "professor"
+   ]
+  },
+  {
+   "id": "a3",
+   "level": "A2-B1",
+   "kind": "news",
+   "title": "Taiwan's Own AI Data Grows Fast",
+   "zh": "台灣自有 AI 資料快速成長",
+   "source": {
+    "name": "Focus Taiwan：Taiwan's sovereign AI training corpus grows over tenfold: Ministry",
+    "url": "https://focustaiwan.tw/sci-tech/202612040017"
+   },
+   "note": "學習用短文，依參考資料改寫成 A2-B1 程度，延伸閱讀請看來源連結。",
+   "paras": [
+    "Taiwan is building its own AI with its own data. This data is called a training corpus. The Ministry of Digital Affairs said on December 4 that the corpus grew from 600 million to 6.5 billion tokens in less than a year. That is more than ten times bigger!",
+    "A token is a small piece of text, like a word or part of a word. AI models learn from huge amounts of tokens. More than 200 government agencies have shared over 8,000 sets of data. Companies such as Foxconn, Google and Asustek can use the corpus.",
+    "Why does this matter? Deputy Minister Isabel Hou explained that the data shows Taiwan's history, daily life and industries. One local company is already using it to train AI in traditional Chinese. The ministry also hopes to work more closely with big international AI companies."
+   ],
+   "glossary": {
+    "piece": {
+     "pos": "n.",
+     "ipa": "/piːs/",
+     "zh": "一片；一部分",
+     "def": "a part of something",
+     "ex": "Can I have a piece of cake?",
+     "g": "a small piece of text 用 a piece of 計算不可數名詞 text。"
+    },
+    "huge": {
+     "pos": "adj.",
+     "ipa": "/hjuːdʒ/",
+     "zh": "巨大的",
+     "def": "extremely large",
+     "ex": "They live in a huge house.",
+     "g": "huge amounts of 表示「大量的」，比 a lot of 更強調數量多。"
+    },
+    "agency": {
+     "pos": "n.",
+     "ipa": "/ˈeɪdʒənsi/",
+     "zh": "（政府）機關",
+     "def": "a government department that does a special job",
+     "ex": "The agency helps people find jobs.",
+     "g": "y 結尾名詞複數改 -ies：agency → agencies。"
+    },
+    "share": {
+     "pos": "v.",
+     "ipa": "/ʃer/",
+     "zh": "分享；提供",
+     "def": "to let others have or use something",
+     "ex": "She shared her notes with me.",
+     "g": "have shared 是現在完成式，表示到目前為止已經提供的資料。"
+    },
+    "matter": {
+     "pos": "v.",
+     "ipa": "/ˈmætɚ/",
+     "zh": "重要",
+     "def": "to be important",
+     "ex": "Your health matters most.",
+     "g": "Why does this matter? 中 matter 是動詞，不是名詞「事情」。"
+    },
+    "explain": {
+     "pos": "v.",
+     "ipa": "/ɪkˈspleɪn/",
+     "zh": "解釋",
+     "def": "to make something clear or easy to understand",
+     "ex": "Can you explain this word?",
+     "g": "explained that + 子句，用來轉述別人說明的內容。"
+    },
+    "industry": {
+     "pos": "n.",
+     "ipa": "/ˈɪndəstri/",
+     "zh": "產業",
+     "def": "the businesses that make a particular kind of product",
+     "ex": "Taiwan has a strong chip industry.",
+     "g": "文中用複數 industries 指台灣的各種產業。"
+    },
+    "traditional": {
+     "pos": "adj.",
+     "ipa": "/trəˈdɪʃənəl/",
+     "zh": "傳統的",
+     "def": "following old ways that have existed for a long time",
+     "ex": "We ate traditional food at the festival.",
+     "g": "traditional Chinese 指「繁體中文」，是台灣使用的文字。"
+    }
+   },
+   "grammar": [
+    {
+     "pt": "現在進行式",
+     "zh": "is + V-ing，表示正在進行、持續發展的事。",
+     "ex": "Taiwan is building its own AI"
+    },
+    {
+     "pt": "from A to B",
+     "zh": "表示數量從 A 變成 B。",
+     "ex": "grew from 600 million to 6.5 billion tokens"
+    },
+    {
+     "pt": "比較級 more than",
+     "zh": "more than + 數量，表示「超過」。",
+     "ex": "More than 200 government agencies"
+    },
+    {
+     "pt": "hope to + 原形動詞",
+     "zh": "表示希望做某事。",
+     "ex": "hopes to work more closely"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How big is the corpus now?",
+     "opts": [
+      "600 million tokens",
+      "6.5 billion tokens",
+      "8,000 tokens"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a token?",
+     "opts": [
+      "A small piece of text",
+      "A kind of computer",
+      "A government office"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why is the data important, according to Isabel Hou?",
+     "opts": [
+      "It is cheap to buy.",
+      "It shows Taiwan's history, daily life and industries.",
+      "It comes from other countries."
+     ],
+     "a": 1
+    }
+   ],
+   "keySentences": [
+    {
+     "s": "AI models learn from huge amounts of tokens.",
+     "target": "huge"
+    },
+    {
+     "s": "A token is a small piece of text, like a word or part of a word.",
+     "target": "piece"
+    }
+   ],
+   "targetWords": [
+    "piece",
+    "huge",
+    "agency"
+   ]
+  },
+  {
+   "id": "a4",
+   "level": "A2-B1",
+   "kind": "ted",
+   "title": "How Exercise Changes Your Brain",
+   "zh": "運動如何改變大腦",
+   "source": {
+    "name": "TED：Wendy Suzuki, The brain-changing benefits of exercise",
+    "url": "https://www.ted.com/talks/wendy_suzuki_the_brain_changing_benefits_of_exercise"
+   },
+   "note": "內容主題取自 TED 熱門演講。內文為學習用改寫，不是講者原話，請看原演講了解細節。",
+   "paras": [
+    "Wendy Suzuki is a brain scientist at New York University. In her TED talk, she explains how exercise changes the brain. Her story starts with her own life. She worked very hard in her lab, but she did not move much. She felt tired and weak.",
+    "So she started going to exercise classes. After some time, she felt stronger and happier. She also noticed that her memory and focus seemed better. As a scientist, she wanted to know why. She began to study the effects of exercise on the brain.",
+    "Here is her main idea. Even one workout can improve your mood and focus for a while. Regular exercise over a long time can help a brain area for memory, called the hippocampus, and may protect it as we get older. She suggests about 30 minutes, three or four times a week."
+   ],
+   "glossary": {
+    "weak": {
+     "pos": "adj.",
+     "ipa": "/wiːk/",
+     "zh": "虛弱的",
+     "def": "not physically strong",
+     "ex": "I felt weak after being sick.",
+     "g": "felt weak 用感官動詞 feel + 形容詞，表示「感覺虛弱」。"
+    },
+    "notice": {
+     "pos": "v.",
+     "ipa": "/ˈnoʊtɪs/",
+     "zh": "注意到",
+     "def": "to see or become aware of something",
+     "ex": "Did you notice his new haircut?",
+     "g": "noticed that + 子句，說明注意到的內容。"
+    },
+    "memory": {
+     "pos": "n.",
+     "ipa": "/ˈmeməri/",
+     "zh": "記憶力",
+     "def": "the ability to remember things",
+     "ex": "She has a great memory for names.",
+     "g": "her memory and focus 中 memory 指「記憶力」這種能力。"
+    },
+    "focus": {
+     "pos": "n.",
+     "ipa": "/ˈfoʊkəs/",
+     "zh": "專注力",
+     "def": "the ability to give attention to one thing",
+     "ex": "Music helps my focus.",
+     "g": "focus 也可以當動詞；文中是名詞，與 memory 並列。"
+    },
+    "effect": {
+     "pos": "n.",
+     "ipa": "/ɪˈfekt/",
+     "zh": "影響；效果",
+     "def": "a change caused by something",
+     "ex": "Coffee has a strong effect on me.",
+     "g": "the effects of A on B：A 對 B 的影響，介系詞用 on。"
+    },
+    "improve": {
+     "pos": "v.",
+     "ipa": "/ɪmˈpruːv/",
+     "zh": "改善",
+     "def": "to make something better",
+     "ex": "Reading can improve your English.",
+     "g": "can improve your mood 用 can 表示「可能做到」。"
+    },
+    "regular": {
+     "pos": "adj.",
+     "ipa": "/ˈreɡjəlɚ/",
+     "zh": "規律的",
+     "def": "happening often and at the same times",
+     "ex": "Regular sleep is good for you.",
+     "g": "Regular exercise 中 regular 修飾 exercise，表示「規律運動」。"
+    },
+    "protect": {
+     "pos": "v.",
+     "ipa": "/prəˈtekt/",
+     "zh": "保護",
+     "def": "to keep someone or something safe from harm",
+     "ex": "Sunscreen protects your skin.",
+     "g": "may protect it 用 may 表示「可能」，語氣比 can 保留。"
+    }
+   },
+   "grammar": [
+    {
+     "pt": "感官動詞 + 形容詞",
+     "zh": "feel 後面接形容詞，而不是副詞。",
+     "ex": "She felt tired and weak"
+    },
+    {
+     "pt": "start + V-ing",
+     "zh": "start 後面可接動名詞，表示開始做某事。",
+     "ex": "she started going to exercise classes"
+    },
+    {
+     "pt": "as 表示時間",
+     "zh": "as 引導子句，表示「隨著…」。",
+     "ex": "as we get older"
+    },
+    {
+     "pt": "頻率的說法",
+     "zh": "數字 + times a week 表示一週幾次。",
+     "ex": "three or four times a week"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why did Wendy Suzuki start exercising?",
+     "opts": [
+      "She felt tired and weak.",
+      "Her doctor told her to.",
+      "She wanted to win a race."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What can even one workout do, according to the article?",
+     "opts": [
+      "Make you taller",
+      "Improve your mood and focus for a while",
+      "Fix your memory forever"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does the hippocampus help with?",
+     "opts": [
+      "Memory",
+      "Hearing",
+      "Breathing"
+     ],
+     "a": 0
+    }
+   ],
+   "keySentences": [
+    {
+     "s": "She felt tired and weak.",
+     "target": "weak"
+    },
+    {
+     "s": "She began to study the effects of exercise on the brain.",
+     "target": "effects"
+    }
+   ],
+   "targetWords": [
+    "weak",
+    "notice",
+    "memory"
+   ]
+  }
+ ],
+ "levels": {
+  "b2": [
+   {
+    "id": "b2-1",
+    "level": "B2",
+    "kind": "news",
+    "title": "Ancient Fish Still Swimming in Montana",
+    "zh": "蒙大拿河中仍在游動的「古老」魚",
+    "source": {
+     "name": "ScienceDaily：Scientists discover fish from the 1800s still swimming in an American river",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
+    },
+    "note": "學習用短文，依參考資料改寫成 B2 程度，延伸閱讀請看來源連結。",
+    "paras": [
+     "A study published in Communications Biology has revealed that blue suckers in Montana's Upper Missouri River can live for roughly 130 years, more than three times longer than scientists had previously estimated.",
+     "To determine their ages, the researchers counted the yearly growth layers in the fishes' ear stones. They then confirmed these estimates with bomb radiocarbon dating, a technique based on carbon left in the air by mid-1900s atomic tests.",
+     "However, the discovery comes with a warning. Over 60% of the fish examined were older than 90, while young fish were almost entirely absent. The authors suspect that large dams, built decades ago, have fragmented the river habitat and stopped new generations from surviving.",
+     "The species is native to 23 US states but is considered imperiled in 22 of them."
+    ],
+    "glossary": {
+     "reveal": {
+      "pos": "v.",
+      "ipa": "/rɪˈviːl/",
+      "zh": "揭露；顯示",
+      "def": "to make known something that was secret or unknown",
+      "ex": "The report revealed some surprising facts.",
+      "g": "has revealed that + 子句，常見於新聞報導研究結果。"
+     },
+     "previously": {
+      "pos": "adv.",
+      "ipa": "/ˈpriːviəsli/",
+      "zh": "先前",
+      "def": "before the time you are talking about",
+      "ex": "She had previously worked in Tokyo.",
+      "g": "had previously estimated 是過去完成式，指在這項研究「之前」的估計。"
+     },
+     "estimate": {
+      "pos": "v./n.",
+      "ipa": "/ˈestəmeɪt/",
+      "zh": "估計",
+      "def": "to guess a number or amount using the information you have",
+      "ex": "They estimate the trip will take two hours.",
+      "g": "文中同時出現動詞 estimated 與名詞 estimates；名詞讀 /ˈestəmət/。"
+     },
+     "determine": {
+      "pos": "v.",
+      "ipa": "/dɪˈtɝːmɪn/",
+      "zh": "確定；查明",
+      "def": "to find out the facts about something",
+      "ex": "Police are trying to determine the cause.",
+      "g": "To determine their ages 是不定詞放句首，表示目的。"
+     },
+     "confirm": {
+      "pos": "v.",
+      "ipa": "/kənˈfɝːm/",
+      "zh": "證實",
+      "def": "to show that something is true",
+      "ex": "The test confirmed our idea.",
+      "g": "confirmed these estimates with... 表示「用…方法證實」。"
+     },
+     "technique": {
+      "pos": "n.",
+      "ipa": "/tekˈniːk/",
+      "zh": "技術；方法",
+      "def": "a special way of doing something",
+      "ex": "He learned a new painting technique.",
+      "g": "a technique based on... 用過去分詞 based on 補充說明這項技術。"
+     },
+     "absent": {
+      "pos": "adj.",
+      "ipa": "/ˈæbsənt/",
+      "zh": "缺席的；不存在的",
+      "def": "not present in a place",
+      "ex": "Three students were absent today.",
+      "g": "almost entirely absent 用兩個副詞修飾形容詞，強調幾乎完全沒有。"
+     },
+     "fragment": {
+      "pos": "v.",
+      "ipa": "/fræɡˈment/",
+      "zh": "使分裂成碎片",
+      "def": "to break something into small separate parts",
+      "ex": "The road fragmented the forest.",
+      "g": "動詞重音在第二音節；名詞 fragment /ˈfræɡmənt/ 重音在前。"
+     }
+    },
+    "grammar": [
+     {
+      "pt": "過去完成式",
+      "zh": "had + p.p.，表示比另一個過去時間更早的動作。",
+      "ex": "than scientists had previously estimated"
+     },
+     {
+      "pt": "不定詞表目的",
+      "zh": "To + V 放句首，說明做某事的目的。",
+      "ex": "To determine their ages"
+     },
+     {
+      "pt": "while 表示對比",
+      "zh": "while 連接兩個對比的事實。",
+      "ex": "while young fish were almost entirely absent"
+     },
+     {
+      "pt": "插入的分詞片語",
+      "zh": "用逗號夾住的過去分詞片語補充說明名詞。",
+      "ex": "large dams, built decades ago, have fragmented the river habitat"
+     }
+    ],
+    "questions": [
+     {
+      "q": "How did the researchers check their age estimates?",
+      "opts": [
+       "By using bomb radiocarbon dating",
+       "By watching the fish for years",
+       "By measuring the dams"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What does the word \"absent\" suggest about young fish?",
+      "opts": [
+       "They are hiding upstream.",
+       "Very few of them are found.",
+       "They grow faster than old fish."
+      ],
+      "a": 1
+     },
+     {
+      "q": "What do the authors believe is behind the problem?",
+      "opts": [
+       "Warmer water",
+       "Large dams",
+       "Too many predators"
+      ],
+      "a": 1
+     }
+    ],
+    "keySentences": [
+     {
+      "s": "Over 60% of the fish examined were older than 90, while young fish were almost entirely absent.",
+      "target": "absent"
+     },
+     {
+      "s": "To determine their ages, the researchers counted the yearly growth layers in the fishes' ear stones.",
+      "target": "determine"
+     }
+    ],
+    "targetWords": [
+     "reveal",
+     "previously",
+     "estimate"
+    ]
+   },
+   {
+    "id": "b2-2",
+    "level": "B2",
+    "kind": "news",
+    "title": "Could Water Bears Survive on Mars?",
+    "zh": "水熊蟲能在火星撐上千年？",
+    "source": {
+     "name": "Space.com：Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
+     "url": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say"
+    },
+    "note": "學習用短文，依參考資料改寫成 B2 程度，延伸閱讀請看來源連結。",
+    "paras": [
+     "Tardigrades, the tiny creatures nicknamed water bears, are famous for surviving extreme conditions. A new study in the journal Astrobiology suggests that, in a dormant state, they could last around 1,000 years on Mars if they were shielded from ultraviolet light.",
+     "Researchers led by Corien Bakermans of Penn State Altoona dehydrated 6,000 tardigrades and placed them in boxes that imitated Earth or Mars. After 28 days of exposure, the animals were given water for 24 hours so the team could measure how many recovered.",
+     "The thin Martian atmosphere proved surprisingly harmless, possibly because its oxygen helped the animals stay dormant. Intense radiation, however, killed all but the hardiest individuals, and simulated Martian soil was toxic unless it had been washed first. The team admits that real Martian soil may differ from the material they tested."
+    ],
+    "glossary": {
+     "extreme": {
+      "pos": "adj.",
+      "ipa": "/ɪkˈstriːm/",
+      "zh": "極端的",
+      "def": "very great in degree, or very difficult",
+      "ex": "Some animals live in extreme cold.",
+      "g": "extreme conditions 是常見搭配，指極端環境。"
+     },
+     "dormant": {
+      "pos": "adj.",
+      "ipa": "/ˈdɔːrmənt/",
+      "zh": "休眠的",
+      "def": "not active or growing for a period of time",
+      "ex": "The volcano has been dormant for years.",
+      "g": "in a dormant state 與 stay dormant 兩種用法都出現在文中。"
+     },
+     "shield": {
+      "pos": "v.",
+      "ipa": "/ʃiːld/",
+      "zh": "保護；遮擋",
+      "def": "to protect someone or something from danger or harm",
+      "ex": "Trees shield the house from wind.",
+      "g": "were shielded from... 是假設語氣中的被動，「被遮擋而免受…」。"
+     },
+     "dehydrate": {
+      "pos": "v.",
+      "ipa": "/diːˈhaɪdreɪt/",
+      "zh": "使脫水",
+      "def": "to remove the water from something",
+      "ex": "Dried fruit is dehydrated fruit.",
+      "g": "de- 字首表示「去除」，hydr- 和水有關。"
+     },
+     "imitate": {
+      "pos": "v.",
+      "ipa": "/ˈɪmɪteɪt/",
+      "zh": "模仿；模擬",
+      "def": "to copy the way something looks or works",
+      "ex": "Children imitate their parents.",
+      "g": "boxes that imitated Earth or Mars 用關係子句說明箱子的功能。"
+     },
+     "exposure": {
+      "pos": "n.",
+      "ipa": "/ɪkˈspoʊʒɚ/",
+      "zh": "暴露",
+      "def": "the state of being in a place where something can affect you",
+      "ex": "Exposure to the sun can damage skin.",
+      "g": "28 days of exposure 中 exposure 是名詞，動詞是 expose。"
+     },
+     "hardy": {
+      "pos": "adj.",
+      "ipa": "/ˈhɑːrdi/",
+      "zh": "耐寒的；強健的",
+      "def": "strong enough to deal with difficult conditions",
+      "ex": "These hardy plants grow in the desert.",
+      "g": "hardiest 是最高級；all but the hardiest 意思是「除了最強健的之外全部」。"
+     },
+     "toxic": {
+      "pos": "adj.",
+      "ipa": "/ˈtɑːksɪk/",
+      "zh": "有毒的",
+      "def": "poisonous and harmful",
+      "ex": "Some cleaning products are toxic.",
+      "g": "was toxic unless... 用 unless 表示「除非」的條件。"
+     }
+    },
+    "grammar": [
+     {
+      "pt": "同位語",
+      "zh": "用逗號夾住的名詞片語說明前面的名詞。",
+      "ex": "Tardigrades, the tiny creatures nicknamed water bears,"
+     },
+     {
+      "pt": "過去分詞片語修飾名詞",
+      "zh": "led by... 修飾 Researchers，等於 who were led by。",
+      "ex": "Researchers led by Corien Bakermans"
+     },
+     {
+      "pt": "all but",
+      "zh": "all but + 名詞，表示「除了…以外全部」。",
+      "ex": "killed all but the hardiest individuals"
+     },
+     {
+      "pt": "unless + 過去完成式",
+      "zh": "unless 表示「除非」，had been washed 是更早完成的被動動作。",
+      "ex": "unless it had been washed first"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Under what condition could tardigrades last 1,000 years on Mars?",
+      "opts": [
+       "If they were shielded from ultraviolet light",
+       "If they had plenty of food",
+       "If they stayed active"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Why might the thin atmosphere have been harmless?",
+      "opts": [
+       "It was warm.",
+       "Its oxygen helped them stay dormant.",
+       "It contained water."
+      ],
+      "a": 1
+     },
+     {
+      "q": "What does the result about washed soil suggest?",
+      "opts": [
+       "Soil is always safe.",
+       "Something in the unwashed soil is harmful.",
+       "Tardigrades need dirty soil."
+      ],
+      "a": 1
+     }
+    ],
+    "keySentences": [
+     {
+      "s": "Tardigrades, the tiny creatures nicknamed water bears, are famous for surviving extreme conditions.",
+      "target": "extreme"
+     },
+     {
+      "s": "After 28 days of exposure, the animals were given water for 24 hours so the team could measure how many recovered.",
+      "target": "exposure"
+     }
+    ],
+    "targetWords": [
+     "extreme",
+     "dormant",
+     "shield"
+    ]
+   },
+   {
+    "id": "b2-3",
+    "level": "B2",
+    "kind": "news",
+    "title": "Taiwan's Sovereign AI Data Grows Tenfold",
+    "zh": "台灣主權 AI 語料成長十倍",
+    "source": {
+     "name": "Focus Taiwan：Taiwan's sovereign AI training corpus grows over tenfold: Ministry",
+     "url": "https://focustaiwan.tw/sci-tech/202612040017"
+    },
+    "note": "學習用短文，依參考資料改寫成 B2 程度，延伸閱讀請看來源連結。",
+    "paras": [
+     "Taiwan's effort to develop sovereign AI, meaning AI built on the country's own data, is gaining momentum. According to the Ministry of Digital Affairs, its training corpus expanded from 600 million to 6.5 billion tokens in under a year, a more than tenfold increase.",
+     "Tokens are the basic units of text that AI models process. So far, over 200 government agencies have contributed more than 8,000 datasets, and access has been granted to firms including Foxconn, Google and Asustek, as well as research institutes and universities.",
+     "Deputy Minister Isabel Hou stressed that data lies at the heart of sovereign AI because it reflects Taiwan's history, everyday life and industrial know-how. Looking ahead, the ministry intends to streamline how data is prepared and uploaded, and to work more closely with leading international AI firms."
+    ],
+    "glossary": {
+     "sovereign": {
+      "pos": "adj.",
+      "ipa": "/ˈsɑːvrən/",
+      "zh": "主權的；自主的",
+      "def": "having full control over its own affairs",
+      "ex": "The country wants sovereign control of its data.",
+      "g": "sovereign AI 指由國家自主掌握資料與技術的 AI；文中用 meaning... 補充解釋。"
+     },
+     "momentum": {
+      "pos": "n.",
+      "ipa": "/moʊˈmentəm/",
+      "zh": "動能；氣勢",
+      "def": "the force that keeps something moving or developing",
+      "ex": "The project is gaining momentum.",
+      "g": "gain momentum 是固定搭配，表示「越來越有進展」。"
+     },
+     "expand": {
+      "pos": "v.",
+      "ipa": "/ɪkˈspænd/",
+      "zh": "擴大",
+      "def": "to become larger in size or amount",
+      "ex": "The company expanded into Japan.",
+      "g": "expanded from A to B 表示從 A 擴大到 B。"
+     },
+     "process": {
+      "pos": "v.",
+      "ipa": "/ˈprɑːses/",
+      "zh": "處理",
+      "def": "to deal with information using a computer",
+      "ex": "The system processes orders quickly.",
+      "g": "that AI models process 是省略受詞的關係子句，修飾 units of text。"
+     },
+     "contribute": {
+      "pos": "v.",
+      "ipa": "/kənˈtrɪbjuːt/",
+      "zh": "貢獻；提供",
+      "def": "to give something to help a shared goal",
+      "ex": "Everyone contributed ideas.",
+      "g": "have contributed 為現在完成式，搭配 So far 表示「到目前為止」。"
+     },
+     "grant": {
+      "pos": "v.",
+      "ipa": "/ɡrænt/",
+      "zh": "給予（許可）",
+      "def": "to officially allow someone to have something",
+      "ex": "They were granted permission to enter.",
+      "g": "access has been granted to... 是現在完成被動式。"
+     },
+     "reflect": {
+      "pos": "v.",
+      "ipa": "/rɪˈflekt/",
+      "zh": "反映",
+      "def": "to show what something is like",
+      "ex": "Her choices reflect her values.",
+      "g": "it reflects Taiwan's history... 主詞 it 指 data。"
+     },
+     "streamline": {
+      "pos": "v.",
+      "ipa": "/ˈstriːmlaɪn/",
+      "zh": "簡化；使更有效率",
+      "def": "to make a process simpler and more effective",
+      "ex": "We streamlined the sign-up process.",
+      "g": "intends to streamline how... 後面接 how 引導的名詞子句。"
+     }
+    },
+    "grammar": [
+     {
+      "pt": "分詞片語補充說明",
+      "zh": "meaning... 用現在分詞補充前面名詞的意思。",
+      "ex": "meaning AI built on the country's own data"
+     },
+     {
+      "pt": "現在完成被動式",
+      "zh": "has been + p.p.，強調已被給予的結果。",
+      "ex": "access has been granted to firms"
+     },
+     {
+      "pt": "lie at the heart of",
+      "zh": "慣用語，表示「是…的核心」。",
+      "ex": "data lies at the heart of sovereign AI"
+     },
+     {
+      "pt": "分詞構句 Looking ahead",
+      "zh": "放句首的現在分詞片語，表示「展望未來」。",
+      "ex": "Looking ahead, the ministry intends to"
+     }
+    ],
+    "questions": [
+     {
+      "q": "What does \"sovereign AI\" mean in the article?",
+      "opts": [
+       "AI built on Taiwan's own data",
+       "AI made only by Google",
+       "AI used only by the military"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Who has been given access to the corpus?",
+      "opts": [
+       "Only foreign governments",
+       "Firms, research institutes and universities",
+       "Only students"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What can we infer the ministry wants in the future?",
+      "opts": [
+       "To stop sharing data",
+       "To make Taiwan's data useful for competitive global models",
+       "To close the corpus"
+      ],
+      "a": 1
+     }
+    ],
+    "keySentences": [
+     {
+      "s": "Tokens are the basic units of text that AI models process.",
+      "target": "process"
+     },
+     {
+      "s": "Taiwan's effort to develop sovereign AI, meaning AI built on the country's own data, is gaining momentum.",
+      "target": "sovereign"
+     }
+    ],
+    "targetWords": [
+     "sovereign",
+     "momentum",
+     "expand"
+    ]
+   },
+   {
+    "id": "b2-4",
+    "level": "B2",
+    "kind": "ted",
+    "title": "The Brain-Changing Power of Exercise",
+    "zh": "改變大腦的運動力量",
+    "source": {
+     "name": "TED：Wendy Suzuki, The brain-changing benefits of exercise",
+     "url": "https://www.ted.com/talks/wendy_suzuki_the_brain_changing_benefits_of_exercise"
+    },
+    "note": "內容主題取自 TED 熱門演講。內文為學習用改寫，不是講者原話，請看原演講了解細節。",
+    "paras": [
+     "In her popular TED talk, neuroscientist Wendy Suzuki describes how a personal crisis led to a new research direction. Devoted to her memory research at New York University, she had little life outside the lab and felt out of shape.",
+     "After joining exercise classes, she gradually felt stronger and noticed that her mood, energy and ability to concentrate had improved. Curious about why, she shifted her research toward the effects of physical activity on the brain.",
+     "Her central message is that exercise has both immediate and lasting benefits. A single workout can boost mood and attention, while regular activity over time may increase the size of the hippocampus and help protect the brain against age-related decline.",
+     "For most people, she recommends about 30 minutes of exercise three to four times a week."
+    ],
+    "glossary": {
+     "crisis": {
+      "pos": "n.",
+      "ipa": "/ˈkraɪsɪs/",
+      "zh": "危機",
+      "def": "a time of great difficulty or danger",
+      "ex": "The company faced a money crisis.",
+      "g": "a personal crisis 指個人人生中的低潮或轉折點。"
+     },
+     "devoted": {
+      "pos": "adj.",
+      "ipa": "/dɪˈvoʊtɪd/",
+      "zh": "專心致力的",
+      "def": "giving a lot of time and love to something",
+      "ex": "He is devoted to his work.",
+      "g": "Devoted to... 放句首是分詞構句，說明她當時的狀態。"
+     },
+     "gradually": {
+      "pos": "adv.",
+      "ipa": "/ˈɡrædʒuəli/",
+      "zh": "逐漸地",
+      "def": "slowly over a period of time",
+      "ex": "The weather gradually got warmer.",
+      "g": "gradually felt stronger 用副詞修飾動詞 felt。"
+     },
+     "concentrate": {
+      "pos": "v.",
+      "ipa": "/ˈkɑːnsəntreɪt/",
+      "zh": "專心",
+      "def": "to give all your attention to something",
+      "ex": "I can't concentrate with the TV on.",
+      "g": "ability to concentrate 用 ability + to V 表示「…的能力」。"
+     },
+     "shift": {
+      "pos": "v.",
+      "ipa": "/ʃɪft/",
+      "zh": "轉移；改變",
+      "def": "to change direction or focus",
+      "ex": "She shifted her attention to the kids.",
+      "g": "shifted A toward B 表示把 A 轉向 B。"
+     },
+     "immediate": {
+      "pos": "adj.",
+      "ipa": "/ɪˈmiːdiət/",
+      "zh": "立即的",
+      "def": "happening now or very soon",
+      "ex": "The medicine had an immediate effect.",
+      "g": "immediate and lasting benefits 用兩個形容詞對比短期與長期效果。"
+     },
+     "boost": {
+      "pos": "v.",
+      "ipa": "/buːst/",
+      "zh": "提升",
+      "def": "to increase or improve something",
+      "ex": "A good breakfast boosts energy.",
+      "g": "can boost mood and attention 用 can 表示可能的效果。"
+     },
+     "decline": {
+      "pos": "n.",
+      "ipa": "/dɪˈklaɪn/",
+      "zh": "衰退",
+      "def": "a gradual decrease in quality or amount",
+      "ex": "There has been a decline in sales.",
+      "g": "age-related decline 指「與年齡相關的衰退」；age-related 是複合形容詞。"
+     }
+    },
+    "grammar": [
+     {
+      "pt": "過去完成式",
+      "zh": "had + p.p.，表示比另一個過去時間點更早完成。",
+      "ex": "had improved"
+     },
+     {
+      "pt": "形容詞片語放句首",
+      "zh": "Curious about why 說明主詞的心理狀態。",
+      "ex": "Curious about why, she shifted her research"
+     },
+     {
+      "pt": "both A and B",
+      "zh": "表示「A 和 B 兩者都」。",
+      "ex": "both immediate and lasting benefits"
+     },
+     {
+      "pt": "while 表示對比",
+      "zh": "while 連接兩個相對照的事實。",
+      "ex": "while regular activity over time may increase"
+     }
+    ],
+    "questions": [
+     {
+      "q": "What led Wendy Suzuki to study exercise?",
+      "opts": [
+       "Her own experience of feeling better after exercising",
+       "A request from her university",
+       "A sports injury"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What can we infer about \"lasting\" benefits?",
+      "opts": [
+       "They come from one workout.",
+       "They need regular activity over time.",
+       "They only affect muscles."
+      ],
+      "a": 1
+     },
+     {
+      "q": "How often does she recommend exercising?",
+      "opts": [
+       "Once a month",
+       "Three to four times a week",
+       "Every hour"
+      ],
+      "a": 1
+     }
+    ],
+    "keySentences": [
+     {
+      "s": "Her central message is that exercise has both immediate and lasting benefits.",
+      "target": "immediate"
+     },
+     {
+      "s": "Curious about why, she shifted her research toward the effects of physical activity on the brain.",
+      "target": "shifted"
+     }
+    ],
+    "targetWords": [
+     "crisis",
+     "devoted",
+     "gradually"
+    ]
+   }
+  ],
+  "c1": [
+   {
+    "id": "c1-1",
+    "level": "C1",
+    "kind": "news",
+    "title": "Living Relics of the Missouri",
+    "zh": "密蘇里河的活化石",
+    "source": {
+     "name": "ScienceDaily：Scientists discover fish from the 1800s still swimming in an American river",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
+    },
+    "note": "學習用短文，依參考資料改寫成 C1 程度，延伸閱讀請看來源連結。",
+    "paras": [
+     "Swimming in Montana's Upper Missouri River are fish that hatched before the first automobiles took to the roads. According to research published in Communications Biology, the blue sucker can reach about 130 years of age, more than triple the 40-year maximum long assumed by biologists.",
+     "Having counted the annual growth bands in the fishes' otoliths, or ear stones, the team led by Alec Lackmann of the University of Minnesota Duluth corroborated their figures with bomb radiocarbon dating, which exploits a carbon spike left by mid-twentieth-century atomic testing. The sample, gathered between 2023 and 2026, came from a single Montana population.",
+     "Remarkable as the longevity is, the findings paint a troubling picture. Of the nearly 50 fish sampled, over 60% were more than 90 years old, and younger fish were conspicuous by their absence. The authors attribute this gap to large dams, erected in the mid-1900s, that have carved the river into isolated stretches.",
+     "The blue sucker is the fourth member of its family shown since 2019 to live beyond a century. Listed as imperiled in 22 of the 23 states where it occurs, it may be quietly ageing towards local disappearance unless its habitat is reconnected."
+    ],
+    "glossary": {
+     "assume": {
+      "pos": "v.",
+      "ipa": "/əˈsuːm/",
+      "zh": "假定；認為",
+      "def": "to think something is true without proof",
+      "ex": "I assumed he was at home.",
+      "g": "the maximum long assumed by biologists 是過去分詞片語修飾 maximum，long 表示「長久以來」。"
+     },
+     "corroborate": {
+      "pos": "v.",
+      "ipa": "/kəˈrɑːbəreɪt/",
+      "zh": "證實；佐證",
+      "def": "to provide evidence that supports a statement or idea",
+      "ex": "Witnesses corroborated her story.",
+      "g": "corroborated their figures with... 表示用另一種方法交叉驗證數據。"
+     },
+     "exploit": {
+      "pos": "v.",
+      "ipa": "/ɪkˈsplɔɪt/",
+      "zh": "利用",
+      "def": "to use something fully for a purpose",
+      "ex": "The design exploits natural light.",
+      "g": "which exploits... 是非限定關係子句，補充說明定年法的原理。"
+     },
+     "longevity": {
+      "pos": "n.",
+      "ipa": "/lɑːnˈdʒevəti/",
+      "zh": "長壽",
+      "def": "a long life",
+      "ex": "Diet may affect longevity.",
+      "g": "Remarkable as the longevity is 是 as 倒裝的讓步句，意思是「雖然長壽很驚人」。"
+     },
+     "conspicuous": {
+      "pos": "adj.",
+      "ipa": "/kənˈspɪkjuəs/",
+      "zh": "顯眼的",
+      "def": "very easy to notice",
+      "ex": "He felt conspicuous in his bright suit.",
+      "g": "be conspicuous by one's absence 是慣用語，指「因缺席而格外引人注意」。"
+     },
+     "attribute": {
+      "pos": "v.",
+      "ipa": "/əˈtrɪbjuːt/",
+      "zh": "歸因於",
+      "def": "to say that something is caused by something else",
+      "ex": "She attributes her success to hard work.",
+      "g": "attribute A to B：把 A 歸因於 B；動詞重音在第二音節。"
+     },
+     "isolated": {
+      "pos": "adj.",
+      "ipa": "/ˈaɪsəleɪtɪd/",
+      "zh": "孤立的",
+      "def": "separated from others",
+      "ex": "They live in an isolated village.",
+      "g": "isolated stretches 指被水壩切斷、彼此不相連的河段。"
+     },
+     "imperiled": {
+      "pos": "adj.",
+      "ipa": "/ɪmˈperəld/",
+      "zh": "瀕危的",
+      "def": "in danger of being harmed or lost",
+      "ex": "The bird is imperiled by habitat loss.",
+      "g": "Listed as imperiled... 放句首是過去分詞構句，主詞是後面的 it。"
+     }
+    },
+    "grammar": [
+     {
+      "pt": "倒裝句（地點/分詞置首）",
+      "zh": "把 Swimming in... 移到句首，主詞 fish 放到 be 動詞後面。",
+      "ex": "Swimming in Montana's Upper Missouri River are fish"
+     },
+     {
+      "pt": "完成式分詞構句",
+      "zh": "Having + p.p. 表示先完成的動作。",
+      "ex": "Having counted the annual growth bands"
+     },
+     {
+      "pt": "as 讓步倒裝",
+      "zh": "形容詞 + as + 主詞 + 動詞，表示「雖然…」。",
+      "ex": "Remarkable as the longevity is"
+     },
+     {
+      "pt": "慣用語 conspicuous by their absence",
+      "zh": "因不在而格外顯眼。",
+      "ex": "conspicuous by their absence"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Why does the writer mention the first automobiles?",
+      "opts": [
+       "To show how old some living fish are",
+       "To explain how dams were built",
+       "To compare fish speed with cars"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What can be inferred about the population's future?",
+      "opts": [
+       "It will grow quickly.",
+       "It may decline unless young fish can survive.",
+       "It is safe because the fish live long."
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is the purpose of bomb radiocarbon dating in the study?",
+      "opts": [
+       "To count the fish",
+       "To check the ages estimated from ear stones",
+       "To measure water pollution"
+      ],
+      "a": 1
+     }
+    ],
+    "keySentences": [
+     {
+      "s": "Remarkable as the longevity is, the findings paint a troubling picture.",
+      "target": "longevity"
+     },
+     {
+      "s": "Of the nearly 50 fish sampled, over 60% were more than 90 years old, and younger fish were conspicuous by their absence.",
+      "target": "conspicuous"
+     }
+    ],
+    "targetWords": [
+     "assume",
+     "corroborate",
+     "exploit"
+    ]
+   },
+   {
+    "id": "c1-2",
+    "level": "C1",
+    "kind": "news",
+    "title": "Water Bears and the Red Planet",
+    "zh": "水熊蟲與紅色星球",
+    "source": {
+     "name": "Space.com：Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
+     "url": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say"
+    },
+    "note": "學習用短文，依參考資料改寫成 C1 程度，延伸閱讀請看來源連結。",
+    "paras": [
+     "Famed for their ability to shrug off conditions that would kill almost any other animal, tardigrades may be tougher still than we thought. A study in Astrobiology, led by Corien Bakermans of Penn State Altoona, suggests that dormant water bears could endure on Mars for over a millennium, provided they were sheltered from ultraviolet light.",
+     "The team dehydrated 6,000 tardigrades, coaxing them into a dormant 'tun' state, and exposed them for 28 days to simulated Martian air, regolith and radiation. Only after a 24-hour rehydration did the researchers tally the survivors. The aim was to go beyond earlier work, which had already hinted that minerals in Martian regolith hamper tardigrade activity.",
+     "The results were mixed. Far from proving fatal, the thin atmosphere seemed to help, its oxygen perhaps keeping the animals in their dormant state. A radiation dose of 6,000 Gray, roughly twice what Mars accumulates in 39,000 years, culled all but the most resilient, while untreated regolith was devastating; washed regolith, by contrast, was not.",
+     "Bakermans and her colleagues extrapolated their data into a thousand-year projection, yet they concede that the simulant may not faithfully mirror genuine Martian soil and that some surface conditions went untested."
+    ],
+    "glossary": {
+     "shrug off": {
+      "pos": "phr. v.",
+      "ipa": "/ʃrʌɡ ɔːf/",
+      "zh": "不當一回事；輕鬆擺脫",
+      "def": "to treat something as unimportant or not be affected by it",
+      "ex": "She shrugged off the criticism.",
+      "g": "ability to shrug off... 用 ability + to V 表示「…的能力」。"
+     },
+     "endure": {
+      "pos": "v.",
+      "ipa": "/ɪnˈdʊr/",
+      "zh": "持續存活；忍受",
+      "def": "to continue to exist for a long time",
+      "ex": "The old bridge has endured for centuries.",
+      "g": "could endure 用 could 表示推測的可能性，搭配 provided 條件句。"
+     },
+     "coax": {
+      "pos": "v.",
+      "ipa": "/koʊks/",
+      "zh": "誘使；慢慢促成",
+      "def": "to gently cause something to do or become something",
+      "ex": "He coaxed the cat out of the box.",
+      "g": "coaxing them into... 是分詞片語，coax A into B 表示把 A 慢慢帶入 B 狀態。"
+     },
+     "tally": {
+      "pos": "v.",
+      "ipa": "/ˈtæli/",
+      "zh": "計算；清點",
+      "def": "to count the total number of something",
+      "ex": "We tallied the votes.",
+      "g": "Only after... did the researchers tally 是 Only 置首的倒裝句。"
+     },
+     "fatal": {
+      "pos": "adj.",
+      "ipa": "/ˈfeɪtəl/",
+      "zh": "致命的",
+      "def": "causing death",
+      "ex": "The disease can be fatal.",
+      "g": "Far from proving fatal 意思是「非但不致命」，far from 後接 V-ing。"
+     },
+     "resilient": {
+      "pos": "adj.",
+      "ipa": "/rɪˈzɪljənt/",
+      "zh": "有韌性的",
+      "def": "able to survive or recover from difficult conditions",
+      "ex": "Children are often resilient.",
+      "g": "the most resilient 是最高級，後面省略了 animals。"
+     },
+     "extrapolate": {
+      "pos": "v.",
+      "ipa": "/ɪkˈstræpəleɪt/",
+      "zh": "推斷；外推",
+      "def": "to use known facts to estimate something unknown",
+      "ex": "We can extrapolate future trends from this data.",
+      "g": "extrapolated their data into a projection 表示用數據推算長期結果。"
+     },
+     "concede": {
+      "pos": "v.",
+      "ipa": "/kənˈsiːd/",
+      "zh": "承認",
+      "def": "to admit that something is true, often unwillingly",
+      "ex": "He conceded that he was wrong.",
+      "g": "yet they concede that... 用 yet 帶出研究的限制。"
+     }
+    },
+    "grammar": [
+     {
+      "pt": "Only after 倒裝",
+      "zh": "Only + 副詞子句置首時，主要子句要倒裝（助動詞 did 提前）。",
+      "ex": "Only after a 24-hour rehydration did the researchers tally the survivors"
+     },
+     {
+      "pt": "獨立分詞構句",
+      "zh": "its oxygen perhaps keeping... 有自己的主詞，補充說明原因。",
+      "ex": "its oxygen perhaps keeping the animals in their dormant state"
+     },
+     {
+      "pt": "provided 條件連接詞",
+      "zh": "provided（that）＝ only if。",
+      "ex": "provided they were sheltered from ultraviolet light"
+     },
+     {
+      "pt": "Far from + V-ing",
+      "zh": "表示「非但不…，反而」。",
+      "ex": "Far from proving fatal"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Which factor did the tardigrades handle best?",
+      "opts": [
+       "The thin atmosphere",
+       "Unwashed regolith",
+       "The highest radiation dose"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What does the washed-regolith result imply?",
+      "opts": [
+       "Mars has too much water.",
+       "A substance in the soil, not the soil itself, is the danger.",
+       "Tardigrades need minerals to live."
+      ],
+      "a": 1
+     },
+     {
+      "q": "Why should the 1,000-year figure be treated with caution?",
+      "opts": [
+       "It was based on only one tardigrade.",
+       "The test soil may differ from real Martian soil.",
+       "The study was not published."
+      ],
+      "a": 1
+     }
+    ],
+    "keySentences": [
+     {
+      "s": "Only after a 24-hour rehydration did the researchers tally the survivors.",
+      "target": "tally"
+     },
+     {
+      "s": "Far from proving fatal, the thin atmosphere seemed to help, its oxygen perhaps keeping the animals in their dormant state.",
+      "target": "fatal"
+     }
+    ],
+    "targetWords": [
+     "shrug off",
+     "endure",
+     "coax"
+    ]
+   },
+   {
+    "id": "c1-3",
+    "level": "C1",
+    "kind": "news",
+    "title": "Feeding Taiwan's Sovereign AI",
+    "zh": "為台灣主權 AI 注入資料",
+    "source": {
+     "name": "Focus Taiwan：Taiwan's sovereign AI training corpus grows over tenfold: Ministry",
+     "url": "https://focustaiwan.tw/sci-tech/202612040017"
+    },
+    "note": "學習用短文，依參考資料改寫成 C1 程度，延伸閱讀請看來源連結。",
+    "paras": [
+     "Barely a year after its launch, Taiwan's sovereign AI training corpus has swelled more than tenfold. Announcing the milestone on December 4, the Ministry of Digital Affairs said the collection had grown from 600 million to 6.5 billion tokens, the basic units of text that AI models process.",
+     "Behind the surge lies a broad pooling effort: over 200 government agencies have handed over more than 8,000 datasets. Access has since been extended to heavyweights such as Foxconn, Google and Asustek, alongside the National Science and Technology Council, the Industrial Technology Research Institute and the island's universities. In other words, the corpus is less a single archive than a collective contribution from across the state.",
+     "Why does home-grown data matter so much? Deputy Minister Isabel Hou argued that it captures what generic models tend to miss: Taiwan's history, the texture of daily life, the workings of government and hard-won industrial know-how. One firm, Accelerate Private Machine Intelligence, is already training traditional Chinese models on it, with an eye to the judiciary, cybersecurity and finance.",
+     "Not content to stop there, the ministry plans to refine how data is prepared and uploaded and to court major international AI developers, hoping Taiwan's data will feed into globally competitive models."
+    ],
+    "glossary": {
+     "swell": {
+      "pos": "v.",
+      "ipa": "/swel/",
+      "zh": "膨脹；增加",
+      "def": "to become larger in size or number",
+      "ex": "The crowd swelled to thousands.",
+      "g": "has swelled 是現在完成式；swell 的過去分詞也可寫成 swollen，但表數量增加時常用 swelled。"
+     },
+     "milestone": {
+      "pos": "n.",
+      "ipa": "/ˈmaɪlstoʊn/",
+      "zh": "里程碑",
+      "def": "an important event in the development of something",
+      "ex": "Graduation is a milestone in life.",
+      "g": "Announcing the milestone... 是分詞構句，主詞是後面的 the Ministry。"
+     },
+     "surge": {
+      "pos": "n.",
+      "ipa": "/sɝːdʒ/",
+      "zh": "激增",
+      "def": "a sudden large increase",
+      "ex": "There was a surge in demand.",
+      "g": "Behind the surge lies... 是地方副詞置首的倒裝句。"
+     },
+     "pool": {
+      "pos": "v.",
+      "ipa": "/puːl/",
+      "zh": "集中；匯集",
+      "def": "to collect money or resources from several people for shared use",
+      "ex": "We pooled our money to buy a gift.",
+      "g": "a broad pooling effort 用動名詞 pooling 當形容詞，表示「匯集資源的行動」。"
+     },
+     "capture": {
+      "pos": "v.",
+      "ipa": "/ˈkæptʃɚ/",
+      "zh": "捕捉；呈現",
+      "def": "to show or describe something accurately",
+      "ex": "The photo captures the mood of the city.",
+      "g": "captures what generic models tend to miss 中 what 引導名詞子句當受詞。"
+     },
+     "generic": {
+      "pos": "adj.",
+      "ipa": "/dʒəˈnerɪk/",
+      "zh": "通用的；一般的",
+      "def": "not specific; suitable for many things",
+      "ex": "The answer was too generic.",
+      "g": "generic models 指不針對特定地區或語言設計的通用模型。"
+     },
+     "refine": {
+      "pos": "v.",
+      "ipa": "/rɪˈfaɪn/",
+      "zh": "改進；精煉",
+      "def": "to improve something by making small changes",
+      "ex": "They refined the design.",
+      "g": "plans to refine... and to court... 用兩個不定詞並列。"
+     },
+     "court": {
+      "pos": "v.",
+      "ipa": "/kɔːrt/",
+      "zh": "爭取；拉攏",
+      "def": "to try to win the support of someone",
+      "ex": "The city is courting foreign investors.",
+      "g": "court 在這裡是動詞「爭取合作」，不是「法院」。"
+     }
+    },
+    "grammar": [
+     {
+      "pt": "地方副詞置首倒裝",
+      "zh": "Behind... 放句首，動詞 lies 移到主詞前。",
+      "ex": "Behind the surge lies a broad pooling effort"
+     },
+     {
+      "pt": "分詞構句",
+      "zh": "Announcing... 與主要子句主詞相同，表示同時發生的動作。",
+      "ex": "Announcing the milestone on December 4"
+     },
+     {
+      "pt": "with an eye to",
+      "zh": "慣用語，表示「著眼於；為了…」。",
+      "ex": "with an eye to the judiciary, cybersecurity and finance"
+     },
+     {
+      "pt": "形容詞片語置首",
+      "zh": "Not content to stop there 說明主詞的態度。",
+      "ex": "Not content to stop there"
+     }
+    ],
+    "questions": [
+     {
+      "q": "What does the phrase \"Not content to stop there\" suggest about the ministry?",
+      "opts": [
+       "It is satisfied with the current corpus.",
+       "It wants to keep expanding and improving the project.",
+       "It plans to end the program."
+      ],
+      "a": 1
+     },
+     {
+      "q": "According to Isabel Hou, what is the value of local data?",
+      "opts": [
+       "It is cheaper than foreign data.",
+       "It captures things generic models tend to miss.",
+       "It makes AI models smaller."
+      ],
+      "a": 1
+     },
+     {
+      "q": "What can be inferred from the list of companies with access?",
+      "opts": [
+       "Only small startups are interested.",
+       "Major firms see value in the corpus.",
+       "The data is closed to private companies."
+      ],
+      "a": 1
+     }
+    ],
+    "keySentences": [
+     {
+      "s": "Barely a year after its launch, Taiwan's sovereign AI training corpus has swelled more than tenfold.",
+      "target": "swelled"
+     },
+     {
+      "s": "Behind the surge lies a broad pooling effort: over 200 government agencies have handed over more than 8,000 datasets.",
+      "target": "surge"
+     }
+    ],
+    "targetWords": [
+     "swell",
+     "milestone",
+     "surge"
+    ]
+   },
+   {
+    "id": "c1-4",
+    "level": "C1",
+    "kind": "ted",
+    "title": "Exercise: The Most Transformative Thing You Can Do for Your Brain",
+    "zh": "運動：最能改變大腦的事",
+    "source": {
+     "name": "TED：Wendy Suzuki, The brain-changing benefits of exercise",
+     "url": "https://www.ted.com/talks/wendy_suzuki_the_brain_changing_benefits_of_exercise"
+    },
+    "note": "內容主題取自 TED 熱門演講。內文為學習用改寫，不是講者原話，請看原演講了解細節。",
+    "paras": [
+     "Few talks blend personal confession and neuroscience as deftly as Wendy Suzuki's. A memory researcher at New York University, she recounts how, absorbed in her lab work, she found herself with almost no life outside it and noticeably out of shape.",
+     "What turned things around was not a scientific insight but a decision to take exercise classes. As her fitness improved, so did her mood and, crucially, her ability to focus and remember. Intrigued, she redirected her research to ask how physical activity reshapes the brain.",
+     "Her argument rests on two timescales. In the short term, even a single bout of exercise releases chemicals linked to mood and attention, effects that may linger for a couple of hours. Over the long haul, sustained activity is associated with growth in the hippocampus, a region central to long-term memory, and may shield the brain from the decline that comes with age.",
+     "Rather than prescribing marathons, Suzuki offers a modest target: around 30 minutes, three or four times a week, ideally including aerobic exercise that raises the heart rate. The message, in short, is that moving more is an investment in the mind."
+    ],
+    "glossary": {
+     "deftly": {
+      "pos": "adv.",
+      "ipa": "/ˈdeftli/",
+      "zh": "巧妙地",
+      "def": "in a quick and skillful way",
+      "ex": "She deftly avoided the question.",
+      "g": "as deftly as... 是同等比較，說明這場演講結合得多巧妙。"
+     },
+     "recount": {
+      "pos": "v.",
+      "ipa": "/rɪˈkaʊnt/",
+      "zh": "敘述",
+      "def": "to tell someone about something that happened",
+      "ex": "He recounted his travels in Africa.",
+      "g": "recounts how... 後接 how 引導的名詞子句。"
+     },
+     "absorbed": {
+      "pos": "adj.",
+      "ipa": "/əbˈzɔːrbd/",
+      "zh": "全神貫注的",
+      "def": "giving all your attention to something",
+      "ex": "She was absorbed in her book.",
+      "g": "absorbed in her lab work 是插入的形容詞片語，說明當時狀態。"
+     },
+     "intrigued": {
+      "pos": "adj.",
+      "ipa": "/ɪnˈtriːɡd/",
+      "zh": "好奇的；被吸引的",
+      "def": "very interested in something because it seems strange or new",
+      "ex": "I was intrigued by his story.",
+      "g": "Intrigued 單獨放句首，是過去分詞構句，主詞是 she。"
+     },
+     "linger": {
+      "pos": "v.",
+      "ipa": "/ˈlɪŋɡɚ/",
+      "zh": "持續；逗留",
+      "def": "to continue to exist for longer than expected",
+      "ex": "The smell lingered in the room.",
+      "g": "effects that may linger... 用 may 表示可能性。"
+     },
+     "sustained": {
+      "pos": "adj.",
+      "ipa": "/səˈsteɪnd/",
+      "zh": "持續的",
+      "def": "continuing for a long time",
+      "ex": "Sustained effort leads to success.",
+      "g": "sustained activity 指長期持續的運動，對比前面的 a single bout。"
+     },
+     "prescribe": {
+      "pos": "v.",
+      "ipa": "/prɪˈskraɪb/",
+      "zh": "開（處方）；規定",
+      "def": "to say what someone should do or take",
+      "ex": "The doctor prescribed rest.",
+      "g": "Rather than prescribing... 中 rather than 後接 V-ing。"
+     },
+     "modest": {
+      "pos": "adj.",
+      "ipa": "/ˈmɑːdɪst/",
+      "zh": "不大的；適度的",
+      "def": "not very large or ambitious",
+      "ex": "They live in a modest house.",
+      "g": "a modest target 指容易達成的目標，與 marathons 形成對比。"
+     }
+    },
+    "grammar": [
+     {
+      "pt": "so + 助動詞 + 主詞",
+      "zh": "表示「…也是如此」的倒裝。",
+      "ex": "so did her mood"
+     },
+     {
+      "pt": "分裂句 What... was",
+      "zh": "用 What 子句強調真正的原因。",
+      "ex": "What turned things around was not a scientific insight"
+     },
+     {
+      "pt": "慣用語 over the long haul",
+      "zh": "表示「長期而言」。",
+      "ex": "Over the long haul"
+     },
+     {
+      "pt": "Rather than + V-ing",
+      "zh": "表示「不是…而是」。",
+      "ex": "Rather than prescribing marathons"
+     }
+    ],
+    "questions": [
+     {
+      "q": "What does the writer imply about how Suzuki's research changed?",
+      "opts": [
+       "It was driven by her own experience.",
+       "Her university forced her to change.",
+       "She stopped studying memory entirely."
+      ],
+      "a": 0
+     },
+     {
+      "q": "Why does the article contrast \"a single bout\" with \"sustained activity\"?",
+      "opts": [
+       "To show short-term and long-term effects",
+       "To prove that one workout is enough",
+       "To criticize marathons"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What tone does \"a modest target\" suggest?",
+      "opts": [
+       "The goal is achievable for most people.",
+       "The goal is extremely difficult.",
+       "The goal is only for athletes."
+      ],
+      "a": 0
+     }
+    ],
+    "keySentences": [
+     {
+      "s": "Few talks blend personal confession and neuroscience as deftly as Wendy Suzuki's.",
+      "target": "deftly"
+     },
+     {
+      "s": "Intrigued, she redirected her research to ask how physical activity reshapes the brain.",
+      "target": "Intrigued"
+     }
+    ],
+    "targetWords": [
+     "deftly",
+     "recount",
+     "absorbed"
+    ]
+   }
+  ]
+ }
+}
