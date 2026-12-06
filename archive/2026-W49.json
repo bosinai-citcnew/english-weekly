@@ -2,587 +2,578 @@
  "weekId": "2026-W49",
  "range": "11/30 - 12/06",
  "level": "A2-B1",
- "source": "claude",
+ "bankWeek": 2,
  "articles": [
   {
    "id": "a1",
-   "level": "A2-B1",
    "kind": "news",
-   "title": "A Big Turtle Finds a New Beach",
-   "zh": "大海龜找到新海灘",
+   "title": "Drink More Water",
+   "zh": "多喝水",
    "source": {
-    "name": "ScienceDaily：Facing extinction, the world's largest sea turtle is making a surprising move",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm"
+    "name": "Wikipedia：Drinking water",
+    "url": "https://en.wikipedia.org/wiki/Drinking_water"
    },
    "note": "學習用短文，依參考資料改寫成 A2-B1 程度，延伸閱讀請看來源連結。",
    "paras": [
-    "The leatherback is the biggest sea turtle in the world. In the eastern Pacific Ocean, there are now very few of them. Since the 1980s, their number has fallen by more than 90 percent. Most of these turtles usually lay their eggs on beaches in Mexico and Costa Rica.",
-    "But scientists saw something new in the 2025-2026 season. Many leatherbacks made nests on beaches in Ecuador, more than 1,000 miles to the south. The scientists think the turtles want cooler water, because the ocean is getting warmer. More turtles came to Ecuador in cooler years.",
-    "One female turtle, called Bella, tried to nest near bright streetlights, but the light confused her. Two nights later, she found a quiet beach and laid 47 eggs. In 2026, 134 of her 146 eggs hatched. Scientists say we must protect these beaches to save the turtles."
+    "About sixty percent of the human body is water. We lose water every day when we breathe, sweat and go to the toilet. That is why we need to drink water again and again.",
+    "When we do not drink enough, we may get a headache or feel tired. In hot weather or after sports, the body needs even more water. Many people forget to drink because they are busy.",
+    "Here are some easy ideas. Keep a bottle on your desk. Drink a glass of water with every meal. Eat fruit like watermelon and oranges. Your body will thank you."
    ],
    "glossary": {
-    "nest": {
-     "pos": "n./v.",
-     "ipa": "/nest/",
-     "zh": "巢；築巢",
-     "def": "a place where a bird or animal lays its eggs",
-     "ex": "The bird built a nest in the tree.",
-     "g": "made nests 是名詞複數；tried to nest 則當動詞用，同一個字兩種詞性。"
+    "percent": {
+     "pos": "noun",
+     "ipa": "/pɚˈsent/",
+     "zh": "百分之…",
+     "def": "one part in every hundred",
+     "ex": "Sixty percent of students passed.",
+     "g": "數字 + percent，percent 不加 s。"
     },
-    "hatch": {
-     "pos": "v.",
-     "ipa": "/hætʃ/",
-     "zh": "孵化",
-     "def": "when an egg hatches, a baby animal comes out of it",
-     "ex": "The chicks hatched this morning.",
-     "g": "134 of her 146 eggs hatched：hatch 當不及物動詞，主詞是蛋。"
+    "lose": {
+     "pos": "verb",
+     "ipa": "/luːz/",
+     "zh": "失去",
+     "def": "to stop having something",
+     "ex": "I lost my keys.",
+     "g": "過去式 lost；We lose water 我們流失水分。"
     },
-    "confuse": {
-     "pos": "v.",
-     "ipa": "/kənˈfjuːz/",
-     "zh": "使困惑",
-     "def": "to make someone unable to think clearly or know what to do",
-     "ex": "The new map confused me.",
-     "g": "the light confused her：主詞是「讓人困惑的東西」，人是受詞。"
+    "breathe": {
+     "pos": "verb",
+     "ipa": "/briːð/",
+     "zh": "呼吸",
+     "def": "to take air into your body and let it out",
+     "ex": "Breathe slowly.",
+     "g": "動詞 breathe /iː/，名詞 breath /e/。"
     },
-    "protect": {
-     "pos": "v.",
-     "ipa": "/prəˈtekt/",
-     "zh": "保護",
-     "def": "to keep someone or something safe from harm",
-     "ex": "Sunscreen protects your skin.",
-     "g": "we must protect these beaches：must + 原形動詞，表示「必須」。"
+    "sweat": {
+     "pos": "verb",
+     "ipa": "/swet/",
+     "zh": "流汗",
+     "def": "to make water come out of your skin",
+     "ex": "I sweat a lot in summer.",
+     "g": "過去式 sweated 或 sweat。"
     },
-    "female": {
-     "pos": "adj./n.",
-     "ipa": "/ˈfiːmeɪl/",
-     "zh": "雌性的；女性",
-     "def": "belonging to the sex that can have babies or lay eggs",
-     "ex": "The female cat had four kittens.",
-     "g": "One female turtle：female 放在名詞前當形容詞，說明是母海龜。"
+    "headache": {
+     "pos": "noun",
+     "ipa": "/ˈhed.eɪk/",
+     "zh": "頭痛",
+     "def": "a pain in your head",
+     "ex": "I have a headache.",
+     "g": "get / have a headache。"
     },
-    "season": {
-     "pos": "n.",
-     "ipa": "/ˈsiːzən/",
-     "zh": "季節；時期",
-     "def": "a period of the year when something usually happens",
-     "ex": "Summer is the busy season for hotels.",
-     "g": "in the 2025-2026 season：特定的季節前用 in the。"
+    "enough": {
+     "pos": "adverb",
+     "ipa": "/ɪˈnʌf/",
+     "zh": "足夠地",
+     "def": "as much as needed",
+     "ex": "Did you sleep enough?",
+     "g": "放在動詞後：drink enough。"
     },
-    "ocean": {
-     "pos": "n.",
-     "ipa": "/ˈoʊʃən/",
-     "zh": "海洋",
-     "def": "the very large area of salt water that covers most of the Earth",
-     "ex": "Whales live in the ocean.",
-     "g": "the Pacific Ocean：海洋名稱前要加 the。"
+    "forget": {
+     "pos": "verb",
+     "ipa": "/fɚˈɡet/",
+     "zh": "忘記",
+     "def": "to not remember",
+     "ex": "Don't forget your umbrella.",
+     "g": "forget to + 動詞 = 忘記去做。"
     },
-    "warm": {
-     "pos": "adj.",
-     "ipa": "/wɔːrm/",
-     "zh": "溫暖的",
-     "def": "a little hot, in a pleasant way",
-     "ex": "Drink some warm milk before bed.",
-     "g": "is getting warmer：get + 比較級，表示「變得越來越…」。"
+    "meal": {
+     "pos": "noun",
+     "ipa": "/miːl/",
+     "zh": "一餐",
+     "def": "food eaten at one time, like lunch",
+     "ex": "We have three meals a day.",
+     "g": "with every meal 每餐都…；every 後接單數。"
     }
    },
    "grammar": [
     {
-     "pt": "現在完成式 has + p.p.",
-     "zh": "從過去某時到現在的變化，常和 since 連用。",
-     "ex": "their number has fallen by more than 90 percent"
+     "pt": "That is why…",
+     "zh": "「這就是為什麼…」，說明結果。",
+     "ex": "That is why we need to drink water again and again."
     },
     {
-     "pt": "get + 比較級",
-     "zh": "表示狀態正在慢慢改變。",
-     "ex": "the ocean is getting warmer"
+     "pt": "even + 比較級",
+     "zh": "加強比較：更加…。",
+     "ex": "the body needs even more water"
     },
     {
-     "pt": "try to + 原形動詞",
-     "zh": "表示「試著做某事」，不一定成功。",
-     "ex": "tried to nest near bright streetlights"
+     "pt": "forget to + 原形",
+     "zh": "忘記去做某事。",
+     "ex": "Many people forget to drink because they are busy."
     }
    ],
    "questions": [
     {
-     "q": "Where did many leatherbacks make nests in the 2025-2026 season?",
+     "q": "How much of the human body is water?",
      "opts": [
-      "Mexico",
-      "Ecuador",
-      "Canada"
+      "About 30%",
+      "About 60%",
+      "About 90%"
      ],
      "a": 1
     },
     {
-     "q": "Why do scientists think the turtles moved?",
+     "q": "What may happen if you don't drink enough?",
      "opts": [
-      "They want more food.",
-      "They are afraid of boats.",
-      "They want cooler water."
+      "You get a headache",
+      "You get taller",
+      "You sleep more"
      ],
-     "a": 2
+     "a": 0
     },
     {
-     "q": "What happened the first time Bella tried to nest?",
+     "q": "Which is one easy idea from the article?",
      "opts": [
-      "The streetlights confused her.",
-      "She laid 47 eggs.",
-      "Fishers caught her."
+      "Keep a bottle on your desk",
+      "Drink only soda",
+      "Never eat fruit"
      ],
      "a": 0
     }
    ],
    "keySentences": [
     {
-     "s": "In 2026, 134 of her 146 eggs hatched.",
-     "target": "hatched"
+     "s": "Drink a glass of water with every meal.",
+     "target": "meal"
     },
     {
-     "s": "But scientists saw something new in the 2025-2026 season.",
-     "target": "season"
+     "s": "About sixty percent of the human body is water.",
+     "target": "percent"
     }
    ],
    "targetWords": [
-    "nest",
-    "hatch",
-    "confuse"
+    "percent",
+    "lose",
+    "breathe"
    ]
   },
   {
    "id": "a2",
-   "level": "A2-B1",
    "kind": "news",
-   "title": "When Screens Matter Most for Kids",
-   "zh": "螢幕對孩子影響最大的年紀",
+   "title": "Cities on Two Wheels",
+   "zh": "兩輪上的城市",
    "source": {
-    "name": "ScienceDaily：Scientists identify two ages when children may be most vulnerable to screen time",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm"
+    "name": "Wikipedia：Utility cycling",
+    "url": "https://en.wikipedia.org/wiki/Utility_cycling"
    },
    "note": "學習用短文，依參考資料改寫成 A2-B1 程度，延伸閱讀請看來源連結。",
    "paras": [
-    "Many young children spend a lot of time with phones, tablets and TVs. Health experts say children under 2 should avoid screens, and children aged 2 to 5 should use them for less than one hour a day. A new study asked another question: does the age of the child matter?",
-    "Scientists followed 502 children in Singapore for several years. Children who used more screens at age 1 and at about age 6 later had lower school scores. They also had weaker working memory. This is the skill that helps us hold information in our heads.",
-    "The study does not prove that screens cause these problems. But screen time can take time away from talking, playing and exploring the world. The scientists say that less is better, especially for babies and for children who are starting school."
+    "In many cities, more people are riding bicycles to school and work. Bikes are cheap, quiet and good for the air. Riding a bike is also good exercise, so it helps people stay healthy.",
+    "Some cities build special bike lanes to keep riders safe from cars. Many places also have public bikes. You can rent a bike with a card or a phone app and return it at another station.",
+    "Of course, riders must follow the rules. Wear a helmet, use lights at night and stop at red lights. With care, a bike can be a fast and fun way to get around."
    ],
    "glossary": {
-    "tablet": {
-     "pos": "n.",
-     "ipa": "/ˈtæblət/",
-     "zh": "平板電腦",
-     "def": "a small, flat computer that you use by touching the screen",
-     "ex": "She reads books on her tablet.",
-     "g": "phones, tablets and TVs：三個以上的東西並列，最後兩個用 and 連接。"
+    "ride": {
+     "pos": "verb",
+     "ipa": "/raɪd/",
+     "zh": "騎",
+     "def": "to sit on a bike or horse and control it",
+     "ex": "I ride my bike to school.",
+     "g": "過去式 rode；riding 是 -ing 形。"
     },
-    "avoid": {
-     "pos": "v.",
-     "ipa": "/əˈvɔɪd/",
-     "zh": "避免",
-     "def": "to stay away from something or not do it",
-     "ex": "Try to avoid sugary drinks.",
-     "g": "should avoid screens：avoid 後面直接接名詞或 V-ing。"
+    "cheap": {
+     "pos": "adjective",
+     "ipa": "/tʃiːp/",
+     "zh": "便宜的",
+     "def": "not costing much money",
+     "ex": "Bikes are cheaper than cars.",
+     "g": "比較級 cheaper。"
     },
-    "score": {
-     "pos": "n.",
-     "ipa": "/skɔːr/",
-     "zh": "分數",
-     "def": "the number of points someone gets in a test or game",
-     "ex": "My test score was 85.",
-     "g": "lower school scores：score 是可數名詞，可加 s。"
+    "exercise": {
+     "pos": "noun",
+     "ipa": "/ˈek.sɚ.saɪz/",
+     "zh": "運動",
+     "def": "physical activity to stay healthy",
+     "ex": "Swimming is good exercise.",
+     "g": "當「運動」時常不可數。"
     },
-    "weak": {
-     "pos": "adj.",
-     "ipa": "/wiːk/",
-     "zh": "弱的",
-     "def": "not strong or not good at something",
-     "ex": "My grandfather's legs are weak.",
-     "g": "weaker working memory：weak 的比較級是 weaker。"
+    "lane": {
+     "pos": "noun",
+     "ipa": "/leɪn/",
+     "zh": "車道",
+     "def": "a part of a road for one line of traffic",
+     "ex": "Stay in the bike lane.",
+     "g": "bike lane 自行車道。"
     },
-    "memory": {
-     "pos": "n.",
-     "ipa": "/ˈmeməri/",
-     "zh": "記憶力",
-     "def": "the ability to remember things",
-     "ex": "He has a good memory for names.",
-     "g": "working memory 指「工作記憶」，是暫時記住並使用資訊的能力。"
+    "safe": {
+     "pos": "adjective",
+     "ipa": "/seɪf/",
+     "zh": "安全的",
+     "def": "not in danger",
+     "ex": "Keep your money safe.",
+     "g": "keep + 人 + safe from + 危險。"
     },
-    "prove": {
-     "pos": "v.",
-     "ipa": "/pruːv/",
-     "zh": "證明",
-     "def": "to show that something is true",
-     "ex": "Can you prove that you were home?",
-     "g": "does not prove that…：prove 後接 that 子句，說明證明了什麼。"
+    "rent": {
+     "pos": "verb",
+     "ipa": "/rent/",
+     "zh": "租用",
+     "def": "to pay to use something for a short time",
+     "ex": "We rented a car.",
+     "g": "rent a bike 租一台腳踏車。"
     },
-    "explore": {
-     "pos": "v.",
-     "ipa": "/ɪkˈsplɔːr/",
-     "zh": "探索",
-     "def": "to look around a place to learn about it",
-     "ex": "The kids explored the garden.",
-     "g": "talking, playing and exploring：from 後面的動詞都要用 V-ing。"
+    "helmet": {
+     "pos": "noun",
+     "ipa": "/ˈhel.mət/",
+     "zh": "安全帽",
+     "def": "a hard hat that protects your head",
+     "ex": "Always wear a helmet.",
+     "g": "wear a helmet 戴安全帽。"
     },
-    "follow": {
-     "pos": "v.",
-     "ipa": "/ˈfɑːloʊ/",
-     "zh": "追蹤；跟隨",
-     "def": "to watch or study someone over a period of time",
-     "ex": "Doctors followed the patients for ten years.",
-     "g": "followed 502 children for several years：for + 一段時間，表示持續多久。"
+    "rule": {
+     "pos": "noun",
+     "ipa": "/ruːl/",
+     "zh": "規則",
+     "def": "something that tells you what you must do",
+     "ex": "Follow the school rules.",
+     "g": "follow the rules 遵守規則。"
     }
    },
    "grammar": [
     {
-     "pt": "should + 原形動詞",
-     "zh": "給建議：「應該…」。",
-     "ex": "should use them for less than one hour a day"
+     "pt": "現在進行式表示趨勢",
+     "zh": "more people are riding 表示越來越多人在騎。",
+     "ex": "more people are riding bicycles to school and work"
     },
     {
-     "pt": "關係代名詞 who",
-     "zh": "who 引導子句，說明是哪些孩子。",
-     "ex": "Children who used more screens"
+     "pt": "must + 原形動詞",
+     "zh": "表示必須。",
+     "ex": "riders must follow the rules"
     },
     {
-     "pt": "關係代名詞 that",
-     "zh": "that 子句修飾前面的 skill。",
-     "ex": "This is the skill that helps us hold information"
-    },
-    {
-     "pt": "比較級當名詞片語",
-     "zh": "less is better 是固定說法：「越少越好」。",
-     "ex": "less is better"
+     "pt": "a way to + 原形",
+     "zh": "做某事的方法。",
+     "ex": "a fast and fun way to get around"
     }
    ],
    "questions": [
     {
-     "q": "How many children did the scientists follow?",
+     "q": "Why are bikes good for the air?",
      "opts": [
-      "52",
-      "502",
-      "5,002"
+      "They are quiet and clean",
+      "They are expensive",
+      "They are big"
      ],
-     "a": 1
+     "a": 0
     },
     {
-     "q": "At which ages was screen time linked to lower school scores?",
+     "q": "How can you rent a public bike?",
      "opts": [
-      "2 and 3",
-      "10 and 12",
-      "1 and about 6"
+      "With a card or phone app",
+      "Only with cash",
+      "You can't"
      ],
-     "a": 2
+     "a": 0
     },
     {
-     "q": "What does the study NOT show?",
+     "q": "What should riders wear?",
      "opts": [
-      "That screens directly cause the problems",
-      "That the child's age matters",
-      "That children in Singapore were studied"
+      "A helmet",
+      "A hat",
+      "Sunglasses"
      ],
      "a": 0
     }
    ],
    "keySentences": [
     {
-     "s": "They also had weaker working memory.",
-     "target": "weaker"
+     "s": "Of course, riders must follow the rules.",
+     "target": "riders"
     },
     {
-     "s": "The study does not prove that screens cause these problems.",
-     "target": "prove"
+     "s": "Bikes are cheap, quiet and good for the air.",
+     "target": "cheap"
     }
    ],
    "targetWords": [
-    "tablet",
-    "avoid",
-    "score"
+    "ride",
+    "cheap",
+    "exercise"
    ]
   },
   {
    "id": "a3",
-   "level": "A2-B1",
    "kind": "news",
-   "title": "Smart Chips That Save Energy",
-   "zh": "省電的聰明晶片",
+   "title": "A Night at the Market",
+   "zh": "夜市之夜",
    "source": {
-    "name": "Focus Taiwan：NTU team develops energy-efficient chips for on-device generative AI",
-    "url": "https://focustaiwan.tw/sci-tech/202611250014"
+    "name": "Wikipedia：Night market",
+    "url": "https://en.wikipedia.org/wiki/Night_market"
    },
    "note": "學習用短文，依參考資料改寫成 A2-B1 程度，延伸閱讀請看來源連結。",
    "paras": [
-    "A team at National Taiwan University (NTU) has made two new computer chips. The chips help phones, robots and other machines run generative AI by themselves. Today, many AI tools send data far away to big computer centers, called the cloud.",
-    "Sending data back and forth takes time and uses a lot of energy. The NTU chips try to do only the work that is really needed. It is like reading a long article: first you look for the key words and main ideas.",
-    "AI on a device can answer more quickly and keep private data safer. It can also work better when the internet connection is weak. This could be useful for robots and self-driving cars. The team is now working on a third chip, which was made in October 2026."
+    "Night markets are a big part of life in Taiwan. When the sun goes down, streets fill with food stands, games and bright lights. Families, students and tourists walk slowly and look for something tasty.",
+    "Popular snacks include bubble tea, fried chicken and stinky tofu. Many stands sell small dishes, so people can try many different foods in one night. Prices are usually low.",
+    "Night markets can be crowded and noisy, but that is part of the fun. If you visit, bring some cash, a small bag for trash and an empty stomach!"
    ],
    "glossary": {
-    "chip": {
-     "pos": "n.",
-     "ipa": "/tʃɪp/",
-     "zh": "晶片",
-     "def": "a very small part inside a computer that processes information",
-     "ex": "This phone has a fast chip.",
-     "g": "two new computer chips：computer 當形容詞用，不加 s。"
+    "market": {
+     "pos": "noun",
+     "ipa": "/ˈmɑːr.kɪt/",
+     "zh": "市場",
+     "def": "a place where people buy and sell things",
+     "ex": "We buy fruit at the market.",
+     "g": "night market 夜市。"
     },
-    "robot": {
-     "pos": "n.",
-     "ipa": "/ˈroʊbɑːt/",
-     "zh": "機器人",
-     "def": "a machine that can do work by itself",
-     "ex": "A robot cleans our floor.",
-     "g": "phones, robots and other machines：other + 複數名詞。"
+    "stand": {
+     "pos": "noun",
+     "ipa": "/stænd/",
+     "zh": "攤位",
+     "def": "a small table or shop outside where things are sold",
+     "ex": "a food stand",
+     "g": "food stands 複數。"
     },
-    "energy": {
-     "pos": "n.",
-     "ipa": "/ˈenərdʒi/",
-     "zh": "能源；電力",
-     "def": "power that makes machines work",
-     "ex": "LED lights use less energy.",
-     "g": "a lot of energy：energy 是不可數名詞，用 a lot of 修飾。"
+    "tourist": {
+     "pos": "noun",
+     "ipa": "/ˈtʊr.ɪst/",
+     "zh": "觀光客",
+     "def": "a person who travels for fun",
+     "ex": "Many tourists visit Taipei.",
+     "g": "tour + -ist = 觀光的人。"
     },
-    "device": {
-     "pos": "n.",
-     "ipa": "/dɪˈvaɪs/",
-     "zh": "裝置",
-     "def": "a machine or tool made for a special job",
-     "ex": "Turn off your devices in class.",
-     "g": "AI on a device：指 AI 直接在手機等裝置上執行。"
+    "tasty": {
+     "pos": "adjective",
+     "ipa": "/ˈteɪ.sti/",
+     "zh": "美味的",
+     "def": "having a good flavor",
+     "ex": "This soup is tasty.",
+     "g": "something tasty：形容詞放在 something 後面。"
     },
-    "private": {
-     "pos": "adj.",
-     "ipa": "/ˈpraɪvət/",
-     "zh": "私人的",
-     "def": "only for one person and not for others to see",
-     "ex": "This is a private letter.",
-     "g": "keep private data safer：keep + 受詞 + 形容詞，表示「讓…保持…」。"
+    "snack": {
+     "pos": "noun",
+     "ipa": "/snæk/",
+     "zh": "點心、小吃",
+     "def": "a small amount of food between meals",
+     "ex": "I eat a snack at 3 p.m.",
+     "g": "popular snacks 熱門小吃。"
     },
-    "safe": {
-     "pos": "adj.",
-     "ipa": "/seɪf/",
-     "zh": "安全的",
-     "def": "not in danger",
-     "ex": "Keep your password safe.",
-     "g": "safer 是 safe 的比較級，字尾 e 只加 r。"
+    "fried": {
+     "pos": "adjective",
+     "ipa": "/fraɪd/",
+     "zh": "油炸的",
+     "def": "cooked in hot oil",
+     "ex": "fried rice",
+     "g": "fry 的過去分詞當形容詞。"
     },
-    "connection": {
-     "pos": "n.",
-     "ipa": "/kəˈnekʃən/",
-     "zh": "連線",
-     "def": "a link that lets computers or phones talk to each other",
-     "ex": "The Wi-Fi connection is slow.",
-     "g": "when the internet connection is weak：when 子句說明在什麼情況下。"
+    "crowded": {
+     "pos": "adjective",
+     "ipa": "/ˈkraʊ.dɪd/",
+     "zh": "擁擠的",
+     "def": "full of people",
+     "ex": "The train is crowded.",
+     "g": "crowd 人群 → crowded 擁擠的。"
     },
-    "quick": {
-     "pos": "adj.",
-     "ipa": "/kwɪk/",
-     "zh": "快的",
-     "def": "happening or done fast",
-     "ex": "Let's have a quick lunch.",
-     "g": "answer more quickly：quickly 是副詞，修飾動詞 answer。"
+    "cash": {
+     "pos": "noun",
+     "ipa": "/kæʃ/",
+     "zh": "現金",
+     "def": "money in coins or paper",
+     "ex": "Do you take cash?",
+     "g": "不可數名詞。"
     }
    },
    "grammar": [
     {
-     "pt": "現在完成式",
-     "zh": "表示剛完成、和現在有關的成果。",
-     "ex": "has made two new computer chips"
+     "pt": "When the sun goes down",
+     "zh": "When 子句說明時間。",
+     "ex": "When the sun goes down, streets fill with food stands"
     },
     {
-     "pt": "be like + V-ing",
-     "zh": "用來打比方：「就像…一樣」。",
-     "ex": "It is like reading a long article"
+     "pt": "so 表示結果",
+     "zh": "so 連接原因和結果。",
+     "ex": "Many stands sell small dishes, so people can try many different foods"
     },
     {
-     "pt": "which + 被動語態",
-     "zh": "非限定關係子句補充說明，was made 是被動。",
-     "ex": "which was made in October 2026"
+     "pt": "something + 形容詞",
+     "zh": "something 的形容詞要放後面。",
+     "ex": "look for something tasty"
     }
    ],
    "questions": [
     {
-     "q": "Who made the new chips?",
+     "q": "When do night markets start?",
      "opts": [
-      "Taiwan banks",
-      "A team at NTU",
-      "A company in the cloud"
+      "In the morning",
+      "When the sun goes down",
+      "At noon"
      ],
      "a": 1
     },
     {
-     "q": "Why can AI on a device be good?",
+     "q": "Why can people try many foods in one night?",
      "opts": [
-      "It keeps private data safer.",
-      "It needs more internet.",
-      "It uses more energy."
+      "Dishes are small",
+      "Food is free",
+      "Markets are open all week"
      ],
      "a": 0
     },
     {
-     "q": "What is the NTU way of working like?",
+     "q": "What should you bring?",
      "opts": [
-      "Reading every word twice",
-      "Writing a long article",
-      "Looking for key words first"
+      "Cash",
+      "A big suitcase",
+      "A bike"
      ],
-     "a": 2
+     "a": 0
     }
    ],
    "keySentences": [
     {
-     "s": "This could be useful for robots and self-driving cars.",
-     "target": "robots"
+     "s": "Night markets are a big part of life in Taiwan.",
+     "target": "markets"
     },
     {
-     "s": "The NTU chips try to do only the work that is really needed.",
-     "target": "chips"
+     "s": "Popular snacks include bubble tea, fried chicken and stinky tofu.",
+     "target": "snacks"
     }
    ],
    "targetWords": [
-    "chip",
-    "robot",
-    "energy"
+    "market",
+    "stand",
+    "tourist"
    ]
   },
   {
    "id": "a4",
-   "level": "A2-B1",
    "kind": "ted",
-   "title": "Can Stress Be Your Friend?",
-   "zh": "壓力能成為你的朋友嗎？",
+   "title": "How to spot fake AI photos",
+   "zh": "如何看穿 AI 假照片",
    "source": {
-    "name": "TED：Kelly McGonigal, How to make stress your friend",
-    "url": "https://www.ted.com/talks/kelly_mcgonigal_how_to_make_stress_your_friend"
+    "name": "TED：Hany Farid, How to spot fake AI photos",
+    "url": "https://www.ted.com/talks/hany_farid_how_to_spot_fake_ai_photos"
    },
    "note": "內容主題取自 TED 熱門演講。內文為學習用改寫，不是講者原話，請看原演講了解細節。",
    "paras": [
-    "When we feel stress, our heart beats fast, we breathe quickly and we may start to sweat. Many people think stress is always bad for our health. Psychologist Kelly McGonigal used to think so too, and she taught this idea to others.",
-    "In her popular TED talk, she shares new research with a surprising message. Stress may only hurt us if we believe it is harmful. So she asks us to change how we think about it. A fast heartbeat can be a sign that our body is getting ready for a challenge.",
-    "She also talks about another way to deal with stress: to reach out to other people. When we feel stressed, we can ask friends for help or help others. Being close to people can make us stronger in hard times."
+    "Computers can now make pictures that look very real. In this TED talk, Hany Farid, an expert in digital photos, talks about how fake pictures can fool people online.",
+    "He helps journalists and courts check if a picture is real. He also shares tips that anyone can use. For example, real photos follow the rules of light, shadow and distance, and fake ones often make mistakes.",
+    "The most important tip is simple: slow down. Before you believe or share a shocking picture, stop for a moment and check where it came from."
    ],
    "glossary": {
-    "stress": {
-     "pos": "n.",
-     "ipa": "/stres/",
-     "zh": "壓力",
-     "def": "a feeling of worry because of problems or too much work",
-     "ex": "Exams cause a lot of stress.",
-     "g": "feel stress 和 feel stressed 都可以；stressed 是形容詞。"
+    "expert": {
+     "pos": "noun",
+     "ipa": "/ˈek.spɝːt/",
+     "zh": "專家",
+     "def": "a person who knows a lot about something",
+     "ex": "She is an expert in computers.",
+     "g": "an expert in + 領域。"
     },
-    "breathe": {
-     "pos": "v.",
-     "ipa": "/briːð/",
-     "zh": "呼吸",
-     "def": "to take air into your body and let it out",
-     "ex": "Breathe slowly and relax.",
-     "g": "we breathe quickly：breathe 是動詞，名詞是 breath。"
+    "digital": {
+     "pos": "adjective",
+     "ipa": "/ˈdɪdʒ.ə.t̬əl/",
+     "zh": "數位的",
+     "def": "using computers or electronic technology",
+     "ex": "a digital camera",
+     "g": "digital photos 數位照片。"
     },
-    "sweat": {
-     "pos": "v.",
-     "ipa": "/swet/",
-     "zh": "流汗",
-     "def": "to have water come out of your skin because you are hot or nervous",
-     "ex": "I sweat a lot in summer.",
-     "g": "start to sweat：start 後面接 to V 或 V-ing 都可以。"
+    "online": {
+     "pos": "adverb",
+     "ipa": "/ˈɑːn.laɪn/",
+     "zh": "在網路上",
+     "def": "on the internet",
+     "ex": "I shop online.",
+     "g": "可當副詞或形容詞。"
     },
-    "harmful": {
-     "pos": "adj.",
-     "ipa": "/ˈhɑːrmfəl/",
-     "zh": "有害的",
-     "def": "causing damage or hurt",
-     "ex": "Smoking is harmful to your health.",
-     "g": "believe it is harmful：harm（傷害）+ -ful 變成形容詞。"
+    "journalist": {
+     "pos": "noun",
+     "ipa": "/ˈdʒɝː.nə.lɪst/",
+     "zh": "記者",
+     "def": "a person who writes news",
+     "ex": "The journalist asked many questions.",
+     "g": "-ist 表示從事…的人。"
+    },
+    "shadow": {
+     "pos": "noun",
+     "ipa": "/ˈʃæd.oʊ/",
+     "zh": "影子",
+     "def": "a dark shape made when light is blocked",
+     "ex": "My shadow is long in the evening.",
+     "g": "light and shadow 光與影。"
+    },
+    "mistake": {
+     "pos": "noun",
+     "ipa": "/mɪˈsteɪk/",
+     "zh": "錯誤",
+     "def": "something that is wrong",
+     "ex": "I made a mistake.",
+     "g": "make a mistake 犯錯。"
     },
     "believe": {
-     "pos": "v.",
+     "pos": "verb",
      "ipa": "/bɪˈliːv/",
      "zh": "相信",
      "def": "to think that something is true",
      "ex": "I believe you.",
-     "g": "if we believe it is harmful：if 子句表示條件。"
+     "g": "believe + 東西／人。"
     },
-    "surprising": {
-     "pos": "adj.",
-     "ipa": "/sərˈpraɪzɪŋ/",
-     "zh": "令人驚訝的",
-     "def": "unexpected and making you feel surprised",
-     "ex": "The ending of the movie was surprising.",
-     "g": "a surprising message：-ing 形容詞描述「讓人驚訝的」事物。"
-    },
-    "challenge": {
-     "pos": "n.",
-     "ipa": "/ˈtʃælɪndʒ/",
-     "zh": "挑戰",
-     "def": "something difficult that tests your ability",
-     "ex": "Learning English is a fun challenge.",
-     "g": "getting ready for a challenge：get ready for + 名詞，表示「為…做準備」。"
-    },
-    "reach out": {
-     "pos": "phr. v.",
-     "ipa": "/riːtʃ aʊt/",
-     "zh": "主動聯絡；求助",
-     "def": "to contact people to give or ask for help",
-     "ex": "Reach out to your teacher if you need help.",
-     "g": "to reach out to other people：冒號後用 to V 說明是哪一種方法；reach out to + 人。"
+    "shocking": {
+     "pos": "adjective",
+     "ipa": "/ˈʃɑː.kɪŋ/",
+     "zh": "令人震驚的",
+     "def": "very surprising in a bad way",
+     "ex": "shocking news",
+     "g": "-ing 形容詞形容「事物令人…」。"
     }
    },
    "grammar": [
     {
-     "pt": "used to + 原形動詞",
-     "zh": "過去常常／曾經如此，但現在不同了。",
-     "ex": "used to think so too"
+     "pt": "look + 形容詞",
+     "zh": "看起來…。",
+     "ex": "pictures that look very real"
     },
     {
-     "pt": "if 條件句",
-     "zh": "說明在什麼條件下會發生。",
-     "ex": "if we believe it is harmful"
+     "pt": "check if…",
+     "zh": "確認是否…。",
+     "ex": "check if a picture is real"
     },
     {
-     "pt": "make + 受詞 + 形容詞",
-     "zh": "「使某人變得…」。",
-     "ex": "can make us stronger"
+     "pt": "Before 子句",
+     "zh": "在…之前。",
+     "ex": "Before you believe or share a shocking picture, stop for a moment"
     }
    ],
    "questions": [
     {
-     "q": "What did McGonigal use to teach?",
+     "q": "What is Hany Farid an expert in?",
      "opts": [
-      "Stress is always good.",
-      "Stress is bad for our health.",
-      "Stress does not exist."
-     ],
-     "a": 1
-    },
-    {
-     "q": "According to the talk, when may stress hurt us?",
-     "opts": [
-      "When we believe it is harmful",
-      "When we exercise",
-      "When we sleep"
+      "Digital photos",
+      "Cooking",
+      "Music"
      ],
      "a": 0
     },
     {
-     "q": "What is another way to deal with stress?",
+     "q": "What do real photos follow?",
      "opts": [
-      "Stay alone",
-      "Drink more coffee",
-      "Reach out to other people"
+      "The rules of light and shadow",
+      "Fashion trends",
+      "Song lyrics"
      ],
-     "a": 2
+     "a": 0
+    },
+    {
+     "q": "What is the most important tip?",
+     "opts": [
+      "Slow down and check",
+      "Share quickly",
+      "Never take photos"
+     ],
+     "a": 0
     }
    ],
    "keySentences": [
     {
-     "s": "Stress may only hurt us if we believe it is harmful.",
-     "target": "Stress"
+     "s": "He helps journalists and courts check if a picture is real.",
+     "target": "journalists"
     },
     {
-     "s": "When we feel stressed, we can ask friends for help or help others.",
-     "target": "stressed"
+     "s": "Before you believe or share a shocking picture, stop for a moment and check where it came from.",
+     "target": "believe"
     }
    ],
    "targetWords": [
-    "stress",
-    "breathe",
-    "sweat"
+    "expert",
+    "digital",
+    "online"
    ]
   }
  ],
@@ -592,600 +583,544 @@
     "id": "b2-1",
     "level": "B2",
     "kind": "news",
-    "title": "Leatherbacks Head South for Cooler Shores",
-    "zh": "革龜南移尋找涼爽海岸",
+    "title": "How Much Water Do We Really Need?",
+    "zh": "我們到底需要喝多少水？",
     "source": {
-     "name": "ScienceDaily：Facing extinction, the world's largest sea turtle is making a surprising move",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm"
+     "name": "Wikipedia：Drinking water",
+     "url": "https://en.wikipedia.org/wiki/Drinking_water"
     },
     "note": "學習用短文，依參考資料改寫成 B2 程度，延伸閱讀請看來源連結。",
     "paras": [
-     "Eastern Pacific leatherbacks, the largest sea turtles on Earth, have declined by more than 90 percent since the 1980s, and some experts warn that they could disappear within 60 years. Traditionally, they have nested in Mexico and Costa Rica.",
-     "During the 2025-2026 season, however, researchers recorded an unusual number of nests on beaches in Ecuador, over 1,000 miles away. After examining more than 45 years of records, they found that nesting there increased during La Niña years, when the sea is cooler.",
-     "This suggests that the turtles may be adapting to warming oceans by searching for cooler coasts. Encouragingly, hatching success in Ecuador was similar to that at the older sites.",
-     "Still, the turtles face serious threats, including fishing gear, plastic pollution and the loss of nesting beaches. Researchers argue that local communities should play a central role in protecting them."
+     "Water makes up around 60 percent of an adult's body, and we lose some of it every day through breathing, sweating and going to the toilet. Replacing that water is essential for controlling body temperature and keeping our organs working properly.",
+     "You may have heard that everyone should drink eight glasses a day, but this rule is not based on strong scientific evidence. How much you need depends on your size, how active you are and the climate you live in. A surprising amount also comes from food, especially fruit and vegetables.",
+     "Early signs of dehydration include thirst, headaches and dark yellow urine. For many people around the world, the bigger problem is access: roughly two billion people still do not have a reliable supply of safe drinking water at home."
     ],
     "glossary": {
-     "decline": {
-      "pos": "v.",
-      "ipa": "/dɪˈklaɪn/",
-      "zh": "減少；衰退",
-      "def": "to become smaller in number or amount",
-      "ex": "Sales declined last year.",
-      "g": "have declined by more than 90 percent：by 表示減少的幅度。"
+     "essential": {
+      "pos": "adjective",
+      "ipa": "/ɪˈsen.ʃəl/",
+      "zh": "不可或缺的",
+      "def": "completely necessary",
+      "ex": "Water is essential for life.",
+      "g": "be essential for + 名詞／V-ing。"
      },
-     "traditionally": {
-      "pos": "adv.",
-      "ipa": "/trəˈdɪʃənəli/",
-      "zh": "傳統上；向來",
-      "def": "in the way that has existed for a long time",
-      "ex": "Traditionally, people eat dumplings at this festival.",
-      "g": "放在句首修飾整句，後面加逗號。"
+     "organ": {
+      "pos": "noun",
+      "ipa": "/ˈɔːr.ɡən/",
+      "zh": "器官",
+      "def": "a part of the body with a special job, such as the heart",
+      "ex": "The heart is an organ.",
+      "g": "複數 organs。"
      },
-     "unusual": {
-      "pos": "adj.",
-      "ipa": "/ʌnˈjuːʒuəl/",
-      "zh": "不尋常的",
-      "def": "different from what is normal or expected",
-      "ex": "It's unusual for him to be late.",
-      "g": "an unusual number of nests：un- 字首表示否定，母音開頭用 an。"
+     "evidence": {
+      "pos": "noun",
+      "ipa": "/ˈev.ə.dəns/",
+      "zh": "證據",
+      "def": "facts that show something is true",
+      "ex": "There is no evidence for this.",
+      "g": "不可數名詞；scientific evidence。"
      },
-     "examine": {
-      "pos": "v.",
-      "ipa": "/ɪɡˈzæmɪn/",
-      "zh": "仔細檢查；研究",
-      "def": "to look at something carefully to learn about it",
-      "ex": "The doctor examined my knee.",
-      "g": "After examining…：介系詞 after 後接 V-ing。"
+     "climate": {
+      "pos": "noun",
+      "ipa": "/ˈklaɪ.mət/",
+      "zh": "氣候",
+      "def": "the usual weather in a place",
+      "ex": "a hot climate",
+      "g": "the climate you live in 你住的地方的氣候。"
      },
-     "adapt": {
-      "pos": "v.",
-      "ipa": "/əˈdæpt/",
-      "zh": "適應",
-      "def": "to change your behavior to deal with a new situation",
-      "ex": "Children adapt quickly to new schools.",
-      "g": "adapting to warming oceans：adapt to 的 to 是介系詞，後接名詞。"
+     "dehydration": {
+      "pos": "noun",
+      "ipa": "/ˌdiː.haɪˈdreɪ.ʃən/",
+      "zh": "脫水",
+      "def": "a harmful lack of water in the body",
+      "ex": "Dehydration causes headaches.",
+      "g": "de- + hydration。"
      },
-     "encouragingly": {
-      "pos": "adv.",
-      "ipa": "/ɪnˈkɜːrɪdʒɪŋli/",
-      "zh": "令人鼓舞的是",
-      "def": "in a way that gives hope",
-      "ex": "Encouragingly, more students joined this year.",
-      "g": "句首副詞表達作者的態度：這是好消息。"
+     "thirst": {
+      "pos": "noun",
+      "ipa": "/θɝːst/",
+      "zh": "口渴",
+      "def": "the feeling of needing to drink",
+      "ex": "I have a terrible thirst.",
+      "g": "形容詞 thirsty。"
      },
-     "threat": {
-      "pos": "n.",
-      "ipa": "/θret/",
-      "zh": "威脅",
-      "def": "something that may cause harm or danger",
-      "ex": "Pollution is a threat to wildlife.",
-      "g": "face serious threats：face 當動詞，表示「面臨」。"
-     },
-     "pollution": {
-      "pos": "n.",
-      "ipa": "/pəˈluːʃən/",
-      "zh": "汙染",
-      "def": "damage to air, water or land caused by harmful substances",
-      "ex": "Air pollution is bad in big cities.",
-      "g": "plastic pollution：plastic 修飾 pollution，表示汙染的種類。"
+     "access": {
+      "pos": "noun",
+      "ipa": "/ˈæk.ses/",
+      "zh": "取得的機會",
+      "def": "the right or chance to use something",
+      "ex": "access to clean water",
+      "g": "access to + 名詞。"
      }
     },
     "grammar": [
      {
-      "pt": "could 表可能性",
-      "zh": "could + 原形動詞表示未來可能發生的事。",
-      "ex": "could disappear within 60 years"
+      "pt": "make up",
+      "zh": "構成、占（比例）。",
+      "ex": "Water makes up around 60 percent of an adult's body"
      },
      {
-      "pt": "關係副詞 when",
-      "zh": "補充說明是什麼樣的年份。",
-      "ex": "when the sea is cooler"
+      "pt": "depend on + 名詞子句",
+      "zh": "取決於…（後接 how/what 子句）。",
+      "ex": "How much you need depends on your size"
      },
      {
-      "pt": "may be + V-ing",
-      "zh": "推測某事正在發生。",
-      "ex": "may be adapting to warming oceans"
-     },
-     {
-      "pt": "including + 名詞",
-      "zh": "列舉例子，表示「包括…」。",
-      "ex": "including fishing gear"
+      "pt": "名詞子句當主詞",
+      "zh": "How much you need 整句當主詞。",
+      "ex": "How much you need depends on your size, how active you are and the climate you live in."
      }
     ],
     "questions": [
      {
-      "q": "What did the long-term records from Ecuador show?",
+      "q": "Why does the body need to replace water?",
       "opts": [
-       "Nesting stopped after the 1980s.",
-       "Nesting increased in cooler La Niña years.",
-       "Turtles avoided Ecuador completely."
-      ],
-      "a": 1
-     },
-     {
-      "q": "How did hatching success in Ecuador compare with the older sites?",
-      "opts": [
-       "It was similar.",
-       "It was much lower.",
-       "It could not be measured."
+       "To control temperature and keep organs working",
+       "To make us taller",
+       "To stop us breathing"
       ],
       "a": 0
      },
      {
-      "q": "Who do researchers think should play a central role in protecting the turtles?",
+      "q": "What does the text say about 'eight glasses a day'?",
       "opts": [
-       "Tourists",
-       "Fishing companies",
-       "Local communities"
+       "It is not based on strong evidence",
+       "It is the law",
+       "It is too little for everyone"
       ],
-      "a": 2
+      "a": 0
+     },
+     {
+      "q": "What is the bigger problem for many people worldwide?",
+      "opts": [
+       "Access to safe drinking water",
+       "Drinking too much water",
+       "Too many fruit"
+      ],
+      "a": 0
      }
     ],
     "keySentences": [
      {
-      "s": "Traditionally, they have nested in Mexico and Costa Rica.",
-      "target": "Traditionally"
+      "s": "Early signs of dehydration include thirst, headaches and dark yellow urine.",
+      "target": "dehydration"
      },
      {
-      "s": "Encouragingly, hatching success in Ecuador was similar to that at the older sites.",
-      "target": "Encouragingly"
+      "s": "How much you need depends on your size, how active you are and the climate you live in.",
+      "target": "climate"
      }
     ],
     "targetWords": [
-     "decline",
-     "traditionally",
-     "unusual"
+     "essential",
+     "organ",
+     "evidence"
     ]
    },
    {
     "id": "b2-2",
     "level": "B2",
     "kind": "news",
-    "title": "Timing Matters in Children's Screen Use",
-    "zh": "兒童使用螢幕，時機很重要",
+    "title": "Why More Cities Are Choosing Bikes",
+    "zh": "為什麼越來越多城市選擇自行車",
     "source": {
-     "name": "ScienceDaily：Scientists identify two ages when children may be most vulnerable to screen time",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm"
+     "name": "Wikipedia：Utility cycling",
+     "url": "https://en.wikipedia.org/wiki/Utility_cycling"
     },
     "note": "學習用短文，依參考資料改寫成 B2 程度，延伸閱讀請看來源連結。",
     "paras": [
-     "Most advice about children's screen use focuses on how many hours they spend in front of a device. A new study from France's Inserm and the National University of Singapore suggests that the timing of that exposure may be just as important.",
-     "Researchers analyzed data from 502 children who were followed for several years. Those who had more screen time at age 1 and around age 6, when formal schooling usually begins, tended to have lower academic achievement and poorer working memory later on.",
-     "Interestingly, screen use at ages 2 and 3 showed no significant link. The authors believe screens may replace activities that build key skills, such as conversations with caregivers and imaginative play.",
-     "Although the study cannot prove cause and effect, the researchers conclude that less is better and that healthy habits should start early, with extra attention when children begin school."
+     "In cities such as Amsterdam and Copenhagen, the bicycle is not just a hobby but a normal way to get to work, school and the shops. Cycling for everyday trips like these is known as utility cycling, and more cities are trying to encourage it.",
+     "The benefits are easy to see. Bikes take up little space, produce no exhaust fumes and give riders regular exercise. For short journeys in busy areas, they are often quicker than cars stuck in traffic.",
+     "However, people will only switch to cycling if they feel safe. That is why successful cities invest in protected bike lanes, secure parking and public bike-sharing systems like Taiwan's YouBike. Electric bikes are also making longer or hillier trips possible for many riders."
     ],
     "glossary": {
-     "timing": {
-      "pos": "n.",
-      "ipa": "/ˈtaɪmɪŋ/",
-      "zh": "時機",
-      "def": "the time when something happens or is done",
-      "ex": "The timing of the meeting was perfect.",
-      "g": "the timing of that exposure：of 說明是什麼的時機。"
+     "hobby": {
+      "pos": "noun",
+      "ipa": "/ˈhɑː.bi/",
+      "zh": "嗜好",
+      "def": "an activity you do for fun in your free time",
+      "ex": "My hobby is painting.",
+      "g": "not just a hobby but… 不只是嗜好而是…。"
      },
-     "exposure": {
-      "pos": "n.",
-      "ipa": "/ɪkˈspoʊʒər/",
-      "zh": "接觸；暴露",
-      "def": "the state of being in contact with something",
-      "ex": "Too much sun exposure is bad for your skin.",
-      "g": "exposure 是 expose 的名詞，這裡指接觸螢幕的程度。"
+     "encourage": {
+      "pos": "verb",
+      "ipa": "/ɪnˈkɝː.ɪdʒ/",
+      "zh": "鼓勵",
+      "def": "to make someone more likely to do something",
+      "ex": "Parents encourage children to read.",
+      "g": "encourage + 名詞／人 to V。"
      },
-     "analyze": {
-      "pos": "v.",
-      "ipa": "/ˈænəlaɪz/",
-      "zh": "分析",
-      "def": "to study something in detail to understand it",
-      "ex": "We analyzed the test results.",
-      "g": "analyzed data from 502 children：from 說明資料來源。"
+     "exhaust": {
+      "pos": "noun",
+      "ipa": "/ɪɡˈzɑːst/",
+      "zh": "廢氣",
+      "def": "waste gas from an engine",
+      "ex": "car exhaust",
+      "g": "exhaust fumes 排放的廢氣。"
      },
-     "formal": {
-      "pos": "adj.",
-      "ipa": "/ˈfɔːrməl/",
-      "zh": "正式的",
-      "def": "official and following accepted rules",
-      "ex": "He has no formal training in art.",
-      "g": "formal schooling 指正式的學校教育（上小學）。"
+     "journey": {
+      "pos": "noun",
+      "ipa": "/ˈdʒɝː.ni/",
+      "zh": "旅程、路程",
+      "def": "a trip from one place to another",
+      "ex": "a short journey",
+      "g": "short journeys 短程移動。"
      },
-     "achievement": {
-      "pos": "n.",
-      "ipa": "/əˈtʃiːvmənt/",
-      "zh": "成就；成績",
-      "def": "something good that you succeed in doing",
-      "ex": "Winning the prize was a great achievement.",
-      "g": "academic achievement 是「學業成績」的常見說法。"
+     "switch": {
+      "pos": "verb",
+      "ipa": "/swɪtʃ/",
+      "zh": "轉換",
+      "def": "to change from one thing to another",
+      "ex": "She switched to tea.",
+      "g": "switch to + 名詞。"
      },
-     "significant": {
-      "pos": "adj.",
-      "ipa": "/sɪɡˈnɪfɪkənt/",
-      "zh": "顯著的；重要的",
-      "def": "large or important enough to have an effect",
-      "ex": "There was a significant change in prices.",
-      "g": "no significant link：研究中常用，表示「沒有明顯關聯」。"
+     "invest": {
+      "pos": "verb",
+      "ipa": "/ɪnˈvest/",
+      "zh": "投資",
+      "def": "to spend money to improve something",
+      "ex": "The city invests in schools.",
+      "g": "invest in + 名詞。"
      },
-     "caregiver": {
-      "pos": "n.",
-      "ipa": "/ˈkerˌɡɪvər/",
-      "zh": "照顧者",
-      "def": "a person who looks after a child or a sick person",
-      "ex": "Grandparents are often caregivers.",
-      "g": "conversations with caregivers：with 表示對象。"
-     },
-     "imaginative": {
-      "pos": "adj.",
-      "ipa": "/ɪˈmædʒɪnətɪv/",
-      "zh": "富有想像力的",
-      "def": "using new and creative ideas",
-      "ex": "Kids enjoy imaginative games.",
-      "g": "imaginative play 指假扮、想像的遊戲。"
+     "protected": {
+      "pos": "adjective",
+      "ipa": "/prəˈtek.tɪd/",
+      "zh": "受保護的",
+      "def": "kept safe from harm",
+      "ex": "protected bike lanes",
+      "g": "protected 有實體分隔的。"
      }
     },
     "grammar": [
      {
-      "pt": "just as + 形容詞",
-      "zh": "as…as 比較，表示「一樣…」，後面省略比較對象。",
-      "ex": "may be just as important"
+      "pt": "not just A but B",
+      "zh": "不只是 A，而是 B。",
+      "ex": "the bicycle is not just a hobby but a normal way to get to work"
      },
      {
-      "pt": "關係副詞 when",
-      "zh": "補充說明 age 6 是什麼時候。",
-      "ex": "when formal schooling usually begins"
+      "pt": "be known as",
+      "zh": "被稱為…。",
+      "ex": "Cycling for everyday trips like these is known as utility cycling"
      },
      {
-      "pt": "tend to + 原形動詞",
-      "zh": "表示「往往、傾向於」。",
-      "ex": "tended to have lower academic achievement"
-     },
-     {
-      "pt": "Although 讓步子句",
-      "zh": "「雖然…，但是…」，主要子句不再加 but。",
-      "ex": "Although the study cannot prove cause and effect"
+      "pt": "only… if…",
+      "zh": "只有在…的時候才…。",
+      "ex": "people will only switch to cycling if they feel safe"
      }
     ],
     "questions": [
      {
-      "q": "What is the main idea of the study?",
+      "q": "What is utility cycling?",
       "opts": [
-       "Screens are harmless for all children.",
-       "When children use screens may matter as much as how long.",
-       "Older children need more screen time."
+       "Cycling for everyday trips",
+       "Racing bikes",
+       "Fixing bikes"
       ],
-      "a": 1
+      "a": 0
      },
      {
-      "q": "What did researchers find about ages 2 and 3?",
+      "q": "Which benefit of bikes is mentioned?",
       "opts": [
-       "The link was the strongest.",
-       "Those ages were not studied.",
-       "There was no significant link."
+       "They produce no exhaust fumes",
+       "They are faster on highways",
+       "They carry many passengers"
       ],
-      "a": 2
+      "a": 0
      },
      {
-      "q": "According to the authors, why might screens affect learning?",
+      "q": "What do people need before they switch to cycling?",
       "opts": [
-       "They may replace conversations and play.",
-       "They damage children's eyes.",
-       "They make children sleep too much."
+       "To feel safe",
+       "Expensive bikes",
+       "Long holidays"
       ],
       "a": 0
      }
     ],
     "keySentences": [
      {
-      "s": "Interestingly, screen use at ages 2 and 3 showed no significant link.",
-      "target": "significant"
+      "s": "However, people will only switch to cycling if they feel safe.",
+      "target": "switch"
      },
      {
-      "s": "Researchers analyzed data from 502 children who were followed for several years.",
-      "target": "analyzed"
+      "s": "For short journeys in busy areas, they are often quicker than cars stuck in traffic.",
+      "target": "journeys"
      }
     ],
     "targetWords": [
-     "timing",
-     "exposure",
-     "analyze"
+     "hobby",
+     "encourage",
+     "exhaust"
     ]
    },
    {
     "id": "b2-3",
     "level": "B2",
     "kind": "news",
-    "title": "NTU Chips Bring Generative AI to Devices",
-    "zh": "台大晶片讓生成式 AI 在裝置上執行",
+    "title": "Why Night Markets Are So Special",
+    "zh": "夜市為什麼這麼特別",
     "source": {
-     "name": "Focus Taiwan：NTU team develops energy-efficient chips for on-device generative AI",
-     "url": "https://focustaiwan.tw/sci-tech/202611250014"
+     "name": "Wikipedia：Night market",
+     "url": "https://en.wikipedia.org/wiki/Night_market"
     },
     "note": "學習用短文，依參考資料改寫成 B2 程度，延伸閱讀請看來源連結。",
     "paras": [
-     "Researchers at National Taiwan University have developed two generations of energy-efficient chips that allow generative AI to run directly on devices instead of relying on distant data centers, Taiwan's National Science and Technology Council announced on November 25.",
-     "The team, led by professor Yang Chia-hsiang, designed processors that cut unnecessary calculations. The council compared this to reading a long article by first picking out its keywords and main points rather than treating every word equally.",
-     "Running AI on smartphones, robots or unmanned vehicles has clear advantages. Responses can be faster, personal data can stay on the device, and the system keeps working even when connections are unreliable.",
-     "Building on this progress, the team produced a third chip in October 2026 using a more advanced 16-nanometer process. It aims to ease memory bottlenecks during AI tasks."
+     "When the sun goes down in Taiwan, quiet streets often turn into busy night markets. Famous ones such as Shilin and Raohe in Taipei attract both locals and tourists, who come to eat, shop and play games under bright lights.",
+     "Food is the main attraction. Visitors can wander from stall to stall, trying small portions of stinky tofu, oyster omelets, grilled squid and bubble tea. Because prices are low, it is easy to sample many different dishes in one evening.",
+     "Night markets are also an important part of social life. Families stroll together after dinner, friends meet up after work, and small vendors earn a living. Similar evening markets can be found across Asia, but many travelers say Taiwan's are among the liveliest."
     ],
     "glossary": {
-     "efficient": {
-      "pos": "adj.",
-      "ipa": "/ɪˈfɪʃənt/",
-      "zh": "有效率的",
-      "def": "working well without wasting time or energy",
-      "ex": "This car is very fuel-efficient.",
-      "g": "energy-efficient：名詞 + efficient 組成複合形容詞，表示「…方面有效率的」。"
+     "attract": {
+      "pos": "verb",
+      "ipa": "/əˈtrækt/",
+      "zh": "吸引",
+      "def": "to make people want to come",
+      "ex": "The beach attracts tourists.",
+      "g": "attract + 人。"
      },
-     "rely": {
-      "pos": "v.",
-      "ipa": "/rɪˈlaɪ/",
-      "zh": "依賴",
-      "def": "to need someone or something in order to work or succeed",
-      "ex": "Many people rely on their phones.",
-      "g": "instead of relying on…：instead of 後接 V-ing；rely 固定搭配 on。"
+     "attraction": {
+      "pos": "noun",
+      "ipa": "/əˈtræk.ʃən/",
+      "zh": "吸引人的事物",
+      "def": "something that makes people want to go somewhere",
+      "ex": "a tourist attraction",
+      "g": "the main attraction 最大賣點。"
      },
-     "distant": {
-      "pos": "adj.",
-      "ipa": "/ˈdɪstənt/",
-      "zh": "遙遠的",
-      "def": "far away in space or time",
-      "ex": "They live in a distant village.",
-      "g": "distant data centers：形容詞放名詞前。"
+     "wander": {
+      "pos": "verb",
+      "ipa": "/ˈwɑːn.dɚ/",
+      "zh": "閒逛",
+      "def": "to walk around slowly without a clear purpose",
+      "ex": "We wandered around the town.",
+      "g": "wander from A to B。"
      },
-     "unnecessary": {
-      "pos": "adj.",
-      "ipa": "/ʌnˈnesəseri/",
-      "zh": "不必要的",
-      "def": "not needed",
-      "ex": "Avoid unnecessary spending.",
-      "g": "cut unnecessary calculations：un- 表否定。"
+     "portion": {
+      "pos": "noun",
+      "ipa": "/ˈpɔːr.ʃən/",
+      "zh": "一份（食物）",
+      "def": "an amount of food for one person",
+      "ex": "a small portion of rice",
+      "g": "small portions 小份量。"
      },
-     "advantage": {
-      "pos": "n.",
-      "ipa": "/ədˈvæntɪdʒ/",
-      "zh": "優點；好處",
-      "def": "something that helps you or makes you more successful",
-      "ex": "Speaking two languages is an advantage.",
-      "g": "has clear advantages：動名詞片語 Running AI… 當主詞，動詞用單數 has。"
+     "sample": {
+      "pos": "verb",
+      "ipa": "/ˈsæm.pəl/",
+      "zh": "品嚐、試吃",
+      "def": "to try a little of something",
+      "ex": "Sample the local food.",
+      "g": "sample many dishes 吃多種小吃。"
      },
-     "unreliable": {
-      "pos": "adj.",
-      "ipa": "/ˌʌnrɪˈlaɪəbəl/",
-      "zh": "不可靠的",
-      "def": "not able to be trusted to work well",
-      "ex": "The old bus is unreliable.",
-      "g": "connections are unreliable：rely → reliable → unreliable 的字形變化。"
+     "stroll": {
+      "pos": "verb",
+      "ipa": "/stroʊl/",
+      "zh": "散步",
+      "def": "to walk slowly and relaxedly",
+      "ex": "We strolled along the river.",
+      "g": "stroll together 一起散步。"
      },
-     "bottleneck": {
-      "pos": "n.",
-      "ipa": "/ˈbɑːtəlnek/",
-      "zh": "瓶頸",
-      "def": "something that slows down a process",
-      "ex": "Slow approval is the main bottleneck.",
-      "g": "memory bottlenecks：比喻資料像瓶口一樣卡住，流不過去。"
-     },
-     "ease": {
-      "pos": "v.",
-      "ipa": "/iːz/",
-      "zh": "緩解；減輕",
-      "def": "to make something less difficult or serious",
-      "ex": "The medicine eased the pain.",
-      "g": "aims to ease…：aim to + 原形動詞，表示目標。"
+     "vendor": {
+      "pos": "noun",
+      "ipa": "/ˈven.dɚ/",
+      "zh": "小販",
+      "def": "a person who sells things, often in the street",
+      "ex": "a street vendor",
+      "g": "small vendors 小攤販。"
      }
     },
     "grammar": [
      {
-      "pt": "instead of + V-ing",
-      "zh": "「而不是…」，後面接動名詞。",
-      "ex": "instead of relying on distant data centers"
+      "pt": "turn into",
+      "zh": "變成…。",
+      "ex": "quiet streets often turn into busy night markets"
      },
      {
-      "pt": "過去分詞片語修飾名詞",
-      "zh": "led by… 是省略的關係子句（who was led by）。",
-      "ex": "led by professor Yang Chia-hsiang"
+      "pt": "非限定關係子句 who",
+      "zh": "補充說明 locals and tourists。",
+      "ex": "attract both locals and tourists, who come to eat, shop and play games"
      },
      {
-      "pt": "rather than + V-ing",
-      "zh": "表示對比：「而不是…」。",
-      "ex": "rather than treating every word equally"
-     },
-     {
-      "pt": "分詞構句",
-      "zh": "Building on… 說明在什麼基礎上，主詞與主要子句相同。",
-      "ex": "Building on this progress"
+      "pt": "be among the + 最高級",
+      "zh": "是最…之一。",
+      "ex": "many travelers say Taiwan's are among the liveliest"
      }
     ],
     "questions": [
      {
-      "q": "What do the NTU chips mainly make possible?",
+      "q": "What is the main attraction of night markets?",
       "opts": [
-       "Bigger cloud data centers",
-       "Running generative AI directly on devices",
-       "Cheaper smartphones"
-      ],
-      "a": 1
-     },
-     {
-      "q": "What did the council compare the chips' method to?",
-      "opts": [
-       "Picking out the keywords of an article first",
-       "Reading every word slowly",
-       "Writing a summary at the end"
+       "Food",
+       "Museums",
+       "Hotels"
       ],
       "a": 0
      },
      {
-      "q": "Which advantage is NOT mentioned?",
+      "q": "Why is it easy to try many dishes?",
       "opts": [
-       "Faster responses",
-       "Keeping data on the device",
-       "Lower phone prices"
+       "Prices are low",
+       "Food is free",
+       "The markets are open all day"
       ],
-      "a": 2
+      "a": 0
+     },
+     {
+      "q": "Who earns a living at night markets?",
+      "opts": [
+       "Small vendors",
+       "Bank workers",
+       "Teachers"
+      ],
+      "a": 0
      }
     ],
     "keySentences": [
      {
-      "s": "It aims to ease memory bottlenecks during AI tasks.",
-      "target": "bottlenecks"
+      "s": "Food is the main attraction.",
+      "target": "attraction"
      },
      {
-      "s": "Running AI on smartphones, robots or unmanned vehicles has clear advantages.",
-      "target": "advantages"
+      "s": "Because prices are low, it is easy to sample many different dishes in one evening.",
+      "target": "sample"
      }
     ],
     "targetWords": [
-     "efficient",
-     "rely",
-     "distant"
+     "attract",
+     "attraction",
+     "wander"
     ]
    },
    {
     "id": "b2-4",
     "level": "B2",
     "kind": "ted",
-    "title": "Rethinking Stress",
-    "zh": "重新看待壓力",
+    "title": "Can You Tell If a Photo Is Fake?",
+    "zh": "你分得出照片是假的嗎？",
     "source": {
-     "name": "TED：Kelly McGonigal, How to make stress your friend",
-     "url": "https://www.ted.com/talks/kelly_mcgonigal_how_to_make_stress_your_friend"
+     "name": "TED：Hany Farid, How to spot fake AI photos",
+     "url": "https://www.ted.com/talks/hany_farid_how_to_spot_fake_ai_photos"
     },
     "note": "內容主題取自 TED 熱門演講。內文為學習用改寫，不是講者原話，請看原演講了解細節。",
     "paras": [
-     "A pounding heart, rapid breathing and a sweaty forehead are familiar signs of stress, which is widely regarded as a threat to public health. In one of TED's most-watched talks, health psychologist Kelly McGonigal challenges this view.",
-     "McGonigal admits that she once told people stress would make them ill. However, she describes research suggesting that stress may be harmful mainly for those who believe it is. In other words, our attitude toward stress may matter as much as the stress itself.",
-     "Instead of trying to eliminate stress, she encourages listeners to see their body's reaction as a sign that it is preparing them to meet a challenge.",
-     "She also highlights a less obvious way of coping: reaching out to others. Connecting with people and supporting them, she argues, can help us become more resilient under pressure."
+     "AI tools can now create realistic photos of events that never happened. In his TED talk, Hany Farid, a professor who has spent decades studying digital images, explains how experts try to tell real pictures from fake ones.",
+     "Some clues are hidden in the physics of the scene. In a real photo, shadows and parallel lines follow consistent rules, while AI-generated images often get these details slightly wrong. Experts also study tiny patterns of noise in the image that ordinary viewers cannot see.",
+     "Farid warns that most of us cannot reliably spot fakes with our own eyes. His advice is to slow down before sharing something shocking, check where it came from and rely on trustworthy sources. Avoiding becoming part of the problem, he suggests, is something everyone can do."
     ],
     "glossary": {
-     "pounding": {
-      "pos": "adj.",
-      "ipa": "/ˈpaʊndɪŋ/",
-      "zh": "猛烈跳動的",
-      "def": "beating very hard and fast",
-      "ex": "I woke up with a pounding headache.",
-      "g": "A pounding heart：-ing 形容詞描述正在劇烈跳動的心臟。"
+     "realistic": {
+      "pos": "adjective",
+      "ipa": "/ˌriː.əˈlɪs.tɪk/",
+      "zh": "逼真的",
+      "def": "looking like the real thing",
+      "ex": "a realistic painting",
+      "g": "real + -istic。"
      },
-     "regard": {
-      "pos": "v.",
-      "ipa": "/rɪˈɡɑːrd/",
-      "zh": "認為；看待",
-      "def": "to think of someone or something in a particular way",
-      "ex": "She is regarded as a great writer.",
-      "g": "is widely regarded as…：被動語態，as 後接身分或看法。"
+     "decade": {
+      "pos": "noun",
+      "ipa": "/ˈdek.eɪd/",
+      "zh": "十年",
+      "def": "a period of ten years",
+      "ex": "for two decades",
+      "g": "spent decades 花了幾十年。"
      },
-     "admit": {
-      "pos": "v.",
-      "ipa": "/ədˈmɪt/",
-      "zh": "承認",
-      "def": "to agree that something is true, often unwillingly",
-      "ex": "He admitted that he was wrong.",
-      "g": "admits that she once told…：admit 後接 that 子句。"
+     "clue": {
+      "pos": "noun",
+      "ipa": "/kluː/",
+      "zh": "線索",
+      "def": "a sign that helps you find an answer",
+      "ex": "The police found a clue.",
+      "g": "clues are hidden in… 線索藏在…。"
      },
-     "eliminate": {
-      "pos": "v.",
-      "ipa": "/ɪˈlɪmɪneɪt/",
-      "zh": "消除",
-      "def": "to remove something completely",
-      "ex": "We need to eliminate errors.",
-      "g": "trying to eliminate stress：try to V 表示「設法…」。"
+     "consistent": {
+      "pos": "adjective",
+      "ipa": "/kənˈsɪs.tənt/",
+      "zh": "一致的",
+      "def": "always following the same pattern",
+      "ex": "consistent results",
+      "g": "follow consistent rules 遵循一致的規則。"
      },
-     "encourage": {
-      "pos": "v.",
-      "ipa": "/ɪnˈkɜːrɪdʒ/",
-      "zh": "鼓勵",
-      "def": "to give someone support or advice to do something",
-      "ex": "My parents encouraged me to travel.",
-      "g": "encourages listeners to see…：encourage + 人 + to V。"
+     "reliably": {
+      "pos": "adverb",
+      "ipa": "/rɪˈlaɪ.ə.bli/",
+      "zh": "可靠地",
+      "def": "in a way that can be trusted",
+      "ex": "The machine works reliably.",
+      "g": "reliable + -ly。"
      },
-     "obvious": {
-      "pos": "adj.",
-      "ipa": "/ˈɑːbviəs/",
-      "zh": "明顯的",
-      "def": "easy to see or understand",
-      "ex": "The answer is obvious.",
-      "g": "a less obvious way：less + 形容詞，表示「比較不…」。"
+     "shocking": {
+      "pos": "adjective",
+      "ipa": "/ˈʃɑː.kɪŋ/",
+      "zh": "令人震驚的",
+      "def": "very surprising and upsetting",
+      "ex": "shocking news",
+      "g": "something shocking 形容詞放在 something 後。"
      },
-     "cope": {
-      "pos": "v.",
-      "ipa": "/koʊp/",
-      "zh": "應付；處理",
-      "def": "to deal successfully with a difficult situation",
-      "ex": "She coped well with the pressure.",
-      "g": "a way of coping：of 後接 V-ing；cope 常搭配 with。"
-     },
-     "resilient": {
-      "pos": "adj.",
-      "ipa": "/rɪˈzɪliənt/",
-      "zh": "有韌性的；能迅速恢復的",
-      "def": "able to recover quickly from difficulties",
-      "ex": "Children are often very resilient.",
-      "g": "become more resilient under pressure：under pressure 表示「在壓力下」。"
+     "trustworthy": {
+      "pos": "adjective",
+      "ipa": "/ˈtrʌstˌwɝː.ði/",
+      "zh": "值得信賴的",
+      "def": "able to be trusted",
+      "ex": "a trustworthy friend",
+      "g": "trust + worthy。"
      }
     },
     "grammar": [
      {
-      "pt": "被動語態 be regarded as",
-      "zh": "「被視為…」，常和 widely 連用。",
-      "ex": "is widely regarded as a threat to public health"
+      "pt": "tell A from B",
+      "zh": "分辨 A 和 B。",
+      "ex": "how experts try to tell real pictures from fake ones"
      },
      {
-      "pt": "現在分詞修飾名詞",
-      "zh": "suggesting that… 修飾 research（= which suggests）。",
-      "ex": "research suggesting that stress may be harmful"
+      "pt": "ones 代替名詞",
+      "zh": "ones = pictures，避免重複。",
+      "ex": "tell real pictures from fake ones"
      },
      {
-      "pt": "Instead of + V-ing",
-      "zh": "「與其…，不如…」。",
-      "ex": "Instead of trying to eliminate stress"
-     },
-     {
-      "pt": "插入語",
-      "zh": "she argues 插在句中，說明是誰的觀點。",
-      "ex": "Connecting with people and supporting them, she argues,"
+      "pt": "動名詞片語當主詞",
+      "zh": "Avoiding becoming… 當主詞。",
+      "ex": "Avoiding becoming part of the problem, he suggests, is something everyone can do."
      }
     ],
     "questions": [
      {
-      "q": "What common view does McGonigal challenge?",
+      "q": "What is Hany Farid's area of expertise?",
       "opts": [
-       "That stress is simply harmful",
-       "That exercise is healthy",
-       "That sleep is important"
+       "Studying digital images",
+       "Making movies",
+       "Teaching photography"
       ],
       "a": 0
      },
      {
-      "q": "According to the research she describes, who may be harmed most by stress?",
+      "q": "Which clue can show an image is fake?",
       "opts": [
-       "People who exercise",
-       "People who believe stress is harmful",
-       "People who live alone"
+       "Shadows that do not follow consistent rules",
+       "Bright colors",
+       "A famous person in it"
       ],
-      "a": 1
+      "a": 0
      },
      {
-      "q": "Which way of coping does she highlight?",
+      "q": "What does Farid advise before sharing shocking images?",
       "opts": [
-       "Avoiding all stress",
-       "Working longer hours",
-       "Reaching out to others"
+       "Slow down and check the source",
+       "Share quickly",
+       "Add a filter"
       ],
-      "a": 2
+      "a": 0
      }
     ],
     "keySentences": [
      {
-      "s": "McGonigal admits that she once told people stress would make them ill.",
-      "target": "admits"
+      "s": "Some clues are hidden in the physics of the scene.",
+      "target": "clues"
      },
      {
-      "s": "She also highlights a less obvious way of coping: reaching out to others.",
-      "target": "obvious"
+      "s": "AI tools can now create realistic photos of events that never happened.",
+      "target": "realistic"
      }
     ],
     "targetWords": [
-     "pounding",
-     "regard",
-     "admit"
+     "realistic",
+     "decade",
+     "clue"
     ]
    }
   ],
@@ -1194,600 +1129,580 @@
     "id": "c1-1",
     "level": "C1",
     "kind": "news",
-    "title": "A Giant in Retreat Finds Refuge Farther South",
-    "zh": "瀕危巨龜向南尋找避風港",
+    "title": "Beyond Eight Glasses a Day",
+    "zh": "不只是一天八杯水",
     "source": {
-     "name": "ScienceDaily：Facing extinction, the world's largest sea turtle is making a surprising move",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm"
+     "name": "Wikipedia：Drinking water",
+     "url": "https://en.wikipedia.org/wiki/Drinking_water"
     },
     "note": "學習用短文，依參考資料改寫成 C1 程度，延伸閱讀請看來源連結。",
     "paras": [
-     "Few marine animals embody the precariousness of life in a warming ocean quite like the eastern Pacific leatherback. Having lost more than 90 percent of its numbers since the 1980s, the subspecies is, by some estimates, on course to vanish within six decades.",
-     "Yet during the 2025-2026 nesting season, researchers documented an unprecedented number of nests along Ecuador's coast, more than 1,000 miles from the turtles' customary breeding grounds in Mexico and Costa Rica. Drawing on over 45 years of records, the team found that nesting there tended to rise during La Niña events, when surface waters cool.",
-     "Not only were the turtles turning up in greater numbers, but their nests also fared well: egg counts and hatching rates matched those at established sites, and some nests outperformed them. The researchers interpret this as a sign that leatherbacks may be shifting their reproductive behavior in search of cooler conditions.",
-     "None of this means the species is out of the woods. Fishing gear, plastic waste, ship strikes and habitat loss remain grave threats. One turtle, nicknamed Bella, was initially led astray by streetlights before nesting on a quieter beach, a vivid reminder that safeguarding these beaches is as vital as studying them."
+     "Water accounts for roughly 60 percent of an adult's body weight, and it is in constant circulation: we shed it with every breath, every bead of sweat and every trip to the bathroom. Keeping that balance steady is fundamental to regulating temperature, transporting nutrients and allowing the kidneys to clear waste.",
+     "Popular advice tends to boil down to a tidy formula: eight glasses a day. The figure is easy to remember but has surprisingly little evidence behind it. Actual requirements fluctuate with body size, activity and climate, and a substantial share of our intake arrives through food.",
+     "For healthy people, thirst is generally a dependable guide, although older adults may not feel it as keenly. Mild dehydration tends to announce itself through headaches, fatigue and darker urine long before it becomes dangerous.",
+     "Globally, however, the more pressing issue is not how much people drink but whether what they drink is safe. Around two billion people still lack safely managed drinking water, which leaves them exposed to preventable diseases and makes clean water as much a question of justice as of health."
     ],
     "glossary": {
-     "precarious": {
-      "pos": "adj.",
-      "ipa": "/prɪˈkeriəs/",
-      "zh": "岌岌可危的",
-      "def": "in a dangerous state and likely to get worse",
-      "ex": "The company is in a precarious financial position.",
-      "g": "文中用名詞 precariousness，指「不穩定、危險的處境」。"
+     "shed": {
+      "pos": "verb",
+      "ipa": "/ʃed/",
+      "zh": "失去、排出",
+      "def": "to lose something naturally",
+      "ex": "Trees shed their leaves.",
+      "g": "shed 三態同形。"
      },
-     "unprecedented": {
-      "pos": "adj.",
-      "ipa": "/ʌnˈpresɪdentɪd/",
-      "zh": "前所未有的",
-      "def": "never having happened before",
-      "ex": "The storm caused unprecedented damage.",
-      "g": "an unprecedented number of nests：強調數量創新高。"
+     "fundamental": {
+      "pos": "adjective",
+      "ipa": "/ˌfʌn.dəˈmen.t̬əl/",
+      "zh": "根本的",
+      "def": "forming the basic part of something",
+      "ex": "a fundamental right",
+      "g": "be fundamental to + 名詞／V-ing。"
      },
-     "customary": {
-      "pos": "adj.",
-      "ipa": "/ˈkʌstəmeri/",
-      "zh": "慣常的",
-      "def": "usual for a particular person or group",
-      "ex": "It is customary to bring a gift.",
-      "g": "customary breeding grounds：指海龜一向使用的繁殖地。"
+     "boil down to": {
+      "pos": "phrasal verb",
+      "ipa": "/bɔɪl daʊn tuː/",
+      "zh": "歸結為",
+      "def": "to reduce something to its main point",
+      "ex": "It boils down to money.",
+      "g": "boil down to… 歸結成…。"
      },
-     "fare": {
-      "pos": "v.",
-      "ipa": "/fer/",
-      "zh": "（情況）進展",
-      "def": "to succeed or fail in a particular way",
-      "ex": "How did you fare in the exam?",
-      "g": "their nests also fared well：fare well/badly 表示結果好或壞。"
+     "fluctuate": {
+      "pos": "verb",
+      "ipa": "/ˈflʌk.tʃu.eɪt/",
+      "zh": "波動",
+      "def": "to change often in level or amount",
+      "ex": "Prices fluctuate daily.",
+      "g": "fluctuate with… 隨…變動。"
      },
-     "outperform": {
-      "pos": "v.",
-      "ipa": "/ˌaʊtpərˈfɔːrm/",
-      "zh": "表現優於",
-      "def": "to do better than someone or something",
-      "ex": "Small firms often outperform big ones.",
-      "g": "some nests outperformed them：out- 字首表示「勝過」。"
+     "substantial": {
+      "pos": "adjective",
+      "ipa": "/səbˈstæn.ʃəl/",
+      "zh": "大量的",
+      "def": "large in amount",
+      "ex": "a substantial increase",
+      "g": "a substantial share 相當大的部分。"
      },
-     "out of the woods": {
-      "pos": "idiom",
-      "ipa": "/aʊt əv ðə wʊdz/",
-      "zh": "脫離險境",
-      "def": "no longer in danger or difficulty",
-      "ex": "The patient is better but not out of the woods yet.",
-      "g": "常以否定句出現：not out of the woods，表示危機未解除。"
+     "dependable": {
+      "pos": "adjective",
+      "ipa": "/dɪˈpen.də.bəl/",
+      "zh": "可靠的",
+      "def": "able to be trusted",
+      "ex": "a dependable car",
+      "g": "depend + -able。"
      },
-     "astray": {
-      "pos": "adv.",
-      "ipa": "/əˈstreɪ/",
-      "zh": "迷途；走偏",
-      "def": "away from the right direction",
-      "ex": "The letter went astray in the post.",
-      "g": "led astray by streetlights：lead astray 表示「把…引入歧途」，這裡用被動。"
+     "keenly": {
+      "pos": "adverb",
+      "ipa": "/ˈkiːn.li/",
+      "zh": "強烈地、敏銳地",
+      "def": "strongly or sharply",
+      "ex": "She felt the loss keenly.",
+      "g": "feel it keenly 感受強烈。"
      },
-     "safeguard": {
-      "pos": "v.",
-      "ipa": "/ˈseɪfɡɑːrd/",
-      "zh": "保護；捍衛",
-      "def": "to protect something from harm",
-      "ex": "Laws safeguard workers' rights.",
-      "g": "safeguarding these beaches 動名詞當主詞，動詞用 is。"
+     "pressing": {
+      "pos": "adjective",
+      "ipa": "/ˈpres.ɪŋ/",
+      "zh": "緊迫的",
+      "def": "needing to be dealt with now",
+      "ex": "a pressing problem",
+      "g": "the more pressing issue 更急迫的問題。"
      }
     },
     "grammar": [
      {
-      "pt": "倒裝句 Not only + 助動詞 + 主詞",
-      "zh": "否定副詞放句首時主詞與助動詞倒裝，正式文體常見。",
-      "ex": "Not only were the turtles turning up in greater numbers"
+      "pt": "not A but B",
+      "zh": "不是 A 而是 B（比較兩個重點）。",
+      "ex": "the more pressing issue is not how much people drink but whether what they drink is safe"
      },
      {
-      "pt": "完成式分詞構句",
-      "zh": "Having + p.p. 表示早於主要子句的動作，說明原因。",
-      "ex": "Having lost more than 90 percent of its numbers since the 1980s"
+      "pt": "long before",
+      "zh": "早在…之前很久。",
+      "ex": "long before it becomes dangerous"
      },
      {
-      "pt": "分詞構句表方法",
-      "zh": "Drawing on… 表示研究依據，主詞為 the team。",
-      "ex": "Drawing on over 45 years of records"
-     },
-     {
-      "pt": "慣用語",
-      "zh": "out of the woods：脫離險境。",
-      "ex": "out of the woods"
+      "pt": "as much A as B",
+      "zh": "A 和 B 程度相當。",
+      "ex": "as much a question of justice as of health"
      }
     ],
     "questions": [
      {
-      "q": "What can be inferred about why nesting in Ecuador rises during La Niña?",
+      "q": "What does the writer imply about 'eight glasses a day'?",
       "opts": [
-       "Fishing is banned during La Niña.",
-       "Cooler water may suit the turtles better.",
-       "Ecuador's beaches become brighter."
+       "It is memorable but poorly supported",
+       "It is the only safe amount",
+       "It is too high for everyone"
       ],
-      "a": 1
+      "a": 0
      },
      {
-      "q": "Why does the writer mention Bella's story?",
+      "q": "Why might older adults need extra care?",
       "opts": [
-       "To show that tracking tags harm turtles",
-       "To prove that turtles prefer cities",
-       "To illustrate how human activity on beaches can disrupt nesting"
+       "They may not feel thirst as strongly",
+       "They need no water",
+       "They drink too much"
       ],
-      "a": 2
+      "a": 0
      },
      {
-      "q": "Which best describes the writer's overall attitude?",
+      "q": "How does the writer frame the global water problem?",
       "opts": [
-       "Cautiously hopeful",
-       "Completely pessimistic",
-       "Indifferent"
+       "As a matter of justice as well as health",
+       "As a fashion trend",
+       "As a problem only for athletes"
       ],
       "a": 0
      }
     ],
     "keySentences": [
      {
-      "s": "None of this means the species is out of the woods.",
-      "target": "out of the woods"
+      "s": "Popular advice tends to boil down to a tidy formula: eight glasses a day.",
+      "target": "boil down to"
      },
      {
-      "s": "Few marine animals embody the precariousness of life in a warming ocean quite like the eastern Pacific leatherback.",
-      "target": "precariousness"
+      "s": "For healthy people, thirst is generally a dependable guide, although older adults may not feel it as keenly.",
+      "target": "dependable"
      }
     ],
     "targetWords": [
-     "precarious",
-     "unprecedented",
-     "customary"
+     "shed",
+     "fundamental",
+     "boil down to"
     ]
    },
    {
     "id": "c1-2",
     "level": "C1",
     "kind": "news",
-    "title": "It's Not Just How Much, but When",
-    "zh": "不只是多久，還有什麼時候",
+    "title": "The Quiet Revolution of Utility Cycling",
+    "zh": "日常騎車的寧靜革命",
     "source": {
-     "name": "ScienceDaily：Scientists identify two ages when children may be most vulnerable to screen time",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm"
+     "name": "Wikipedia：Utility cycling",
+     "url": "https://en.wikipedia.org/wiki/Utility_cycling"
     },
     "note": "學習用短文，依參考資料改寫成 C1 程度，延伸閱讀請看來源連結。",
     "paras": [
-     "For years, debates over children's screen use have revolved around a single question: how many hours is too many? A study published in the World Journal of Pediatrics suggests that this framing may be incomplete, and that when children are exposed to screens could matter just as much.",
-     "Drawing on data from 502 children in Singapore's GUSTO birth cohort, researchers from Inserm and the National University of Singapore tracked screen habits throughout early childhood. Heavier use at age 1, and again around age 6, when formal schooling kicks in, was associated with weaker academic performance and working memory years later.",
-     "Strikingly, the effects were largest in infancy, which the authors describe as a window of heightened sensitivity. Curiously, no significant link emerged at ages 2 and 3, only for the association to resurface once children started school, a pattern the authors did not expect.",
-     "The researchers are careful not to claim cause and effect. Their working explanation is that screens crowd out the conversations, play and hands-on exploration on which young minds thrive. A single extra hour may make little difference to one child, they note, but across a whole population, small shifts add up."
+     "In Amsterdam or Copenhagen, it is unremarkable to see office workers in suits, parents with children perched on cargo bikes and pensioners laden with shopping, all pedaling through rush hour. This is utility cycling: the bike treated as transport rather than sport.",
+     "Its appeal to city planners is easy to grasp. Bicycles occupy a fraction of the road space of cars, emit nothing at the tailpipe and build physical activity into daily routines. Over short distances in congested centers, they frequently beat motor traffic door to door.",
+     "Yet these cities did not stumble into cycling by accident; they engineered it. Decades of investment produced networks of protected lanes, secure parking and traffic-calmed streets that make riding feel safe even for nervous beginners.",
+     "That lesson travels. Surveys consistently show that perceived danger, not distance, is what keeps would-be cyclists off their bikes. Public bike-sharing schemes such as Taiwan's YouBike lower the barrier further, while electric bikes are rapidly widening the range of journeys that cycling can realistically replace."
     ],
     "glossary": {
-     "revolve": {
-      "pos": "v.",
-      "ipa": "/rɪˈvɑːlv/",
-      "zh": "圍繞（某主題）",
-      "def": "to have something as the main subject",
-      "ex": "The film revolves around a family secret.",
-      "g": "have revolved around a single question：revolve around 表示討論以某事為中心。"
+     "unremarkable": {
+      "pos": "adjective",
+      "ipa": "/ˌʌn.rɪˈmɑːr.kə.bəl/",
+      "zh": "平常的",
+      "def": "ordinary; not unusual",
+      "ex": "an unremarkable day",
+      "g": "it is unremarkable to… …很平常。"
      },
-     "cohort": {
-      "pos": "n.",
-      "ipa": "/ˈkoʊhɔːrt/",
-      "zh": "（研究）世代群體",
-      "def": "a group of people studied over a period of time",
-      "ex": "The study followed a cohort of 1,000 babies.",
-      "g": "birth cohort：同一時期出生、被長期追蹤的一群人。"
+     "laden": {
+      "pos": "adjective",
+      "ipa": "/ˈleɪ.dən/",
+      "zh": "滿載的",
+      "def": "carrying a lot of something",
+      "ex": "laden with bags",
+      "g": "be laden with… 載滿…。"
      },
-     "heighten": {
-      "pos": "v.",
-      "ipa": "/ˈhaɪtən/",
-      "zh": "提高；增強",
-      "def": "to make a feeling or effect stronger",
-      "ex": "The music heightened the tension.",
-      "g": "heightened sensitivity：過去分詞當形容詞，表示「更高的敏感度」。"
+     "grasp": {
+      "pos": "verb",
+      "ipa": "/ɡræsp/",
+      "zh": "理解",
+      "def": "to understand something",
+      "ex": "I couldn't grasp the idea.",
+      "g": "easy to grasp 容易理解。"
      },
-     "emerge": {
-      "pos": "v.",
-      "ipa": "/ɪˈmɜːrdʒ/",
-      "zh": "浮現；出現",
-      "def": "to become known or noticeable",
-      "ex": "New evidence has emerged.",
-      "g": "no significant link emerged：emerge 常用於研究結果「出現」。"
+     "congested": {
+      "pos": "adjective",
+      "ipa": "/kənˈdʒes.tɪd/",
+      "zh": "擁擠的",
+      "def": "too full of traffic or people",
+      "ex": "congested roads",
+      "g": "名詞 congestion。"
      },
-     "resurface": {
-      "pos": "v.",
-      "ipa": "/ˌriːˈsɜːrfɪs/",
-      "zh": "再次出現",
-      "def": "to appear again after being hidden or absent",
-      "ex": "Old problems resurfaced last year.",
-      "g": "only for the association to resurface：only to/for…to 表示出乎意料的後續。"
+     "stumble": {
+      "pos": "verb",
+      "ipa": "/ˈstʌm.bəl/",
+      "zh": "偶然碰上",
+      "def": "to find or start something by chance",
+      "ex": "We stumbled into a café.",
+      "g": "stumble into… 誤打誤撞進入…。"
      },
-     "crowd out": {
-      "pos": "phr. v.",
-      "ipa": "/kraʊd aʊt/",
-      "zh": "排擠；擠掉",
-      "def": "to take the place of something by using up space or time",
-      "ex": "Homework can crowd out time for sport.",
-      "g": "screens crowd out the conversations：螢幕佔用時間，排擠掉其他活動。"
+     "engineer": {
+      "pos": "verb",
+      "ipa": "/ˌen.dʒɪˈnɪr/",
+      "zh": "精心策劃",
+      "def": "to arrange something cleverly",
+      "ex": "They engineered a deal.",
+      "g": "當動詞：刻意設計出來。"
      },
-     "thrive": {
-      "pos": "v.",
-      "ipa": "/θraɪv/",
-      "zh": "茁壯成長",
-      "def": "to grow and develop well",
-      "ex": "Plants thrive in sunny places.",
-      "g": "on which young minds thrive：thrive on 的 on 移到 which 之前。"
+     "perceived": {
+      "pos": "adjective",
+      "ipa": "/pɚˈsiːvd/",
+      "zh": "感覺上的",
+      "def": "believed to exist, though maybe not real",
+      "ex": "perceived risk",
+      "g": "perceived danger 主觀認為的危險。"
      },
-     "add up": {
-      "pos": "phr. v.",
-      "ipa": "/æd ʌp/",
-      "zh": "累積起來（變得可觀）",
-      "def": "to increase gradually until it becomes large",
-      "ex": "Small savings add up over time.",
-      "g": "small shifts add up：表示小變化累積後影響變大。"
+     "would-be": {
+      "pos": "adjective",
+      "ipa": "/ˈwʊd.biː/",
+      "zh": "想要成為…的",
+      "def": "hoping to become",
+      "ex": "would-be actors",
+      "g": "would-be cyclists 想騎車的人。"
      }
     },
     "grammar": [
      {
-      "pt": "分詞構句",
-      "zh": "Drawing on… 說明研究依據。",
-      "ex": "Drawing on data from 502 children"
+      "pt": "rather than",
+      "zh": "而不是。",
+      "ex": "the bike treated as transport rather than sport"
      },
      {
-      "pt": "慣用語 kick in",
-      "zh": "「開始生效、開始」，口語但常見於新聞。",
-      "ex": "when formal schooling kicks in"
+      "pt": "分號表因果對比",
+      "zh": "分號後補充真正的原因。",
+      "ex": "Yet these cities did not stumble into cycling by accident; they engineered it."
      },
      {
-      "pt": "only to / only for…to",
-      "zh": "表示接著發生出乎意料的結果。",
-      "ex": "only for the association to resurface"
-     },
-     {
-      "pt": "介系詞 + which",
-      "zh": "把 thrive on 的 on 移到關係代名詞前，較正式。",
-      "ex": "on which young minds thrive"
+      "pt": "強調句 is what…",
+      "zh": "perceived danger 是阻止人們的原因。",
+      "ex": "perceived danger, not distance, is what keeps would-be cyclists off their bikes"
      }
     ],
     "questions": [
      {
-      "q": "What does the writer imply about earlier debates on screen time?",
+      "q": "What does the writer mean by 'they engineered it'?",
       "opts": [
-       "They focused too narrowly on total hours.",
-       "They ignored the number of hours.",
-       "They were based on this study."
+       "The cities deliberately built conditions for cycling",
+       "Engineers invented the bicycle",
+       "Cycling happened by chance"
       ],
       "a": 0
      },
      {
-      "q": "Why might the age-6 result be linked to school?",
+      "q": "According to surveys, what mainly stops people from cycling?",
       "opts": [
-       "Six-year-olds no longer watch screens.",
-       "Schools ban all screens.",
-       "Starting school may be another sensitive period for learning."
+       "Feeling it is dangerous",
+       "The distance",
+       "The price of bikes"
       ],
-      "a": 2
+      "a": 0
      },
      {
-      "q": "What does the final sentence suggest?",
+      "q": "What effect are electric bikes having?",
       "opts": [
-       "One extra hour has a huge effect on every child.",
-       "Small effects on individuals can matter across a population.",
-       "Population studies are not useful."
+       "Making more kinds of trips possible by bike",
+       "Making cycling more dangerous",
+       "Replacing bike-sharing"
       ],
-      "a": 1
+      "a": 0
      }
     ],
     "keySentences": [
      {
-      "s": "For years, debates over children's screen use have revolved around a single question: how many hours is too many?",
-      "target": "revolved"
+      "s": "Its appeal to city planners is easy to grasp.",
+      "target": "grasp"
      },
      {
-      "s": "Strikingly, the effects were largest in infancy, which the authors describe as a window of heightened sensitivity.",
-      "target": "heightened"
+      "s": "Yet these cities did not stumble into cycling by accident; they engineered it.",
+      "target": "stumble"
      }
     ],
     "targetWords": [
-     "revolve",
-     "cohort",
-     "heighten"
+     "unremarkable",
+     "laden",
+     "grasp"
     ]
    },
    {
     "id": "c1-3",
     "level": "C1",
     "kind": "news",
-    "title": "Thinking Small: Taiwan's Push for On-Device AI",
-    "zh": "以小搏大：台灣推動裝置端 AI",
+    "title": "After Dark: The Enduring Appeal of Night Markets",
+    "zh": "入夜後：夜市歷久不衰的魅力",
     "source": {
-     "name": "Focus Taiwan：NTU team develops energy-efficient chips for on-device generative AI",
-     "url": "https://focustaiwan.tw/sci-tech/202611250014"
+     "name": "Wikipedia：Night market",
+     "url": "https://en.wikipedia.org/wiki/Night_market"
     },
     "note": "學習用短文，依參考資料改寫成 C1 程度，延伸閱讀請看來源連結。",
     "paras": [
-     "Generative AI has, for the most part, lived in the cloud, with every request shuttled off to power-hungry data centers and back. A team at National Taiwan University is betting that this need not be the case. Led by electrical engineering professor Yang Chia-hsiang, the researchers have built two generations of chips designed to run such models directly on devices.",
-     "Their guiding idea is simple: do only the calculations that matter and shift as little data as possible. Rather than giving every piece of information equal weight, the chips first single out the key relationships, much as a seasoned reader skims a long article for its keywords before digging into the details.",
-     "The payoff could be considerable. Freed from constant reliance on the cloud, smartphones, robots, factory machines and driverless vehicles could respond almost instantly, keep sensitive data on the device and carry on working where networks are patchy. Data transfers, after all, cost not only time but energy.",
-     "The first-generation chip was reportedly the first learning processor able to speed up both the training and the use of Transformer models. A third chip, made in October 2026 with a 16-nanometer process, now targets memory bottlenecks, as part of a national program that aims to build on Taiwan's strength in semiconductors."
+     "As dusk falls across Taiwan, ordinary streets undergo a nightly transformation. Shuttered storefronts give way to rows of stalls, and by the time the lights flicker on, places like Shilin and Raohe in Taipei are thronged with locals and visitors alike.",
+     "The chief draw is, unmistakably, the food. Night markets reward a grazing approach: a skewer of grilled squid here, an oyster omelet there, perhaps a bowl of pungent stinky tofu for the adventurous. Modest prices encourage experimentation in a way that a formal restaurant rarely does.",
+     "Yet reducing night markets to a culinary experience would miss much of their significance. They function as open-air living rooms, where families linger after dinner and friends gather without the expense of a café.",
+     "For the vendors, often small family businesses, the markets offer a livelihood with low start-up costs. Evening markets exist throughout Asia, but Taiwan's have acquired a particular reputation, and for many visitors an evening spent wandering one has become an essential part of the trip."
     ],
     "glossary": {
-     "shuttle": {
-      "pos": "v.",
-      "ipa": "/ˈʃʌtəl/",
-      "zh": "來回運送",
-      "def": "to move people or things regularly between two places",
-      "ex": "Buses shuttle guests to the hotel.",
-      "g": "every request shuttled off…：with + 受詞 + p.p. 的附帶狀況，表示請求被送出去。"
+     "dusk": {
+      "pos": "noun",
+      "ipa": "/dʌsk/",
+      "zh": "黃昏",
+      "def": "the time just before night",
+      "ex": "We arrived at dusk.",
+      "g": "As dusk falls 夜幕降臨時。"
      },
-     "bet": {
-      "pos": "v.",
-      "ipa": "/bet/",
-      "zh": "押注；確信",
-      "def": "to feel sure that something will happen",
-      "ex": "I bet it will rain tomorrow.",
-      "g": "is betting that…：比喻團隊把賭注押在某個看法上。"
+     "transformation": {
+      "pos": "noun",
+      "ipa": "/ˌtræns.fɚˈmeɪ.ʃən/",
+      "zh": "轉變",
+      "def": "a complete change",
+      "ex": "a dramatic transformation",
+      "g": "undergo a transformation 經歷轉變。"
      },
-     "single out": {
-      "pos": "phr. v.",
-      "ipa": "/ˈsɪŋɡəl aʊt/",
-      "zh": "挑出",
-      "def": "to choose one thing from a group for special attention",
-      "ex": "The teacher singled out her essay for praise.",
-      "g": "single out the key relationships：受詞放在 out 後面。"
+     "thronged": {
+      "pos": "adjective",
+      "ipa": "/θrɑːŋd/",
+      "zh": "擠滿人的",
+      "def": "crowded with people",
+      "ex": "streets thronged with fans",
+      "g": "be thronged with… 擠滿…。"
      },
-     "seasoned": {
-      "pos": "adj.",
-      "ipa": "/ˈsiːzənd/",
-      "zh": "經驗豐富的",
-      "def": "having a lot of experience",
-      "ex": "She is a seasoned traveler.",
-      "g": "a seasoned reader：本義是「調味過的」，引申為「老練的」。"
+     "unmistakably": {
+      "pos": "adverb",
+      "ipa": "/ˌʌn.mɪˈsteɪ.kə.bli/",
+      "zh": "無疑地",
+      "def": "in a way that cannot be confused",
+      "ex": "unmistakably French",
+      "g": "強調語氣。"
      },
-     "skim": {
-      "pos": "v.",
-      "ipa": "/skɪm/",
-      "zh": "略讀；瀏覽",
-      "def": "to read something quickly to get the main ideas",
-      "ex": "I skimmed the report before the meeting.",
-      "g": "skims a long article for its keywords：skim A for B 表示快速瀏覽 A 找 B。"
+     "pungent": {
+      "pos": "adjective",
+      "ipa": "/ˈpʌn.dʒənt/",
+      "zh": "氣味刺鼻的",
+      "def": "having a strong smell or taste",
+      "ex": "pungent cheese",
+      "g": "pungent stinky tofu 味道濃烈的臭豆腐。"
      },
-     "payoff": {
-      "pos": "n.",
-      "ipa": "/ˈpeɪɔːf/",
-      "zh": "回報；好處",
-      "def": "an advantage or reward from an action",
-      "ex": "The payoff for hard work is success.",
-      "g": "The payoff could be considerable：could 表示可能性，語氣保留。"
+     "culinary": {
+      "pos": "adjective",
+      "ipa": "/ˈkʌl.ə.ner.i/",
+      "zh": "烹飪的、飲食的",
+      "def": "connected with cooking or food",
+      "ex": "culinary skills",
+      "g": "a culinary experience 美食體驗。"
      },
-     "patchy": {
-      "pos": "adj.",
-      "ipa": "/ˈpætʃi/",
-      "zh": "斷斷續續的；不完整的",
-      "def": "existing only in some areas or at some times",
-      "ex": "Mobile coverage is patchy in the mountains.",
-      "g": "where networks are patchy：where 子句說明情境。"
+     "linger": {
+      "pos": "verb",
+      "ipa": "/ˈlɪŋ.ɡɚ/",
+      "zh": "逗留",
+      "def": "to stay somewhere longer than necessary",
+      "ex": "We lingered over coffee.",
+      "g": "linger after dinner 飯後逗留。"
      },
-     "reliance": {
-      "pos": "n.",
-      "ipa": "/rɪˈlaɪəns/",
-      "zh": "依賴",
-      "def": "the state of needing someone or something",
-      "ex": "Our reliance on oil is a problem.",
-      "g": "Freed from constant reliance on the cloud：reliance 搭配介系詞 on。"
+     "livelihood": {
+      "pos": "noun",
+      "ipa": "/ˈlaɪv.li.hʊd/",
+      "zh": "生計",
+      "def": "the way someone earns money to live",
+      "ex": "Fishing is their livelihood.",
+      "g": "offer a livelihood 提供生計。"
      }
     },
     "grammar": [
      {
-      "pt": "過去分詞構句",
-      "zh": "Led by… 放句首，說明研究團隊的領導者。",
-      "ex": "Led by electrical engineering professor Yang Chia-hsiang"
+      "pt": "give way to",
+      "zh": "被…取代。",
+      "ex": "Shuttered storefronts give way to rows of stalls"
      },
      {
-      "pt": "need not + 原形動詞",
-      "zh": "正式用法：「不一定要…」。",
-      "ex": "this need not be the case"
+      "pt": "by the time",
+      "zh": "到…的時候（已經）。",
+      "ex": "by the time the lights flicker on, places like Shilin and Raohe in Taipei are thronged"
      },
      {
-      "pt": "過去分詞構句表條件",
-      "zh": "Freed from… 表示「一旦擺脫…」。",
-      "ex": "Freed from constant reliance on the cloud"
-     },
-     {
-      "pt": "not only A but B",
-      "zh": "對稱結構強調兩項代價。",
-      "ex": "not only time but energy"
+      "pt": "動名詞當主詞 + would",
+      "zh": "假設語氣：若把…簡化就會…。",
+      "ex": "Yet reducing night markets to a culinary experience would miss much of their significance."
      }
     ],
     "questions": [
      {
-      "q": "What can be inferred about cloud-based AI from the first paragraph?",
+      "q": "What does 'a grazing approach' mean here?",
       "opts": [
-       "Sending data back and forth uses a lot of power.",
-       "It is always faster than on-device AI.",
-       "It is no longer used in Taiwan."
+       "Eating small amounts from many stalls",
+       "Eating only vegetables",
+       "Eating one big meal"
       ],
       "a": 0
      },
      {
-      "q": "What does the comparison with a seasoned reader suggest about the chips?",
+      "q": "Why does the writer call night markets 'open-air living rooms'?",
       "opts": [
-       "They read articles for users.",
-       "They focus on the most important data instead of treating all data equally.",
-       "They delete most of their data."
+       "People relax and socialize there",
+       "They sell furniture",
+       "They are inside houses"
       ],
-      "a": 1
+      "a": 0
      },
      {
-      "q": "Why does the writer mention the national program?",
+      "q": "What advantage do markets give vendors?",
       "opts": [
-       "To show that the project has lost funding",
-       "To argue that the cloud is unnecessary",
-       "To place the work within a wider effort to build on Taiwan's chip strength"
+       "A livelihood with low start-up costs",
+       "Free rent forever",
+       "Government salaries"
       ],
-      "a": 2
+      "a": 0
      }
     ],
     "keySentences": [
      {
-      "s": "The payoff could be considerable.",
-      "target": "payoff"
+      "s": "The chief draw is, unmistakably, the food.",
+      "target": "unmistakably"
      },
      {
-      "s": "A team at National Taiwan University is betting that this need not be the case.",
-      "target": "betting"
+      "s": "As dusk falls across Taiwan, ordinary streets undergo a nightly transformation.",
+      "target": "dusk"
      }
     ],
     "targetWords": [
-     "shuttle",
-     "bet",
-     "single out"
+     "dusk",
+     "transformation",
+     "thronged"
     ]
    },
    {
     "id": "c1-4",
     "level": "C1",
     "kind": "ted",
-    "title": "Making Peace with Pressure",
-    "zh": "與壓力和平共處",
+    "title": "Seeing Is No Longer Believing",
+    "zh": "眼見不再為憑",
     "source": {
-     "name": "TED：Kelly McGonigal, How to make stress your friend",
-     "url": "https://www.ted.com/talks/kelly_mcgonigal_how_to_make_stress_your_friend"
+     "name": "TED：Hany Farid, How to spot fake AI photos",
+     "url": "https://www.ted.com/talks/hany_farid_how_to_spot_fake_ai_photos"
     },
     "note": "內容主題取自 TED 熱門演講。內文為學習用改寫，不是講者原話，請看原演講了解細節。",
     "paras": [
-     "Few things have been cast as villains of modern life quite as consistently as stress. We are routinely told that it raises our risk of illness, and health psychologist Kelly McGonigal, by her own admission, used to spread that very message.",
-     "In her widely viewed TED talk, however, she turns the conventional wisdom on its head. Pointing to research on how people think about stress, she suggests that its harm may hinge largely on our beliefs: stress appears to be most damaging to those convinced that it is.",
-     "Seen in this light, a racing heart and quickened breath need not signal that something is wrong. Far from being a malfunction, the response may be preparing us to perform. McGonigal invites us to reinterpret these sensations as the body gearing up to cope with whatever lies ahead.",
-     "Equally striking is her claim that stress has a social side. Rather than retreating into ourselves when under pressure, she argues, we would do well to reach out, since seeking and offering support appears to make us more resilient. Stress, in her account, is less an enemy to be defeated than a signal to be understood."
+     "Generative AI has made it trivial to produce photographs of events that never took place, and the consequences reach from personal reputations to public trust. Hany Farid, a professor who has spent his career in digital forensics, uses his TED talk to show how specialists fight back.",
+     "Much of the evidence lies in physics that image generators only imitate. In a genuine photograph, parallel lines converge on a consistent vanishing point and shadows align with a single light source. Synthetic images frequently break these rules in ways that become obvious once measured.",
+     "Other tests probe what the eye cannot see at all, such as the statistical fingerprint of sensor noise that a camera leaves behind. Farid is candid, though, that ordinary viewers cannot rely on intuition, and that detection is an arms race rather than a solved problem.",
+     "His prescription therefore focuses on behavior as much as technology. Pause before amplifying sensational images, seek out the original source and favor reputable outlets. If we cannot always spot a fake, he suggests, we can at least decline to spread one."
     ],
     "glossary": {
-     "villain": {
-      "pos": "n.",
-      "ipa": "/ˈvɪlən/",
-      "zh": "壞人；罪魁禍首",
-      "def": "a person or thing blamed for causing problems",
-      "ex": "Sugar is often seen as the villain in our diet.",
-      "g": "be cast as villains：cast 原指選角，這裡比喻「被塑造成壞人」。"
+     "trivial": {
+      "pos": "adjective",
+      "ipa": "/ˈtrɪv.i.əl/",
+      "zh": "輕而易舉的",
+      "def": "very easy; not important",
+      "ex": "a trivial task",
+      "g": "make it trivial to… 讓…變得極容易。"
      },
-     "admission": {
-      "pos": "n.",
-      "ipa": "/ədˈmɪʃən/",
-      "zh": "承認",
-      "def": "a statement that something bad is true",
-      "ex": "By his own admission, he was not ready.",
-      "g": "by her own admission：慣用片語，「她自己也承認」。"
+     "forensics": {
+      "pos": "noun",
+      "ipa": "/fəˈren.zɪks/",
+      "zh": "鑑識學",
+      "def": "scientific methods used to examine evidence",
+      "ex": "digital forensics",
+      "g": "digital forensics 數位鑑識。"
      },
-     "conventional": {
-      "pos": "adj.",
-      "ipa": "/kənˈvenʃənəl/",
-      "zh": "傳統的；一般認為的",
-      "def": "following what most people do or believe",
-      "ex": "Conventional wisdom says you should save money.",
-      "g": "conventional wisdom：大眾普遍接受的看法。"
+     "converge": {
+      "pos": "verb",
+      "ipa": "/kənˈvɝːdʒ/",
+      "zh": "匯聚",
+      "def": "to move towards the same point",
+      "ex": "The roads converge here.",
+      "g": "converge on… 匯聚於…。"
      },
-     "hinge": {
-      "pos": "v.",
-      "ipa": "/hɪndʒ/",
-      "zh": "取決於",
-      "def": "to depend completely on something",
-      "ex": "Everything hinges on the final vote.",
-      "g": "hinge largely on our beliefs：hinge on 中間可插入副詞 largely。"
+     "synthetic": {
+      "pos": "adjective",
+      "ipa": "/sɪnˈθet̬.ɪk/",
+      "zh": "合成的、人造的",
+      "def": "made artificially",
+      "ex": "synthetic fabrics",
+      "g": "synthetic images 合成影像。"
      },
-     "malfunction": {
-      "pos": "n.",
-      "ipa": "/ˌmælˈfʌŋkʃən/",
-      "zh": "故障；失常",
-      "def": "a failure to work correctly",
-      "ex": "A computer malfunction delayed the flight.",
-      "g": "Far from being a malfunction：far from + V-ing 表示「根本不是…」。"
+     "probe": {
+      "pos": "verb",
+      "ipa": "/proʊb/",
+      "zh": "探查",
+      "def": "to examine something closely",
+      "ex": "Scientists probe the data.",
+      "g": "probe what… 探查…。"
      },
-     "reinterpret": {
-      "pos": "v.",
-      "ipa": "/ˌriːɪnˈtɜːrprɪt/",
-      "zh": "重新詮釋",
-      "def": "to understand something in a new or different way",
-      "ex": "Historians reinterpret the past.",
-      "g": "reinterpret A as B：把 A 重新理解為 B。"
+     "candid": {
+      "pos": "adjective",
+      "ipa": "/ˈkæn.dɪd/",
+      "zh": "坦白的",
+      "def": "honest and direct",
+      "ex": "a candid answer",
+      "g": "be candid that… 坦白承認…。"
      },
-     "retreat": {
-      "pos": "v.",
-      "ipa": "/rɪˈtriːt/",
-      "zh": "退縮；撤退",
-      "def": "to move away from people or a difficult situation",
-      "ex": "He retreated to his room after the argument.",
-      "g": "Rather than retreating into ourselves：retreat into oneself 指封閉自己。"
+     "amplify": {
+      "pos": "verb",
+      "ipa": "/ˈæm.plə.faɪ/",
+      "zh": "放大、擴散",
+      "def": "to make something stronger or reach more people",
+      "ex": "Social media amplifies rumors.",
+      "g": "amplifying 動名詞接在 before 後。"
      },
-     "resilient": {
-      "pos": "adj.",
-      "ipa": "/rɪˈzɪliənt/",
-      "zh": "有韌性的",
-      "def": "able to recover quickly from difficulties",
-      "ex": "The local economy proved resilient.",
-      "g": "make us more resilient：make + 受詞 + 形容詞比較級。"
+     "reputable": {
+      "pos": "adjective",
+      "ipa": "/ˈrep.jə.t̬ə.bəl/",
+      "zh": "有信譽的",
+      "def": "known to be good and honest",
+      "ex": "a reputable company",
+      "g": "reputable outlets 可信的媒體。"
      }
     },
     "grammar": [
      {
-      "pt": "慣用語 turn…on its head",
-      "zh": "把原本的看法完全顛倒。",
-      "ex": "turns the conventional wisdom on its head"
+      "pt": "reach from A to B",
+      "zh": "影響範圍從 A 到 B。",
+      "ex": "the consequences reach from personal reputations to public trust"
      },
      {
-      "pt": "過去分詞構句",
-      "zh": "Seen in this light 表示「從這個角度看」。",
-      "ex": "Seen in this light"
+      "pt": "rather than",
+      "zh": "而不是。",
+      "ex": "detection is an arms race rather than a solved problem"
      },
      {
-      "pt": "補語倒裝",
-      "zh": "形容詞片語 Equally striking 放句首，主詞 her claim 放後面。",
-      "ex": "Equally striking is her claim"
-     },
-     {
-      "pt": "less A than B",
-      "zh": "「與其說是 A，不如說是 B」。",
-      "ex": "is less an enemy to be defeated than a signal to be understood"
+      "pt": "If… can't…, can at least…",
+      "zh": "即使不能…，至少能…。",
+      "ex": "If we cannot always spot a fake, he suggests, we can at least decline to spread one."
      }
     ],
     "questions": [
      {
-      "q": "What can be inferred about McGonigal's earlier view of stress?",
+      "q": "What physical clue can reveal a synthetic image?",
       "opts": [
-       "She once saw stress mainly as harmful.",
-       "She never studied stress.",
-       "She always believed stress was useful."
+       "Lines that do not meet at a consistent vanishing point",
+       "Too many colors",
+       "A missing date"
       ],
       "a": 0
      },
      {
-      "q": "Based on the talk's argument, why might two people react differently to the same stress?",
+      "q": "What does Farid admit about detection?",
       "opts": [
-       "One of them exercises more.",
-       "Their beliefs about stress differ.",
-       "One of them has a faster heart."
+       "It is an ongoing arms race",
+       "It is completely solved",
+       "Anyone can do it by eye"
       ],
-      "a": 1
+      "a": 0
      },
      {
-      "q": "What does the writer imply by calling stress \"a signal to be understood\"?",
+      "q": "What is the main message of his final advice?",
       "opts": [
-       "Stress should simply be ignored.",
-       "Stress can only be defeated by medicine.",
-       "Stress may carry useful information rather than being purely harmful."
+       "We can choose not to spread fakes",
+       "We should stop using cameras",
+       "AI should be banned"
       ],
-      "a": 2
+      "a": 0
      }
     ],
     "keySentences": [
      {
-      "s": "Far from being a malfunction, the response may be preparing us to perform.",
-      "target": "malfunction"
+      "s": "Synthetic images frequently break these rules in ways that become obvious once measured.",
+      "target": "Synthetic"
      },
      {
-      "s": "Few things have been cast as villains of modern life quite as consistently as stress.",
-      "target": "villains"
+      "s": "Pause before amplifying sensational images, seek out the original source and favor reputable outlets.",
+      "target": "amplifying"
      }
     ],
     "targetWords": [
-     "villain",
-     "admission",
-     "conventional"
+     "trivial",
+     "forensics",
+     "converge"
     ]
    }
   ]
