@@ -4770,5 +4770,1197 @@
 ]
 }
 ]
+},
+{
+"weekId": "2026-W51",
+"b2": [
+{
+"id": "b2-1",
+"level": "B2",
+"kind": "news",
+"title": "What Cameras Reveal About Young Whale Sharks",
+"zh": "攝影機揭開幼鯨鯊的祕密生活",
+"source": {
+"name": "ScienceDaily：Shark-mounted cameras reveal the secret lives of the world's largest fish",
+"url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm"
+},
+"note": "學習用短文，依參考資料改寫成 B2 程度，延伸閱讀請看來源連結。",
+"paras": [
+"Although whale sharks are the largest fish on the planet, surprisingly little is known about how they actually feed. To find out, researchers attached cameras to juvenile whale sharks at Ningaloo Reef in Western Australia. The aim was to see the sharks' daily routine from the animals' own point of view.",
+"The footage revealed that the young sharks spent most of their time feeding with little effort, before switching to active feeding when they found krill. Some sharks fed as deep as about 70 meters. This pattern shows that they do not always work hard for their food.",
+"Altogether, the team identified 36 distinct behaviors, which suggests that whale sharks feed across a wider range than basking sharks and whales.",
+"The study, published in the journal Marine Biology, offers a rare look at these gentle giants in their natural environment and could improve our understanding of how they survive."
+],
+"glossary": {
+"attach": {
+"pos": "v.",
+"ipa": "/əˈtætʃ/",
+"zh": "裝上；附加",
+"def": "to fasten or join one thing to another",
+"ex": "Please attach the photo to your email.",
+"g": "attach A to B 表示「把 A 裝在 B 上」，文中 attached cameras to juvenile whale sharks。"
+},
+"juvenile": {
+"pos": "adj.",
+"ipa": "/ˈdʒuvənəl/",
+"zh": "幼年的；未成年的",
+"def": "young; not yet fully grown",
+"ex": "Juvenile birds stay close to their parents.",
+"g": "科學文章常用 juvenile 代替 young，語氣較正式。"
+},
+"footage": {
+"pos": "n.",
+"ipa": "/ˈfʊtɪdʒ/",
+"zh": "影片片段",
+"def": "film or video of an event",
+"ex": "The news showed footage of the storm.",
+"g": "footage 是不可數名詞，前面不加 a。"
+},
+"reveal": {
+"pos": "v.",
+"ipa": "/rɪˈvil/",
+"zh": "揭露；顯示",
+"def": "to show something that was hidden or not known",
+"ex": "The test revealed a problem with the engine.",
+"g": "reveal + that 子句，說明「揭露了什麼」。"
+},
+"switch": {
+"pos": "v.",
+"ipa": "/swɪtʃ/",
+"zh": "轉換；改變",
+"def": "to change from one thing to another",
+"ex": "She switched to a new job last year.",
+"g": "before switching to ... 中 before 是介系詞，後接動名詞；switch to 表示「轉換成」。"
+},
+"distinct": {
+"pos": "adj.",
+"ipa": "/dɪˈstɪŋkt/",
+"zh": "不同的；明顯區別的",
+"def": "clearly different from something else",
+"ex": "There are two distinct types of this plant.",
+"g": "36 distinct behaviors 強調每一種行為都清楚不同。"
+},
+"range": {
+"pos": "n.",
+"ipa": "/reɪndʒ/",
+"zh": "範圍",
+"def": "the area or set of things that something covers",
+"ex": "The shop sells a wide range of shoes.",
+"g": "a wider range than ... 用比較級表示「範圍比…更廣」。"
+},
+"survive": {
+"pos": "v.",
+"ipa": "/sərˈvaɪv/",
+"zh": "生存；存活",
+"def": "to continue to live, especially in difficult conditions",
+"ex": "These plants survive without much water.",
+"g": "how they survive 是間接問句，當 understanding of 的受詞。"
+}
+},
+"grammar": [
+{
+"pt": "Although 讓步子句",
+"zh": "表示「雖然…」，主要子句不再加 but。",
+"ex": "Although whale sharks are the largest fish on the planet"
+},
+{
+"pt": "非限定關係子句 which",
+"zh": "逗號後的 which 指前面整件事。",
+"ex": "which suggests that whale sharks feed across a wider range"
+},
+{
+"pt": "分詞片語當形容詞",
+"zh": "published in ... 補充說明 the study。",
+"ex": "The study, published in the journal Marine Biology"
+}
+],
+"questions": [
+{
+"q": "What did the researchers attach to the sharks?",
+"opts": [
+"Cameras",
+"Lights",
+"Satellite phones"
+],
+"a": 0
+},
+{
+"q": "What made the sharks switch to active feeding?",
+"opts": [
+"Cold water",
+"Finding krill",
+"Other sharks"
+],
+"a": 1
+},
+{
+"q": "What does the number of behaviors suggest?",
+"opts": [
+"Whale sharks feed in only one way.",
+"Whale sharks rarely feed.",
+"Whale sharks feed across a wider range than basking sharks and whales."
+],
+"a": 2
+}
+],
+"keySentences": [
+{
+"s": "To find out, researchers attached cameras to juvenile whale sharks at Ningaloo Reef in Western Australia.",
+"target": "attached"
+},
+{
+"s": "Altogether, the team identified 36 distinct behaviors, which suggests that whale sharks feed across a wider range than basking sharks and whales.",
+"target": "distinct"
+}
+],
+"targetWords": [
+"attach",
+"juvenile",
+"footage"
+]
+},
+{
+"id": "b2-2",
+"level": "B2",
+"kind": "news",
+"title": "Taiwan Launches a Smart Nation Action Plan",
+"zh": "台灣啟動智慧國家行動計畫",
+"source": {
+"name": "Taipei Times：Lai unveils action plan to boost Taiwan tech",
+"url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/12/2003869334"
+},
+"note": "學習用短文，依參考資料改寫成 B2 程度，延伸閱讀請看來源連結。",
+"paras": [
+"President Lai Ching-te unveiled the Taiwan Smart Nation Action Plan on December 11, speaking at a groundbreaking ceremony for an innovation hub in Shalun, Tainan. The plan sets out how Taiwan hopes to grow its technology sector in the coming years.",
+"The plan rests on three pillars. The first focuses on sovereign AI infrastructure. Over the next decade, the government aims to attract US$100 billion in investment through public-private partnerships and to establish at least two gigawatts of advanced computing capacity.",
+"The second pillar builds on Taiwan's semiconductor strength to develop core technologies, including robotics, quantum technology, space and biomedicine. These projects will be developed together with partners in Taiwan and around the world.",
+"The third pillar promotes practical AI services. It aims to help small and medium-sized enterprises adopt AI, while also digitizing healthcare, transportation and public services."
+],
+"glossary": {
+"unveil": {
+"pos": "v.",
+"ipa": "/ʌnˈveɪl/",
+"zh": "公布；揭幕",
+"def": "to show or announce something new for the first time",
+"ex": "The company unveiled its new phone today.",
+"g": "un-（去除）+ veil（面紗），新聞常用來表示「正式公布」計畫或產品。"
+},
+"pillar": {
+"pos": "n.",
+"ipa": "/ˈpɪlər/",
+"zh": "支柱；核心部分",
+"def": "one of the most important parts of a plan or system",
+"ex": "Education is a pillar of a strong society.",
+"g": "rests on three pillars 是比喻，把計畫比成靠三根柱子撐起來。"
+},
+"infrastructure": {
+"pos": "n.",
+"ipa": "/ˈɪnfrəˌstrʌktʃər/",
+"zh": "基礎設施",
+"def": "the basic systems a country needs, such as roads, power and networks",
+"ex": "The city is improving its infrastructure.",
+"g": "AI infrastructure 指運算中心、網路等支撐 AI 的基礎建設；不可數名詞。"
+},
+"decade": {
+"pos": "n.",
+"ipa": "/ˈdɛkeɪd/",
+"zh": "十年",
+"def": "a period of ten years",
+"ex": "Prices have risen over the last decade.",
+"g": "over the next decade 表示「在未來十年間」。"
+},
+"attract": {
+"pos": "v.",
+"ipa": "/əˈtrækt/",
+"zh": "吸引",
+"def": "to make people or money come to a place",
+"ex": "The festival attracts many visitors.",
+"g": "aims to attract ... 是 aim + to 不定詞，表示目標。"
+},
+"establish": {
+"pos": "v.",
+"ipa": "/ɪˈstæblɪʃ/",
+"zh": "建立；設立",
+"def": "to start or create something that will last",
+"ex": "The school was established in 1950.",
+"g": "與 attract 並列在 aims to ... and to establish ... 之中。"
+},
+"semiconductor": {
+"pos": "n.",
+"ipa": "/ˌsɛmikənˈdʌktər/",
+"zh": "半導體",
+"def": "a material used to make computer chips",
+"ex": "Taiwan is famous for its semiconductor companies.",
+"g": "文中 semiconductor strength 是名詞修飾名詞，指「半導體方面的實力」。"
+},
+"adopt": {
+"pos": "v.",
+"ipa": "/əˈdɑpt/",
+"zh": "採用",
+"def": "to start using a new method or idea",
+"ex": "Many schools have adopted online lessons.",
+"g": "help + 受詞 + 原形動詞：help ... enterprises adopt AI。"
+}
+},
+"grammar": [
+{
+"pt": "分詞構句表示同時",
+"zh": "speaking at ... 補充說明「公布時正在…演講」。",
+"ex": "speaking at a groundbreaking ceremony for an innovation hub"
+},
+{
+"pt": "aim to + 原形動詞",
+"zh": "表示「目標是…」，可用 and to 連接兩個目標。",
+"ex": "the government aims to attract US$100 billion in investment"
+},
+{
+"pt": "while also + V-ing",
+"zh": "表示「同時也…」。",
+"ex": "while also digitizing healthcare, transportation and public services"
+}
+],
+"questions": [
+{
+"q": "Where did President Lai unveil the plan?",
+"opts": [
+"At an innovation hub site in Shalun, Tainan",
+"At a chip factory in Hsinchu",
+"At a conference overseas"
+],
+"a": 0
+},
+{
+"q": "What does the first pillar focus on?",
+"opts": [
+"Tourism",
+"Sovereign AI infrastructure",
+"Farming"
+],
+"a": 1
+},
+{
+"q": "Who will the third pillar help to adopt AI?",
+"opts": [
+"Only large companies",
+"Foreign governments",
+"Small and medium-sized enterprises"
+],
+"a": 2
+}
+],
+"keySentences": [
+{
+"s": "The plan rests on three pillars.",
+"target": "pillars"
+},
+{
+"s": "The third pillar promotes practical AI services.",
+"target": "pillar"
+}
+],
+"targetWords": [
+"unveil",
+"pillar",
+"infrastructure"
+]
+},
+{
+"id": "b2-3",
+"level": "B2",
+"kind": "news",
+"title": "Explosive Volcanic Rocks Found Near the Challenger Deep",
+"zh": "挑戰者深淵附近發現爆發型火山岩",
+"source": {
+"name": "ScienceDaily：Robot submarine makes a record-breaking volcanic discovery in Earth's deepest ocean trench",
+"url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm"
+},
+"note": "學習用短文，依參考資料改寫成 B2 程度，延伸閱讀請看來源連結。",
+"paras": [
+"A remotely operated vehicle has found evidence of explosive volcanic activity deeper than ever recorded beneath the ocean. The finding comes from one of the most remote places on Earth.",
+"During an expedition in late 2024, the robot submarine Jason/Medea made seven dives across roughly 300 kilometers near the Challenger Deep in the Mariana Trench, the deepest part of any ocean.",
+"At a depth of 6,148 meters, it came across pyroclastic rocks, which form when volcanoes erupt violently. According to the research team, led by Robert Stern of the University of Texas at Dallas, these are the deepest explosive underwater volcanic deposits documented so far.",
+"However, the eruption sites themselves have not yet been identified, and the trench floor, around 11,000 meters down, remains beyond the reach of current equipment. More advanced robots will be needed to explore it."
+],
+"glossary": {
+"remotely": {
+"pos": "adv.",
+"ipa": "/rɪˈmoʊtli/",
+"zh": "遠端地",
+"def": "from a distance, using radio or computer signals",
+"ex": "The drone is controlled remotely.",
+"g": "remotely operated vehicle（ROV）是「遙控載具」，副詞 remotely 修飾 operated。"
+},
+"evidence": {
+"pos": "n.",
+"ipa": "/ˈɛvədəns/",
+"zh": "證據",
+"def": "facts or signs that show something is true",
+"ex": "There is no evidence that he was there.",
+"g": "evidence 是不可數名詞，文中 evidence of ... 表示「…的證據」。"
+},
+"expedition": {
+"pos": "n.",
+"ipa": "/ˌɛkspəˈdɪʃən/",
+"zh": "探險；考察",
+"def": "an organized trip to explore or study a place",
+"ex": "They joined an expedition to the South Pole.",
+"g": "During an expedition 表示「在一次考察期間」。"
+},
+"depth": {
+"pos": "n.",
+"ipa": "/dɛpθ/",
+"zh": "深度",
+"def": "how deep something is",
+"ex": "The fish live at a depth of 200 meters.",
+"g": "at a depth of + 數字 是描述深度的固定說法；形容詞是 deep。"
+},
+"erupt": {
+"pos": "v.",
+"ipa": "/ɪˈrʌpt/",
+"zh": "（火山）爆發",
+"def": "(of a volcano) to throw out hot rock, gas and ash",
+"ex": "The volcano erupted last year.",
+"g": "erupt violently 用副詞修飾動詞；名詞是 eruption。"
+},
+"deposit": {
+"pos": "n.",
+"ipa": "/dɪˈpɑzɪt/",
+"zh": "沉積物；礦床",
+"def": "a layer of rock or other material left in a place",
+"ex": "Rich gold deposits were found in the hills.",
+"g": "volcanic deposits 指火山噴發後留下的岩石堆積。"
+},
+"identify": {
+"pos": "v.",
+"ipa": "/aɪˈdɛntəˌfaɪ/",
+"zh": "確認；找出",
+"def": "to find out exactly what or where something is",
+"ex": "Doctors identified the cause of the illness.",
+"g": "have not yet been identified 是現在完成式被動語態。"
+},
+"equipment": {
+"pos": "n.",
+"ipa": "/ɪˈkwɪpmənt/",
+"zh": "設備；器材",
+"def": "the tools and machines needed for a job",
+"ex": "The lab bought new equipment.",
+"g": "equipment 是不可數名詞，不可說 equipments。"
+}
+},
+"grammar": [
+{
+"pt": "比較級 + than ever",
+"zh": "表示「比以往任何時候都…」。",
+"ex": "deeper than ever recorded beneath the ocean"
+},
+{
+"pt": "同位語",
+"zh": "逗號後的名詞片語補充說明前面的名詞。",
+"ex": "the Mariana Trench, the deepest part of any ocean"
+},
+{
+"pt": "現在完成被動 + not yet",
+"zh": "表示「到目前為止還沒被…」。",
+"ex": "have not yet been identified"
+},
+{
+"pt": "beyond the reach of",
+"zh": "表示「超出…能及的範圍」。",
+"ex": "remains beyond the reach of current equipment"
+}
+],
+"questions": [
+{
+"q": "What did the robot find at 6,148 meters?",
+"opts": [
+"Pyroclastic rocks",
+"Gold",
+"A new fish"
+],
+"a": 0
+},
+{
+"q": "How many dives did Jason/Medea make?",
+"opts": [
+"Three",
+"Seven",
+"Eleven"
+],
+"a": 1
+},
+{
+"q": "What is still unknown?",
+"opts": [
+"The name of the trench",
+"The depth of the rocks",
+"Where the eruptions took place"
+],
+"a": 2
+}
+],
+"keySentences": [
+{
+"s": "At a depth of 6,148 meters, it came across pyroclastic rocks, which form when volcanoes erupt violently.",
+"target": "depth"
+},
+{
+"s": "A remotely operated vehicle has found evidence of explosive volcanic activity deeper than ever recorded beneath the ocean.",
+"target": "remotely"
+}
+],
+"targetWords": [
+"remotely",
+"evidence",
+"expedition"
+]
+},
+{
+"id": "b2-4",
+"level": "B2",
+"kind": "ted",
+"title": "Why Sleep Is Your Superpower",
+"zh": "為什麼睡眠是你的超能力",
+"source": {
+"name": "TED：Matt Walker, Sleep is your superpower",
+"url": "https://www.ted.com/talks/matt_walker_sleep_is_your_superpower"
+},
+"note": "內容主題取自 TED 熱門演講。內文為學習用改寫，不是講者原話，請看原演講了解細節。",
+"paras": [
+"In his popular TED talk, sleep scientist Matt Walker argues that sleep is essential both before and after learning. He describes a study in which people deprived of sleep showed a 40 percent deficit in forming new memories.",
+"Walker compares the hippocampus to an informational inbox. During deep sleep, he explains, brain waves act like a file-transfer system, moving memories into long-term storage.",
+"Sleep matters for the body, too. Walker notes that in spring, when daylight saving time costs people an hour of sleep, heart attacks rise by 24 percent the following day. In autumn, when an hour is gained, they fall by 21 percent. Walker also reports that a single night of only four hours of sleep reduces the activity of natural killer cells, which fight disease, by 70 percent.",
+"He finishes with two tips: keep a regular schedule, and sleep in a cool room of around 18°C."
+],
+"glossary": {
+"essential": {
+"pos": "adj.",
+"ipa": "/ɪˈsɛnʃəl/",
+"zh": "必要的；極重要的",
+"def": "completely necessary",
+"ex": "Water is essential for life.",
+"g": "be essential + before/after 表示「在…時候是必要的」；常與 for 連用。"
+},
+"deprive": {
+"pos": "v.",
+"ipa": "/dɪˈpraɪv/",
+"zh": "剝奪",
+"def": "to take something important away from someone",
+"ex": "The prisoners were deprived of food.",
+"g": "deprived of sleep 是過去分詞片語，修飾 people，等於 who were deprived of sleep。"
+},
+"deficit": {
+"pos": "n.",
+"ipa": "/ˈdɛfəsɪt/",
+"zh": "不足；缺損",
+"def": "the amount by which something is less than it should be",
+"ex": "The child has a deficit in attention.",
+"g": "a 40 percent deficit in ... 表示「在…方面少了 40%」。"
+},
+"hippocampus": {
+"pos": "n.",
+"ipa": "/ˌhɪpəˈkæmpəs/",
+"zh": "海馬迴",
+"def": "a part of the brain that helps form new memories",
+"ex": "The hippocampus is important for learning.",
+"g": "compare A to B 表示「把 A 比作 B」。"
+},
+"transfer": {
+"pos": "n.",
+"ipa": "/ˈtrænsfər/",
+"zh": "傳輸；轉移",
+"def": "the act of moving something from one place to another",
+"ex": "The bank transfer took one day.",
+"g": "file-transfer system 用連字號組成複合形容詞。"
+},
+"storage": {
+"pos": "n.",
+"ipa": "/ˈstɔrɪdʒ/",
+"zh": "儲存",
+"def": "the keeping of things until they are needed",
+"ex": "We need more storage space.",
+"g": "long-term storage 是「長期儲存」。"
+},
+"daylight saving time": {
+"pos": "n. phr.",
+"ipa": "/ˈdeɪˌlaɪt ˈseɪvɪŋ taɪm/",
+"zh": "日光節約時間",
+"def": "the period when clocks are moved one hour forward",
+"ex": "Daylight saving time starts in March in the US.",
+"g": "文中 when 子句說明「日光節約時間讓人少睡一小時」的時候。"
+},
+"regular": {
+"pos": "adj.",
+"ipa": "/ˈrɛɡjələr/",
+"zh": "規律的",
+"def": "happening at the same times each day or week",
+"ex": "Try to eat at regular times.",
+"g": "keep a regular schedule 表示「維持規律作息」。"
+}
+},
+"grammar": [
+{
+"pt": "in which 關係子句",
+"zh": "介系詞 + which 引導關係子句，指「在那項研究中」。",
+"ex": "a study in which people deprived of sleep showed"
+},
+{
+"pt": "插入語",
+"zh": "he explains 插在句中，表示這是講者的說法。",
+"ex": "During deep sleep, he explains, brain waves act like"
+},
+{
+"pt": "分詞構句表示結果",
+"zh": "moving ... 說明腦波運作帶來的結果。",
+"ex": "moving memories into long-term storage"
+}
+],
+"questions": [
+{
+"q": "What does Walker compare the hippocampus to?",
+"opts": [
+"An informational inbox",
+"A battery",
+"A camera"
+],
+"a": 0
+},
+{
+"q": "What happens to heart attacks the day after daylight saving time starts?",
+"opts": [
+"They fall by 21 percent.",
+"They rise by 24 percent.",
+"They stay the same."
+],
+"a": 1
+},
+{
+"q": "Which is one of Walker's tips?",
+"opts": [
+"Sleep in a warm room.",
+"Drink coffee before bed.",
+"Keep a regular schedule."
+],
+"a": 2
+}
+],
+"keySentences": [
+{
+"s": "Walker compares the hippocampus to an informational inbox.",
+"target": "hippocampus"
+},
+{
+"s": "He finishes with two tips: keep a regular schedule, and sleep in a cool room of around 18°C.",
+"target": "regular"
+}
+],
+"targetWords": [
+"essential",
+"deprive",
+"deficit"
+]
+}
+],
+"c1": [
+{
+"id": "c1-1",
+"level": "C1",
+"kind": "news",
+"title": "Riding Along with the Ocean's Gentle Giants",
+"zh": "跟著海洋溫柔巨人一起潛游",
+"source": {
+"name": "ScienceDaily：Shark-mounted cameras reveal the secret lives of the world's largest fish",
+"url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm"
+},
+"note": "學習用短文，依參考資料改寫成 C1 程度，延伸閱讀請看來源連結。",
+"paras": [
+"For all their fame as the largest fish alive, whale sharks have long kept the details of their feeding lives hidden. Researchers working at Ningaloo Reef, off Western Australia, set out to change that by fitting juvenile sharks with animal-borne cameras. The cameras, in effect, let scientists see the ocean through the sharks' eyes.",
+"What the footage captured was a creature that conserves its energy. Cruising through the water, the young sharks spent most of their time engaged in low-effort feeding, only shifting into a more active mode once they encountered krill. Some were recorded feeding at depths of around 70 meters.",
+"Not only did the cameras confirm familiar habits, but they also documented 36 distinct behaviors in total. Taken together, these observations point to a feeding repertoire broader than that of basking sharks or whales. Such variety hints at an animal far more adaptable in its search for food than its slow, easygoing image might imply.",
+"Published in Marine Biology, the work underlines how much remains to be learned even about animals that are, quite literally, hard to miss. Close-up records of this kind could prove invaluable for anyone hoping to understand, and ultimately safeguard, a species whose daily routine has largely unfolded out of sight."
+],
+"glossary": {
+"conserve": {
+"pos": "v.",
+"ipa": "/kənˈsɝv/",
+"zh": "保存；節省",
+"def": "to use as little of something as possible so that it lasts",
+"ex": "Turn off the lights to conserve energy.",
+"g": "a creature that conserves its energy 用關係子句描述鯊魚的特性；名詞是 conservation。"
+},
+"engage": {
+"pos": "v.",
+"ipa": "/ɪnˈɡeɪdʒ/",
+"zh": "從事；參與",
+"def": "to take part in an activity",
+"ex": "Students engaged in a lively discussion.",
+"g": "engaged in low-effort feeding 是過去分詞片語，表示「忙於、從事」。"
+},
+"encounter": {
+"pos": "v.",
+"ipa": "/ɪnˈkaʊntər/",
+"zh": "遇到",
+"def": "to meet or find something, often unexpectedly",
+"ex": "We encountered heavy traffic on the way.",
+"g": "once they encountered krill 中 once 是連接詞「一旦」。"
+},
+"document": {
+"pos": "v.",
+"ipa": "/ˈdɑkjəˌmɛnt/",
+"zh": "記錄",
+"def": "to record the details of something",
+"ex": "The scientists documented every change.",
+"g": "在 Not only did ..., but they also documented ... 的倒裝結構中當第二個動詞。"
+},
+"repertoire": {
+"pos": "n.",
+"ipa": "/ˈrɛpərˌtwɑr/",
+"zh": "全部本領；（技能）庫",
+"def": "the full range of things a person or animal can do",
+"ex": "The bird has a large repertoire of songs.",
+"g": "a feeding repertoire 指鯨鯊所有的覓食方式；是法語借字，注意發音。"
+},
+"underline": {
+"pos": "v.",
+"ipa": "/ˌʌndərˈlaɪn/",
+"zh": "強調；突顯",
+"def": "to emphasize that something is important or true",
+"ex": "The report underlines the need for action.",
+"g": "the work underlines how much ... 後接名詞子句。"
+},
+"invaluable": {
+"pos": "adj.",
+"ipa": "/ɪnˈvæljəbəl/",
+"zh": "非常寶貴的",
+"def": "extremely useful",
+"ex": "Her advice was invaluable to me.",
+"g": "注意：invaluable 不是「沒價值」，而是「價值高到無法估算」。"
+},
+"safeguard": {
+"pos": "v.",
+"ipa": "/ˈseɪfˌɡɑrd/",
+"zh": "保護；捍衛",
+"def": "to protect something from harm or loss",
+"ex": "Laws safeguard the rights of workers.",
+"g": "understand, and ultimately safeguard, a species 用逗號插入第二個動詞，兩個動詞共用受詞。"
+}
+},
+"grammar": [
+{
+"pt": "For all + 名詞（讓步）",
+"zh": "表示「儘管有…」，等於 despite。",
+"ex": "For all their fame as the largest fish alive"
+},
+{
+"pt": "Not only 倒裝",
+"zh": "Not only 放句首時，助動詞移到主詞前。",
+"ex": "Not only did the cameras confirm familiar habits"
+},
+{
+"pt": "分詞構句",
+"zh": "Cruising / Taken together 以分詞開頭，省略主詞。",
+"ex": "Taken together, these observations point to"
+},
+{
+"pt": "that of 代替前面名詞",
+"zh": "that 代替 feeding repertoire，避免重複。",
+"ex": "broader than that of basking sharks"
+}
+],
+"questions": [
+{
+"q": "What can be inferred about the sharks' usual feeding style?",
+"opts": [
+"They save energy unless rich food such as krill is available.",
+"They hunt fast all day long.",
+"They only feed at the surface."
+],
+"a": 0
+},
+{
+"q": "Why does the writer say whale sharks are 'hard to miss'?",
+"opts": [
+"They make loud noises.",
+"They are enormous, yet much about them is still unknown.",
+"They always stay near boats."
+],
+"a": 1
+},
+{
+"q": "What does the comparison with basking sharks and whales suggest?",
+"opts": [
+"Whale sharks eat less than other filter feeders.",
+"Whale sharks are related to whales.",
+"Whale sharks feed in a more varied way."
+],
+"a": 2
+}
+],
+"keySentences": [
+{
+"s": "What the footage captured was a creature that conserves its energy.",
+"target": "conserves"
+},
+{
+"s": "Not only did the cameras confirm familiar habits, but they also documented 36 distinct behaviors in total.",
+"target": "documented"
+}
+],
+"targetWords": [
+"conserve",
+"engage",
+"encounter"
+]
+},
+{
+"id": "c1-2",
+"level": "C1",
+"kind": "news",
+"title": "Taiwan Bets on a Smart Nation",
+"zh": "台灣押注智慧國家",
+"source": {
+"name": "Taipei Times：Lai unveils action plan to boost Taiwan tech",
+"url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/12/2003869334"
+},
+"note": "學習用短文，依參考資料改寫成 C1 程度，延伸閱讀請看來源連結。",
+"paras": [
+"Breaking ground on an innovation hub in Shalun, Tainan, on December 11, President Lai Ching-te used the occasion to unveil the Taiwan Smart Nation Action Plan, an ambitious blueprint resting on three pillars. Lai presented it as a way to build on the island's existing strengths rather than start from scratch.",
+"At its heart lies sovereign AI infrastructure. Over the coming decade, the government intends to draw in US$100 billion through public-private partnerships and to stand up at least two gigawatts of advanced computing capacity. The pillar also covers home-grown AI models and platforms, data governance, and the energy and cybersecurity needed to keep everything running.",
+"The second pillar leans on what Taiwan already does best. Leveraging its pivotal place in the global semiconductor industry, the island hopes to push into uncrewed vehicles, robotics, quantum technology, space, biomedicine and advanced manufacturing, working with partners at home and abroad.",
+"Only with the third pillar does the plan reach everyday life. Here the emphasis shifts to practical AI services: helping small and medium-sized enterprises adopt the technology and digitizing healthcare, transportation and public services. Tainan, for its part, is angling to become a model smart city. How quickly such goals translate into results will, of course, depend partly on the private investment the plan hopes to attract."
+],
+"glossary": {
+"ambitious": {
+"pos": "adj.",
+"ipa": "/æmˈbɪʃəs/",
+"zh": "雄心勃勃的；規模龐大的",
+"def": "needing a lot of effort, money or time to succeed",
+"ex": "It is an ambitious plan to clean the whole river.",
+"g": "an ambitious blueprint 形容計畫目標遠大。"
+},
+"blueprint": {
+"pos": "n.",
+"ipa": "/ˈbluˌprɪnt/",
+"zh": "藍圖；計畫",
+"def": "a detailed plan for achieving something",
+"ex": "The report is a blueprint for reform.",
+"g": "原指建築藍圖，引申為「整體規劃」。"
+},
+"sovereign": {
+"pos": "adj.",
+"ipa": "/ˈsɑvrən/",
+"zh": "自主的；主權的",
+"def": "independent and controlled by the country itself",
+"ex": "The country wants sovereign control of its data.",
+"g": "sovereign AI 指國家能自主掌握的 AI 能力。"
+},
+"capacity": {
+"pos": "n.",
+"ipa": "/kəˈpæsəti/",
+"zh": "容量；產能",
+"def": "the amount that something can produce or hold",
+"ex": "The new plant will double our capacity.",
+"g": "computing capacity 指「運算能力」，常用 gigawatts 衡量資料中心規模。"
+},
+"governance": {
+"pos": "n.",
+"ipa": "/ˈɡʌvərnəns/",
+"zh": "治理；管理",
+"def": "the way an organization or system is controlled",
+"ex": "Good data governance protects users.",
+"g": "data governance 是「資料治理」；不可數名詞。"
+},
+"leverage": {
+"pos": "v.",
+"ipa": "/ˈlɛvərɪdʒ/",
+"zh": "利用（優勢）",
+"def": "to use something you have to gain an advantage",
+"ex": "The company leveraged its brand to enter new markets.",
+"g": "Leveraging its pivotal place ... 是分詞構句，主詞是後面的 the island。"
+},
+"pivotal": {
+"pos": "adj.",
+"ipa": "/ˈpɪvətəl/",
+"zh": "關鍵的；樞紐的",
+"def": "very important because other things depend on it",
+"ex": "She played a pivotal role in the project.",
+"g": "pivot 是「樞軸」，pivotal place 指產業鏈中的關鍵地位。"
+},
+"angle": {
+"pos": "v.",
+"ipa": "/ˈæŋɡəl/",
+"zh": "謀求；力爭",
+"def": "to try to get something, often indirectly",
+"ex": "He is angling for a promotion.",
+"g": "be angling to / for 是慣用說法，表示「設法爭取」。"
+}
+},
+"grammar": [
+{
+"pt": "分詞構句表示時間",
+"zh": "Breaking ground ... 說明公布計畫的場合。",
+"ex": "Breaking ground on an innovation hub in Shalun"
+},
+{
+"pt": "地方副詞倒裝",
+"zh": "At its heart 放句首，主詞與動詞倒裝。",
+"ex": "At its heart lies sovereign AI infrastructure."
+},
+{
+"pt": "Only with ... 倒裝",
+"zh": "Only + 介系詞片語置首，助動詞 does 移到主詞前。",
+"ex": "Only with the third pillar does the plan reach everyday life."
+},
+{
+"pt": "for its part",
+"zh": "慣用語，表示「就…而言、在…這方面」。",
+"ex": "Tainan, for its part, is angling to become a model smart city."
+}
+],
+"questions": [
+{
+"q": "Which pillar seems most directly linked to ordinary citizens' daily lives?",
+"opts": [
+"The third pillar",
+"The first pillar",
+"The second pillar"
+],
+"a": 0
+},
+{
+"q": "What does 'leans on what Taiwan already does best' imply?",
+"opts": [
+"Taiwan will stop making chips.",
+"The plan builds on Taiwan's existing chip strength.",
+"Taiwan will rely on foreign chips."
+],
+"a": 1
+},
+{
+"q": "Why might energy and cybersecurity be included in the first pillar?",
+"opts": [
+"They are unrelated extras.",
+"They are needed only for tourism.",
+"Large computing centers need reliable power and protection to keep running."
+],
+"a": 2
+}
+],
+"keySentences": [
+{
+"s": "At its heart lies sovereign AI infrastructure.",
+"target": "sovereign"
+},
+{
+"s": "Tainan, for its part, is angling to become a model smart city.",
+"target": "angling"
+}
+],
+"targetWords": [
+"ambitious",
+"blueprint",
+"sovereign"
+]
+},
+{
+"id": "c1-3",
+"level": "C1",
+"kind": "news",
+"title": "Fire in the Deep: Record Volcanic Find in the Mariana Trench",
+"zh": "深海之火：馬里亞納海溝創紀錄的火山發現",
+"source": {
+"name": "ScienceDaily：Robot submarine makes a record-breaking volcanic discovery in Earth's deepest ocean trench",
+"url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm"
+},
+"note": "學習用短文，依參考資料改寫成 C1 程度，延伸閱讀請看來源連結。",
+"paras": [
+"Far below the reach of sunlight, a robot has turned up evidence that volcanoes once erupted explosively at depths no one had thought to document before. The finding adds an unexpected chapter to what is known about the deep Pacific.",
+"The discovery came during a late-2024 expedition to the region near the Challenger Deep, the lowest point in the Mariana Trench. Over seven dives spanning roughly 300 kilometers, the remotely operated vehicle Jason/Medea surveyed the sea floor in the trench's forearc region.",
+"At 6,148 meters down, it encountered pyroclastic rocks, the fragmented debris typically left behind by violent eruptions. Never before, according to a team led by Robert Stern of the University of Texas at Dallas, had explosive underwater volcanic deposits been documented this deep. The find is all the more striking because the site lies close to the deepest point on the planet, a place few instruments have ever been able to examine.",
+"Even so, the story is far from complete. Researchers have yet to pin down the vents responsible, and the trench floor itself, some 11,000 meters below the surface, lies beyond what current equipment can reach. Until technology catches up, much of Earth's deepest volcanic history will remain in the dark."
+],
+"glossary": {
+"span": {
+"pos": "v.",
+"ipa": "/spæn/",
+"zh": "橫跨；涵蓋",
+"def": "to cover a particular distance or period",
+"ex": "The bridge spans the river.",
+"g": "seven dives spanning roughly 300 kilometers 是現在分詞修飾 dives。"
+},
+"survey": {
+"pos": "v.",
+"ipa": "/sərˈveɪ/",
+"zh": "勘測；調查",
+"def": "to examine and record the features of an area",
+"ex": "Engineers surveyed the land before building.",
+"g": "動詞重音在第二音節，名詞 survey 重音在第一音節。"
+},
+"fragment": {
+"pos": "v.",
+"ipa": "/ˈfræɡˌmɛnt/",
+"zh": "使碎裂",
+"def": "to break into small pieces",
+"ex": "The glass fragmented when it hit the floor.",
+"g": "fragmented debris 用過去分詞當形容詞，表示「碎裂的」。"
+},
+"debris": {
+"pos": "n.",
+"ipa": "/dəˈbri/",
+"zh": "碎片；殘骸",
+"def": "broken pieces left after something is destroyed",
+"ex": "Workers cleared the debris after the storm.",
+"g": "debris 是不可數名詞，字尾 s 不發音。"
+},
+"striking": {
+"pos": "adj.",
+"ipa": "/ˈstraɪkɪŋ/",
+"zh": "引人注目的；驚人的",
+"def": "very unusual or noticeable",
+"ex": "There is a striking difference between the two.",
+"g": "all the more striking because ... 表示「因為…所以更加驚人」。"
+},
+"instrument": {
+"pos": "n.",
+"ipa": "/ˈɪnstrəmənt/",
+"zh": "儀器",
+"def": "a tool or device used for measuring or scientific work",
+"ex": "The ship carries instruments to measure the water.",
+"g": "few instruments have ever been able to ... 中 few 帶否定意味「幾乎沒有」。"
+},
+"vent": {
+"pos": "n.",
+"ipa": "/vɛnt/",
+"zh": "噴口；通風口",
+"def": "an opening through which gas, smoke or lava escapes",
+"ex": "Hot gas rose from the vent.",
+"g": "the vents responsible 中 responsible 放在名詞後面，表示「負責（造成）的」。"
+},
+"pin down": {
+"pos": "phr. v.",
+"ipa": "/pɪn daʊn/",
+"zh": "確定；查明",
+"def": "to discover exact details about something",
+"ex": "It's hard to pin down the cause of the problem.",
+"g": "have yet to pin down 表示「尚未查明」，yet to 帶否定意味。"
+}
+},
+"grammar": [
+{
+"pt": "Never before 倒裝",
+"zh": "否定副詞置首，助動詞 had 移到主詞前。",
+"ex": "Never before, according to a team led by Robert Stern"
+},
+{
+"pt": "all the more + 形容詞 + because",
+"zh": "表示「因為…而更加…」。",
+"ex": "all the more striking because"
+},
+{
+"pt": "have yet to + 原形",
+"zh": "表示「尚未…」，語氣比 have not 正式。",
+"ex": "have yet to pin down"
+},
+{
+"pt": "形容詞後置",
+"zh": "responsible 放在名詞後面修飾。",
+"ex": "the vents responsible"
+}
+],
+"questions": [
+{
+"q": "Why is the find called 'all the more striking'?",
+"opts": [
+"It was made in a place that very few instruments have been able to examine.",
+"No one had ever visited the Pacific.",
+"The rocks were made of gold."
+],
+"a": 0
+},
+{
+"q": "What can be inferred about the trench floor?",
+"opts": [
+"It was fully mapped on this trip.",
+"It is too deep for today's equipment to study directly.",
+"It has no volcanic history."
+],
+"a": 1
+},
+{
+"q": "What does 'remain in the dark' most likely mean in the last sentence?",
+"opts": [
+"Stay without sunlight forever",
+"Be closed to scientists by law",
+"Stay unknown or poorly understood"
+],
+"a": 2
+}
+],
+"keySentences": [
+{
+"s": "At 6,148 meters down, it encountered pyroclastic rocks, the fragmented debris typically left behind by violent eruptions.",
+"target": "fragmented"
+},
+{
+"s": "Over seven dives spanning roughly 300 kilometers, the remotely operated vehicle Jason/Medea surveyed the sea floor in the trench's forearc region.",
+"target": "spanning"
+}
+],
+"targetWords": [
+"span",
+"survey",
+"fragment"
+]
+},
+{
+"id": "c1-4",
+"level": "C1",
+"kind": "ted",
+"title": "Matt Walker on Why Sleep Is No Luxury",
+"zh": "Matt Walker：睡眠不是奢侈品",
+"source": {
+"name": "TED：Matt Walker, Sleep is your superpower",
+"url": "https://www.ted.com/talks/matt_walker_sleep_is_your_superpower"
+},
+"note": "內容主題取自 TED 熱門演講。內文為學習用改寫，不是講者原話，請看原演講了解細節。",
+"paras": [
+"Far from being an optional luxury, sleep, according to neuroscientist Matt Walker, underpins nearly everything we do. In his widely viewed TED talk, he sets out to make the case that sleep is needed both before learning, to prepare the brain, and afterward, to lock new information in place.",
+"To illustrate the point, Walker cites an experiment in which sleep-deprived participants showed a 40 percent deficit in their ability to form new memories. He likens the hippocampus to an informational inbox, and deep sleep to a file-transfer mechanism, with slow brain waves shifting fresh memories into long-term storage.",
+"The consequences, he argues, extend well beyond the mind. Daylight saving time offers a kind of global experiment: when clocks spring forward and an hour of sleep is lost, heart attacks rise by 24 percent the next day, whereas the autumn shift brings a 21 percent drop. Restricting someone to four hours of sleep for a single night, he adds, cuts natural killer cell activity by 70 percent.",
+"Rather than ending on alarm, Walker closes with two practical tips. Keep to a regular schedule, even at weekends, and keep the bedroom cool, at around 18°C, since the body needs to lower its core temperature to drift off."
+],
+"glossary": {
+"luxury": {
+"pos": "n.",
+"ipa": "/ˈlʌɡʒəri/",
+"zh": "奢侈品；可有可無的享受",
+"def": "something enjoyable but not necessary",
+"ex": "For many people, a long holiday is a luxury.",
+"g": "Far from being an optional luxury 表示「絕非可有可無」。"
+},
+"underpin": {
+"pos": "v.",
+"ipa": "/ˌʌndərˈpɪn/",
+"zh": "支撐；作為…的基礎",
+"def": "to support or form the basis of something",
+"ex": "Trust underpins every good relationship.",
+"g": "sleep ... underpins nearly everything 主詞與動詞被插入語隔開，要找準主詞。"
+},
+"make the case": {
+"pos": "phr.",
+"ipa": "/meɪk ðə keɪs/",
+"zh": "提出論點；論證",
+"def": "to give reasons why something is true or should be done",
+"ex": "She made the case for more school funding.",
+"g": "make the case that + 子句，說明論點內容。"
+},
+"deprived": {
+"pos": "adj.",
+"ipa": "/dɪˈpraɪvd/",
+"zh": "被剝奪的；缺乏的",
+"def": "not having enough of something important",
+"ex": "Sleep-deprived drivers are dangerous.",
+"g": "sleep-deprived 是複合形容詞，前面名詞表示缺乏的東西。"
+},
+"liken": {
+"pos": "v.",
+"ipa": "/ˈlaɪkən/",
+"zh": "把…比作",
+"def": "to say that one thing is similar to another",
+"ex": "He likened the city to a jungle.",
+"g": "liken A to B，文中同一動詞後接兩組比喻，第二組省略動詞。"
+},
+"consequence": {
+"pos": "n.",
+"ipa": "/ˈkɑnsəkwɛns/",
+"zh": "後果；影響",
+"def": "a result of an action or situation",
+"ex": "Lack of sleep can have serious consequences.",
+"g": "常用複數 consequences，extend beyond 表示「影響範圍超出」。"
+},
+"restrict": {
+"pos": "v.",
+"ipa": "/rɪˈstrɪkt/",
+"zh": "限制",
+"def": "to limit the amount or size of something",
+"ex": "The rules restrict how much you can carry.",
+"g": "Restricting someone to four hours 是動名詞片語當主詞，動詞用單數 cuts。"
+},
+"drift off": {
+"pos": "phr. v.",
+"ipa": "/drɪft ɔf/",
+"zh": "漸漸入睡",
+"def": "to fall asleep slowly",
+"ex": "I drifted off while reading.",
+"g": "drift 是「漂流」，drift off 生動描寫慢慢睡著。"
+}
+},
+"grammar": [
+{
+"pt": "Far from + V-ing",
+"zh": "表示「絕非…；完全不是…」。",
+"ex": "Far from being an optional luxury"
+},
+{
+"pt": "with + 受詞 + 分詞",
+"zh": "附帶情況，說明腦波同時在做什麼。",
+"ex": "with slow brain waves shifting fresh memories into long-term storage"
+},
+{
+"pt": "whereas 對比",
+"zh": "連接兩個相反的情況。",
+"ex": "whereas the autumn shift brings a 21 percent drop"
+},
+{
+"pt": "Rather than + V-ing",
+"zh": "表示「不…，而是…」。",
+"ex": "Rather than ending on alarm"
+}
+],
+"questions": [
+{
+"q": "Why does Walker call daylight saving time 'a kind of global experiment'?",
+"opts": [
+"Because millions of people gain or lose an hour of sleep at the same time.",
+"Because scientists invented it.",
+"Because it only happens in labs."
+],
+"a": 0
+},
+{
+"q": "What can be inferred from the 70 percent figure?",
+"opts": [
+"Short sleep improves the immune system.",
+"Even one short night can weaken the body's defenses.",
+"Four hours of sleep is enough for adults."
+],
+"a": 1
+},
+{
+"q": "What does 'Rather than ending on alarm' suggest about the talk's ending?",
+"opts": [
+"It ends with a frightening warning.",
+"It ends with no advice.",
+"It ends on a helpful, practical note."
+],
+"a": 2
+}
+],
+"keySentences": [
+{
+"s": "The consequences, he argues, extend well beyond the mind.",
+"target": "consequences"
+},
+{
+"s": "Far from being an optional luxury, sleep, according to neuroscientist Matt Walker, underpins nearly everything we do.",
+"target": "luxury"
+}
+],
+"targetWords": [
+"luxury",
+"underpin",
+"make the case"
+]
+}
+]
 }
 ]
