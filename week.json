@@ -1,6 +1,6 @@
 {
- "weekId": "2026-W51",
- "range": "12/14 - 12/20",
+ "weekId": "2026-W52",
+ "range": "12/21 - 12/27",
  "level": "A2-B1",
  "source": "claude",
  "articles": [
@@ -8,576 +8,576 @@
    "id": "a1",
    "level": "A2-B1",
    "kind": "news",
-   "title": "Cameras on Whale Sharks",
-   "zh": "鯨鯊背上的攝影機",
+   "title": "A New Space Telescope Sends Its First Pictures",
+   "zh": "新太空望遠鏡傳回第一批照片",
    "source": {
-    "name": "ScienceDaily：Shark-mounted cameras reveal the secret lives of the world's largest fish",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm"
+    "name": "ScienceDaily：NASA reveals stunning first images from its revolutionary Roman Space Telescope",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261210215134.htm"
    },
    "note": "學習用短文，依參考資料改寫成 A2-B1 程度，延伸閱讀請看來源連結。",
    "paras": [
-    "Whale sharks are the biggest fish in the world. They are very large, but they are gentle and eat tiny food. Scientists in Australia wanted to learn more about young whale sharks. So they put small cameras on the sharks at Ningaloo Reef.",
-    "The cameras showed how the sharks find food. Most of the time, the sharks did not use much energy. They fed in a slow and easy way. Then they changed their style and fed hard on tiny animals called krill. The sharks fed as deep as 70 meters below the surface.",
-    "In total, the scientists saw 36 different behaviors. This shows that whale sharks feed in more ways than basking sharks and whales. The study gives us new knowledge about these amazing animals. It may also help people protect them in the future."
+    "NASA has a new space telescope called the Nancy Grace Roman Space Telescope. It went into space on August 30. This month, NASA showed the first seven pictures from it. Scientists shared the images at a big science meeting in San Francisco. Many people were excited to see them.",
+    "Roman can look at very large parts of the sky at one time. Its pictures stay sharp and clear. One image has more than 10 billion pixels. Another picture shows the center of our galaxy, the Milky Way. It has about 300 million stars in it!",
+    "The telescope also tested a special tool. This tool blocks the bright light of a star, so scientists can see things near it. This kind of tool could help future telescopes look for planets like Earth. Roman should start its full science work by January 1, 2027."
    ],
    "glossary": {
-    "gentle": {
+    "telescope": {
+     "pos": "n.",
+     "ipa": "/ˈtɛləˌskoʊp/",
+     "zh": "望遠鏡",
+     "def": "a tool that makes things far away look bigger and closer",
+     "ex": "We looked at the moon through a telescope.",
+     "g": "可數名詞，文中 a new space telescope 用 space 當形容詞修飾 telescope。"
+    },
+    "image": {
+     "pos": "n.",
+     "ipa": "/ˈɪmɪdʒ/",
+     "zh": "影像；圖像",
+     "def": "a picture, especially one made by a camera or a machine",
+     "ex": "The image on the screen was very clear.",
+     "g": "可數名詞，文中 the images 用複數表示七張照片。"
+    },
+    "sharp": {
      "pos": "adj.",
-     "ipa": "/ˈdʒɛntəl/",
-     "zh": "溫和的",
-     "def": "kind and calm; not rough or dangerous",
-     "ex": "The big dog is very gentle with children.",
-     "g": "文中 they are gentle 用 be 動詞 + 形容詞描述鯨鯊的個性；but 連接兩個相反的特點。"
+     "ipa": "/ʃɑrp/",
+     "zh": "清晰的",
+     "def": "clear and easy to see in detail",
+     "ex": "Take a sharp photo of the sign.",
+     "g": "形容詞放在 stay 後面：stay sharp「保持清晰」，stay 是連綴動詞。"
     },
-    "reef": {
+    "billion": {
      "pos": "n.",
-     "ipa": "/rif/",
-     "zh": "礁；珊瑚礁",
-     "def": "a line of rock or coral near the surface of the sea",
-     "ex": "Many colorful fish live on the reef.",
-     "g": "Ningaloo Reef 是專有名詞，所以 Reef 大寫；介系詞用 at 表示地點。"
+     "ipa": "/ˈbɪljən/",
+     "zh": "十億",
+     "def": "the number 1,000,000,000",
+     "ex": "There are about eight billion people on Earth.",
+     "g": "前面有數字時不加 s：10 billion pixels，而不是 10 billions。"
     },
-    "energy": {
+    "galaxy": {
      "pos": "n.",
-     "ipa": "/ˈɛnərdʒi/",
-     "zh": "能量；精力",
-     "def": "the power that a person or animal needs to move and be active",
-     "ex": "I don't have much energy today.",
-     "g": "energy 是不可數名詞，所以文中用 much energy，不用 many。"
+     "ipa": "/ˈɡæləksi/",
+     "zh": "星系",
+     "def": "a very large group of stars in space",
+     "ex": "Our galaxy is called the Milky Way.",
+     "g": "文中 the center of our galaxy, the Milky Way 用逗號補充說明是哪個星系（同位語）。"
     },
-    "feed": {
+    "block": {
      "pos": "v.",
-     "ipa": "/fid/",
-     "zh": "進食；餵",
-     "def": "(of an animal) to eat",
-     "ex": "Cows feed on grass.",
-     "g": "feed 的過去式是 fed，文中 fed in a slow and easy way、fed hard on krill 都是過去式；feed on 表示「以…為食」。"
+     "ipa": "/blɑk/",
+     "zh": "擋住",
+     "def": "to stop something from going through or being seen",
+     "ex": "The tall building blocks the sun.",
+     "g": "主詞 this tool 是第三人稱單數，所以動詞加 s：blocks。"
     },
-    "deep": {
+    "bright": {
      "pos": "adj.",
-     "ipa": "/dip/",
-     "zh": "深的",
-     "def": "going a long way down from the top or surface",
-     "ex": "The lake is very deep in the middle.",
-     "g": "as deep as 70 meters 是「as + 形容詞 + as」，表示「深達 70 公尺」。"
+     "ipa": "/braɪt/",
+     "zh": "明亮的",
+     "def": "giving a lot of strong light",
+     "ex": "The bright light hurt my eyes.",
+     "g": "形容詞放在名詞前：the bright light of a star。"
     },
-    "surface": {
-     "pos": "n.",
-     "ipa": "/ˈsɝfəs/",
-     "zh": "表面；水面",
-     "def": "the top part of water or of something",
-     "ex": "The fish swam up to the surface.",
-     "g": "below the surface 表示「在水面下」，below 是介系詞。"
-    },
-    "behavior": {
-     "pos": "n.",
-     "ipa": "/bɪˈheɪvjər/",
-     "zh": "行為",
-     "def": "the way a person or animal acts",
-     "ex": "Scientists watch the behavior of birds.",
-     "g": "文中用複數 behaviors 表示「各種不同的行為」；英式拼法是 behaviour。"
-    },
-    "protect": {
-     "pos": "v.",
-     "ipa": "/prəˈtɛkt/",
-     "zh": "保護",
-     "def": "to keep someone or something safe from harm",
-     "ex": "We must protect the forests.",
-     "g": "help people protect them 是 help + 受詞 + 原形動詞 的句型。"
+    "excited": {
+     "pos": "adj.",
+     "ipa": "/ɪkˈsaɪtɪd/",
+     "zh": "興奮的",
+     "def": "feeling very happy and interested about something",
+     "ex": "The kids were excited about the trip.",
+     "g": "-ed 形容詞描述「人的感受」；文中 people were excited to see them，後面接 to + 原形動詞。"
     }
    },
    "grammar": [
     {
-     "pt": "want to + 原形動詞",
-     "zh": "表示「想要做某事」，文中是過去式 wanted to。",
-     "ex": "wanted to learn more about young whale sharks"
+     "pt": "過去式 went",
+     "zh": "go 的過去式是 went，用來說過去某天發生的事。",
+     "ex": "It went into space on August 30."
     },
     {
-     "pt": "as + 形容詞 + as",
-     "zh": "表示「和…一樣」，這裡強調深度可達 70 公尺。",
-     "ex": "as deep as 70 meters below the surface"
+     "pt": "can 表示能力",
+     "zh": "can + 原形動詞，表示「能夠」。",
+     "ex": "Roman can look at very large parts of the sky at one time."
     },
     {
-     "pt": "more + 名詞 + than",
-     "zh": "比較數量「比…更多」。",
-     "ex": "more ways than basking sharks and whales"
+     "pt": "so 表示結果",
+     "zh": "so 連接兩個句子，後面說前面造成的結果。",
+     "ex": "This tool blocks the bright light of a star, so scientists can see things near it."
     }
    ],
    "questions": [
     {
-     "q": "Where did the scientists put cameras on the whale sharks?",
+     "q": "When did the Roman Space Telescope go into space?",
      "opts": [
-      "At Ningaloo Reef in Australia",
-      "In a big aquarium",
-      "Near Taiwan"
+      "On August 30",
+      "On January 1, 2027",
+      "Last week"
      ],
      "a": 0
     },
     {
-     "q": "How deep did the sharks feed?",
+     "q": "What is special about Roman's pictures?",
      "opts": [
-      "7 meters",
-      "70 meters",
-      "700 meters"
+      "They are only black and white.",
+      "They show large parts of the sky and stay clear.",
+      "They were taken on Mars."
      ],
      "a": 1
     },
     {
-     "q": "How many different behaviors did the scientists see?",
+     "q": "Why did the telescope test a tool that blocks starlight?",
      "opts": [
-      "16",
-      "26",
-      "36"
+      "To make the pictures brighter",
+      "To see things near a bright star",
+      "To protect the telescope from heat"
      ],
-     "a": 2
+     "a": 1
     }
    ],
    "keySentences": [
     {
-     "s": "It may also help people protect them in the future.",
-     "target": "protect"
+     "s": "Its pictures stay sharp and clear.",
+     "target": "sharp"
     },
     {
-     "s": "In total, the scientists saw 36 different behaviors.",
-     "target": "behaviors"
+     "s": "Many people were excited to see them.",
+     "target": "excited"
     }
    ],
    "targetWords": [
-    "gentle",
-    "reef",
-    "energy"
+    "telescope",
+    "image",
+    "sharp"
    ]
   },
   {
    "id": "a2",
    "level": "A2-B1",
    "kind": "news",
-   "title": "Taiwan's New Smart Nation Plan",
-   "zh": "台灣的智慧國家新計畫",
+   "title": "A Frog with a Secret Color",
+   "zh": "藏著祕密顏色的青蛙",
    "source": {
-    "name": "Taipei Times：Lai unveils action plan to boost Taiwan tech",
-    "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/12/2003869334"
+    "name": "ScienceDaily：This Australian frog has a hidden color-shifting superpower",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
    },
    "note": "學習用短文，依參考資料改寫成 A2-B1 程度，延伸閱讀請看來源連結。",
    "paras": [
-    "Taiwan has a new plan for technology. On December 11, President Lai Ching-te shared the Taiwan Smart Nation Action Plan in Tainan. He spoke at the start of building work for a new innovation hub in Shalun. The plan has three main parts.",
-    "The first part is about computers for artificial intelligence, or AI. Over ten years, the government wants to bring in 100 billion US dollars of investment. It also wants to build powerful computing centers. Together, they should have at least two gigawatts of computing power.",
-    "The second part builds on Taiwan's strong chip industry. It looks at robots, space, quantum technology and medicine. The third part helps small companies use AI in their work. Hospitals, transportation and public services will also go digital. Tainan hopes to become a model smart city."
+    "The green and golden bell frog lives in Australia. It is an endangered animal, so there are not many left. Scientists at the University of Newcastle studied this frog. They found something surprising about its skin. Its color can change when you look at it from a different angle.",
+    "This effect is called iridescence. You can also see it on some butterfly wings. The frog has blue patches on the inside of its back legs. Usually, these patches are hidden. But when the frog jumps or moves, the blue color suddenly appears.",
+    "The scientists think this quick flash of blue may surprise or confuse animals that want to eat the frog. The team took photos of the frog from many different angles. This is the first time anyone has recorded this effect in this kind of frog. Dr. John Gould led the study."
    ],
    "glossary": {
-    "technology": {
-     "pos": "n.",
-     "ipa": "/tɛkˈnɑlədʒi/",
-     "zh": "科技；技術",
-     "def": "the use of science to make useful machines and tools",
-     "ex": "New technology makes our lives easier.",
-     "g": "a plan for technology 中 for 表示「為了…」；technology 這裡當不可數名詞用。"
-    },
-    "government": {
-     "pos": "n.",
-     "ipa": "/ˈɡʌvərnmənt/",
-     "zh": "政府",
-     "def": "the group of people who control a country",
-     "ex": "The government built a new road.",
-     "g": "the government 當主詞時，動詞用單數 wants。"
-    },
-    "investment": {
-     "pos": "n.",
-     "ipa": "/ɪnˈvɛstmənt/",
-     "zh": "投資",
-     "def": "money that is put into a business or plan to make more money later",
-     "ex": "The new factory needs a big investment.",
-     "g": "bring in ... investment 表示「引進投資」；動詞是 invest。"
-    },
-    "powerful": {
+    "endangered": {
      "pos": "adj.",
-     "ipa": "/ˈpaʊərfəl/",
-     "zh": "強大的",
-     "def": "very strong; able to do a lot",
-     "ex": "This is a very powerful computer.",
-     "g": "power（力量）+ -ful（充滿）= powerful；文中修飾 computing centers。"
+     "ipa": "/ɪnˈdeɪndʒərd/",
+     "zh": "瀕臨絕種的",
+     "def": "(of an animal or plant) at risk of no longer existing",
+     "ex": "Tigers are an endangered animal.",
+     "g": "形容詞，文中 an endangered animal；因為 endangered 以母音開頭，冠詞用 an。"
     },
-    "industry": {
-     "pos": "n.",
-     "ipa": "/ˈɪndəstri/",
-     "zh": "產業；工業",
-     "def": "all the companies that make one kind of product",
-     "ex": "Taiwan has a large chip industry.",
-     "g": "chip industry 是「名詞 + 名詞」，前面的 chip 當形容詞用，說明是哪一種產業。"
-    },
-    "robot": {
-     "pos": "n.",
-     "ipa": "/ˈroʊbɑt/",
-     "zh": "機器人",
-     "def": "a machine that can do work by itself",
-     "ex": "The robot can clean the floor.",
-     "g": "文中用複數 robots，表示一般的機器人。"
-    },
-    "public": {
+    "surprising": {
      "pos": "adj.",
-     "ipa": "/ˈpʌblɪk/",
-     "zh": "公共的",
-     "def": "for everyone in a place to use",
-     "ex": "This is a public library.",
-     "g": "public services 是「公共服務」，public 放在名詞前面修飾。"
+     "ipa": "/sərˈpraɪzɪŋ/",
+     "zh": "令人驚訝的",
+     "def": "making you feel surprised because it is unexpected",
+     "ex": "The news was surprising.",
+     "g": "-ing 形容詞描述「事物帶來的感覺」；文中 something surprising，形容詞放在 something 後面。"
     },
-    "digital": {
+    "skin": {
+     "pos": "n.",
+     "ipa": "/skɪn/",
+     "zh": "皮膚",
+     "def": "the outer layer of a person's or animal's body",
+     "ex": "Frogs have wet skin.",
+     "g": "不可數名詞，文中 its skin 指青蛙的皮膚。"
+    },
+    "angle": {
+     "pos": "n.",
+     "ipa": "/ˈæŋɡəl/",
+     "zh": "角度",
+     "def": "the direction from which you look at something",
+     "ex": "Take the photo from a different angle.",
+     "g": "常用片語 from a different angle「從不同角度」，介系詞用 from。"
+    },
+    "hidden": {
      "pos": "adj.",
-     "ipa": "/ˈdɪdʒɪtəl/",
-     "zh": "數位的",
-     "def": "using computers and the internet",
-     "ex": "We now use digital tickets.",
-     "g": "go digital 的 go 是「變成」的意思，後面接形容詞。"
+     "ipa": "/ˈhɪdən/",
+     "zh": "隱藏的；看不見的",
+     "def": "not easy to see or find",
+     "ex": "The key was hidden under the box.",
+     "g": "hide 的過去分詞當形容詞；文中 are hidden 是被動，表示「被藏起來」。"
+    },
+    "suddenly": {
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/",
+     "zh": "突然地",
+     "def": "quickly and when you do not expect it",
+     "ex": "Suddenly, the lights went out.",
+     "g": "副詞修飾動詞 appears：the blue color suddenly appears。"
+    },
+    "flash": {
+     "pos": "n.",
+     "ipa": "/flæʃ/",
+     "zh": "閃現；閃光",
+     "def": "a sudden bright light or color that lasts a short time",
+     "ex": "I saw a flash of light in the sky.",
+     "g": "常用 a flash of + 名詞：a quick flash of blue「一道藍色閃光」。"
+    },
+    "confuse": {
+     "pos": "v.",
+     "ipa": "/kənˈfjuz/",
+     "zh": "使困惑",
+     "def": "to make someone unsure about what is happening",
+     "ex": "The new rules confuse many people.",
+     "g": "文中 may surprise or confuse animals，may 後面接原形動詞，表示「可能」。"
     }
    },
    "grammar": [
     {
-     "pt": "over + 一段時間",
-     "zh": "表示「在…期間內」。",
-     "ex": "Over ten years, the government wants to bring in"
+     "pt": "被動語態 is called",
+     "zh": "be called + 名稱，表示「被稱為……」。",
+     "ex": "This effect is called iridescence."
     },
     {
-     "pt": "at least + 數量",
-     "zh": "表示「至少」。",
-     "ex": "at least two gigawatts of computing power"
+     "pt": "when 引導時間子句",
+     "zh": "when 後面接「什麼時候」發生的事，主要子句說結果。",
+     "ex": "But when the frog jumps or moves, the blue color suddenly appears."
     },
     {
-     "pt": "help + 受詞 + 原形動詞",
-     "zh": "表示「幫助某人做某事」。",
-     "ex": "helps small companies use AI in their work"
+     "pt": "that 關係代名詞",
+     "zh": "that 接在名詞後面補充說明，animals that want to eat the frog「想吃青蛙的動物」。",
+     "ex": "animals that want to eat the frog"
     }
    ],
    "questions": [
     {
-     "q": "Where did President Lai share the plan?",
+     "q": "Where are the frog's blue patches?",
      "opts": [
-      "In Taipei",
-      "In Tainan",
-      "In Kaohsiung"
+      "On its head",
+      "On the inside of its back legs",
+      "On its back"
      ],
      "a": 1
     },
     {
-     "q": "How much investment does the government want over ten years?",
+     "q": "When can you see the blue color?",
      "opts": [
-      "10 billion US dollars",
-      "50 billion US dollars",
-      "100 billion US dollars"
+      "When the frog sleeps",
+      "When the frog jumps or moves",
+      "Only at night"
      ],
-     "a": 2
+     "a": 1
     },
     {
-     "q": "What does the third part of the plan do?",
+     "q": "What do the scientists think the blue flash may do?",
      "opts": [
-      "It helps small companies use AI.",
-      "It builds new schools.",
-      "It sells chips to other countries."
+      "Help the frog find food",
+      "Keep the frog warm",
+      "Surprise or confuse animals that want to eat it"
      ],
-     "a": 0
+     "a": 2
     }
    ],
    "keySentences": [
     {
-     "s": "Taiwan has a new plan for technology.",
-     "target": "technology"
+     "s": "Usually, these patches are hidden.",
+     "target": "hidden"
     },
     {
-     "s": "It also wants to build powerful computing centers.",
-     "target": "powerful"
+     "s": "They found something surprising about its skin.",
+     "target": "surprising"
     }
    ],
    "targetWords": [
-    "technology",
-    "government",
-    "investment"
+    "endangered",
+    "surprising",
+    "skin"
    ]
   },
   {
    "id": "a3",
    "level": "A2-B1",
    "kind": "news",
-   "title": "Volcano Rocks in the Deepest Ocean",
-   "zh": "最深海溝裡的火山岩",
+   "title": "Can Bacteria Make a Better Plastic?",
+   "zh": "細菌能做出更好的塑膠嗎？",
    "source": {
-    "name": "ScienceDaily：Robot submarine makes a record-breaking volcanic discovery in Earth's deepest ocean trench",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm"
+    "name": "ScienceDaily：Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
    },
    "note": "學習用短文，依參考資料改寫成 A2-B1 程度，延伸閱讀請看來源連結。",
    "paras": [
-    "The Mariana Trench in the Pacific Ocean is the deepest place on Earth. Its lowest point is called the Challenger Deep. In late 2024, scientists sent a robot submarine named Jason to explore the area around it. A team led by Robert Stern studied the rocks there.",
-    "The robot made seven dives along about 300 kilometers of the trench. It studied rocks on the sea floor. Some rocks came from explosive volcanoes. These rocks were found 6,148 meters under the sea. No one has recorded rocks like this so deep before.",
-    "The scientists do not know yet where the eruptions happened. The bottom of the trench is about 11,000 meters deep. Today's machines cannot reach it. In the future, better robots may help us learn more about this dark, deep world."
+    "Plastic is everywhere, but it causes problems. It breaks into very small pieces called microplastics. Some plastics can also release harmful chemicals. So scientists are looking for better materials. A team from Rice University and the University of Houston in the US has a new idea.",
+    "Some bacteria can make a natural material called cellulose. Usually, its tiny fibers grow in a messy way. The scientists put the bacteria in a special machine that turns around and around. This movement helps the fibers line up in the same direction.",
+    "The new sheets are very strong, almost like some metals. They are also thin, clear and easy to fold. In the future, they could be used for packaging, clothes and electronics. But first, factories must learn to make them in large amounts."
    ],
    "glossary": {
-    "trench": {
-     "pos": "n.",
-     "ipa": "/trɛntʃ/",
-     "zh": "海溝；溝渠",
-     "def": "a long, deep, narrow hole, for example in the sea floor",
-     "ex": "The trench is deeper than any mountain is tall.",
-     "g": "the Mariana Trench 是專有名詞，前面要加 the。"
-    },
-    "explore": {
+    "cause": {
      "pos": "v.",
-     "ipa": "/ɪkˈsplɔr/",
-     "zh": "探索；探勘",
-     "def": "to travel around a place to learn about it",
-     "ex": "We explored the old town on foot.",
-     "g": "to explore the area 是不定詞，表示派機器人去的「目的」。"
+     "ipa": "/kɔz/",
+     "zh": "造成；引起",
+     "def": "to make something happen, usually something bad",
+     "ex": "Heavy rain can cause floods.",
+     "g": "主詞 it 是第三人稱單數，所以 causes 加 s。"
     },
-    "submarine": {
-     "pos": "n.",
-     "ipa": "/ˈsʌbməˌrin/",
-     "zh": "潛水艇",
-     "def": "a ship that can travel under water",
-     "ex": "The submarine went down into the dark sea.",
-     "g": "sub-（在下面）+ marine（海的）= 在海面下的船。"
-    },
-    "dive": {
-     "pos": "n.",
-     "ipa": "/daɪv/",
-     "zh": "潛水；下潛",
-     "def": "a trip down under the water",
-     "ex": "The divers made three dives today.",
-     "g": "make a dive 表示「下潛一次」，文中 made seven dives 是「下潛七次」。"
-    },
-    "explosive": {
+    "harmful": {
      "pos": "adj.",
-     "ipa": "/ɪkˈsploʊsɪv/",
-     "zh": "爆發性的；會爆炸的",
-     "def": "able to explode, or happening with great force",
-     "ex": "The volcano had an explosive eruption.",
-     "g": "explode（爆炸）的形容詞；explosive volcanoes 指會猛烈噴發的火山。"
+     "ipa": "/ˈhɑrmfəl/",
+     "zh": "有害的",
+     "def": "able to hurt people, animals or nature",
+     "ex": "Smoking is harmful to your health.",
+     "g": "harm（傷害）+ -ful（充滿）變成形容詞；文中 harmful chemicals。"
     },
-    "volcano": {
+    "chemical": {
      "pos": "n.",
-     "ipa": "/vɑlˈkeɪnoʊ/",
-     "zh": "火山",
-     "def": "a mountain with a hole on top that hot rock and gas can come out of",
-     "ex": "The volcano is quiet now.",
-     "g": "複數是 volcanoes，要加 -es。"
+     "ipa": "/ˈkɛmɪkəl/",
+     "zh": "化學物質",
+     "def": "a substance made by or used in chemistry",
+     "ex": "Wash fruit to remove chemicals.",
+     "g": "當名詞時常用複數 chemicals。"
     },
-    "eruption": {
+    "material": {
      "pos": "n.",
-     "ipa": "/ɪˈrʌpʃən/",
-     "zh": "（火山）爆發",
-     "def": "the time when a volcano throws out hot rock and gas",
-     "ex": "The eruption lasted for two days.",
-     "g": "動詞是 erupt；where the eruptions happened 是間接問句，所以用直述句語序。"
+     "ipa": "/məˈtɪriəl/",
+     "zh": "材料",
+     "def": "a substance used to make things",
+     "ex": "Wood is a common building material.",
+     "g": "文中 better materials 用複數，指各種材料；a natural material 用單數指一種。"
     },
-    "reach": {
+    "natural": {
+     "pos": "adj.",
+     "ipa": "/ˈnætʃərəl/",
+     "zh": "天然的",
+     "def": "made by nature, not by people",
+     "ex": "This juice has only natural sugar.",
+     "g": "nature（自然）的形容詞，放在名詞前：a natural material。"
+    },
+    "direction": {
+     "pos": "n.",
+     "ipa": "/dəˈrɛkʃən/",
+     "zh": "方向",
+     "def": "the way something moves or points",
+     "ex": "The birds flew in the same direction.",
+     "g": "常用片語 in the same direction，介系詞用 in。"
+    },
+    "strong": {
+     "pos": "adj.",
+     "ipa": "/strɔŋ/",
+     "zh": "堅固的；強壯的",
+     "def": "not easy to break",
+     "ex": "This bag is strong enough to carry books.",
+     "g": "文中 very strong 用 very 加強形容詞。"
+    },
+    "fold": {
      "pos": "v.",
-     "ipa": "/ritʃ/",
-     "zh": "到達；碰到",
-     "def": "to get to a place",
-     "ex": "We reached the top of the hill at noon.",
-     "g": "cannot reach it 是「無法到達」；reach 後面直接接地點，不用 to。"
+     "ipa": "/foʊld/",
+     "zh": "摺疊",
+     "def": "to bend something so one part lies on top of another",
+     "ex": "Fold the paper in half.",
+     "g": "easy to fold「容易摺」：easy + to + 原形動詞。"
     }
    },
    "grammar": [
     {
-     "pt": "過去分詞修飾名詞",
-     "zh": "named、led by 放在名詞後面，表示「被命名為…」「由…帶領」。",
-     "ex": "A team led by Robert Stern studied the rocks there."
+     "pt": "現在進行式",
+     "zh": "be + V-ing 表示現在正在進行的事。",
+     "ex": "So scientists are looking for better materials."
     },
     {
-     "pt": "現在完成式 + before",
-     "zh": "表示「以前從來沒有過」的經驗。",
-     "ex": "No one has recorded rocks like this so deep before."
+     "pt": "help + 受詞 + 原形動詞",
+     "zh": "help 後面可以直接接原形動詞，不用 to。",
+     "ex": "This movement helps the fibers line up in the same direction."
     },
     {
-     "pt": "間接問句",
-     "zh": "do not know + where + 主詞 + 動詞，不用倒裝。",
-     "ex": "do not know yet where the eruptions happened"
+     "pt": "could be used 被動",
+     "zh": "could be + 過去分詞，表示「未來可能被用來……」。",
+     "ex": "they could be used for packaging, clothes and electronics"
     }
    ],
    "questions": [
     {
-     "q": "What is the name of the robot submarine?",
+     "q": "What problem does plastic cause?",
      "opts": [
-      "Jason",
-      "Mariana",
-      "Challenger"
+      "It breaks into microplastics.",
+      "It is too heavy.",
+      "It is too expensive."
      ],
      "a": 0
     },
     {
-     "q": "How deep were the volcano rocks found?",
+     "q": "What does the special machine do?",
      "opts": [
-      "300 meters",
-      "6,148 meters",
-      "11,000 meters"
+      "It heats the bacteria.",
+      "It turns around and around.",
+      "It cuts the fibers."
      ],
      "a": 1
     },
     {
-     "q": "Why can't scientists study the bottom of the trench yet?",
+     "q": "What must happen before the sheets are used widely?",
      "opts": [
-      "It is too hot.",
-      "Today's machines cannot reach it.",
-      "It is closed to visitors."
+      "They must be made in large amounts.",
+      "They must be painted.",
+      "They must be tested on Mars."
      ],
-     "a": 1
+     "a": 0
     }
    ],
    "keySentences": [
     {
-     "s": "Today's machines cannot reach it.",
-     "target": "reach"
+     "s": "They are also thin, clear and easy to fold.",
+     "target": "fold"
     },
     {
-     "s": "Some rocks came from explosive volcanoes.",
-     "target": "explosive"
+     "s": "Plastic is everywhere, but it causes problems.",
+     "target": "causes"
     }
    ],
    "targetWords": [
-    "trench",
-    "explore",
-    "submarine"
+    "cause",
+    "harmful",
+    "chemical"
    ]
   },
   {
    "id": "a4",
    "level": "A2-B1",
    "kind": "ted",
-   "title": "Sleep Is Your Superpower",
-   "zh": "睡眠是你的超能力",
+   "title": "Keeping Fruit Fresh for Longer",
+   "zh": "讓蔬果保鮮更久",
    "source": {
-    "name": "TED：Matt Walker, Sleep is your superpower",
-    "url": "https://www.ted.com/talks/matt_walker_sleep_is_your_superpower"
+    "name": "TED：Jenny Du, The science of making fruits and veggies last longer",
+    "url": "https://www.ted.com/talks/jenny_du_the_science_of_making_fruits_and_veggies_last_longer"
    },
    "note": "內容主題取自 TED 熱門演講。內文為學習用改寫，不是講者原話，請看原演講了解細節。",
    "paras": [
-    "Matt Walker is a sleep scientist. In his TED talk, he explains why sleep is like a superpower. He says sleep helps our brain both before and after we learn. In one study, people who did not sleep were 40 percent worse at making new memories.",
-    "Walker describes a part of the brain called the hippocampus as an inbox for new information. During deep sleep, brain waves help move memories into long-term storage. Sleep also protects our health. After one night of only four hours of sleep, important immune cells worked 70 percent less.",
-    "Walker also talks about daylight saving time. When people lose one hour of sleep in spring, heart attacks rise by 24 percent the next day. At the end, he gives two simple tips. Go to bed and wake up at the same time every day. Keep your bedroom cool, around 18°C."
+    "Every day, people throw away a lot of food. This is a big problem around the world. Many fruits and vegetables go bad before anyone eats them. In a TED talk, Jenny Du, an engineer and chemist, talks about how to keep fruits and vegetables fresh for longer.",
+    "Today, we often use plastic packaging and fridges to keep food fresh. But these ways can hurt the environment. Jenny Du asks a simple question: can nature give us a better answer? She wants to find a cleaner way to protect our food.",
+    "Her idea is based on plants. It uses the same kinds of elements that we find in fruit and vegetable peels. This can help food stay fresh longer. Less food goes in the trash, and our food system can become healthier."
    ],
    "glossary": {
-    "superpower": {
-     "pos": "n.",
-     "ipa": "/ˈsupərˌpaʊər/",
-     "zh": "超能力",
-     "def": "a special power that is much stronger than normal",
-     "ex": "In the movie, the girl has a superpower.",
-     "g": "like a superpower 的 like 是介系詞「像」，後面接名詞。"
+    "throw away": {
+     "pos": "phr. v.",
+     "ipa": "/θroʊ əˈweɪ/",
+     "zh": "丟掉",
+     "def": "to get rid of something you do not want",
+     "ex": "Don't throw away old clothes. Give them away.",
+     "g": "可分片語動詞：throw away food 或 throw food away 都可以。"
     },
-    "memory": {
+    "engineer": {
      "pos": "n.",
-     "ipa": "/ˈmɛməri/",
-     "zh": "記憶",
-     "def": "something you remember from the past; the ability to remember",
-     "ex": "I have a good memory for faces.",
-     "g": "複數是 memories（y 改 i 加 es）；making new memories 是「形成新記憶」。"
+     "ipa": "/ˌɛndʒəˈnɪr/",
+     "zh": "工程師",
+     "def": "a person who designs or builds machines, systems or structures",
+     "ex": "My sister is an engineer.",
+     "g": "以母音開頭，冠詞用 an：an engineer。"
     },
-    "information": {
-     "pos": "n.",
-     "ipa": "/ˌɪnfərˈmeɪʃən/",
-     "zh": "資訊；訊息",
-     "def": "facts or details about something",
-     "ex": "You can find more information online.",
-     "g": "information 是不可數名詞，不能加 s。"
-    },
-    "storage": {
-     "pos": "n.",
-     "ipa": "/ˈstɔrɪdʒ/",
-     "zh": "儲存；存放",
-     "def": "keeping things somewhere until you need them",
-     "ex": "This box is for storage.",
-     "g": "long-term storage 是「長期儲存」，long-term 用連字號當形容詞。"
-    },
-    "health": {
-     "pos": "n.",
-     "ipa": "/hɛlθ/",
-     "zh": "健康",
-     "def": "the condition of your body and mind",
-     "ex": "Exercise is good for your health.",
-     "g": "protects our health 中 health 是不可數名詞；形容詞是 healthy。"
-    },
-    "immune": {
+    "fresh": {
      "pos": "adj.",
-     "ipa": "/ɪˈmjun/",
-     "zh": "免疫的",
-     "def": "related to the parts of the body that fight sickness",
-     "ex": "Fruit can help your immune system.",
-     "g": "immune cells 是「免疫細胞」，immune 放在名詞前面。"
+     "ipa": "/frɛʃ/",
+     "zh": "新鮮的",
+     "def": "recently picked or made, not old",
+     "ex": "I bought fresh bread this morning.",
+     "g": "keep + 受詞 + 形容詞：keep food fresh「讓食物保持新鮮」。"
     },
-    "daylight saving time": {
-     "pos": "n. phr.",
-     "ipa": "/ˈdeɪˌlaɪt ˈseɪvɪŋ taɪm/",
-     "zh": "日光節約時間",
-     "def": "the time in spring and summer when clocks move one hour forward",
-     "ex": "Many countries use daylight saving time.",
-     "g": "這個片語前面通常不加 a 或 the。"
-    },
-    "tip": {
+    "packaging": {
      "pos": "n.",
-     "ipa": "/tɪp/",
-     "zh": "訣竅；建議",
-     "def": "a useful piece of advice",
-     "ex": "Here are some tips for learning English.",
-     "g": "two simple tips 中 tip 是可數名詞，所以加 s。"
+     "ipa": "/ˈpækɪdʒɪŋ/",
+     "zh": "包裝材料",
+     "def": "the boxes, bags or plastic that things are sold in",
+     "ex": "This box uses too much packaging.",
+     "g": "不可數名詞，不加 s。"
+    },
+    "environment": {
+     "pos": "n.",
+     "ipa": "/ɪnˈvaɪrənmənt/",
+     "zh": "環境",
+     "def": "the air, water and land where people, animals and plants live",
+     "ex": "We should protect the environment.",
+     "g": "指自然環境時通常加 the：the environment。"
+    },
+    "nature": {
+     "pos": "n.",
+     "ipa": "/ˈneɪtʃər/",
+     "zh": "大自然",
+     "def": "all the plants, animals and things in the world not made by people",
+     "ex": "I like walking in nature.",
+     "g": "指大自然時不加 the：can nature give us...?"
+    },
+    "element": {
+     "pos": "n.",
+     "ipa": "/ˈɛləmənt/",
+     "zh": "元素；成分",
+     "def": "a basic part of something; a simple chemical substance",
+     "ex": "Water has two elements.",
+     "g": "文中 the same kinds of elements「同類的成分」用複數。"
+    },
+    "peel": {
+     "pos": "n.",
+     "ipa": "/pil/",
+     "zh": "果皮",
+     "def": "the skin of a fruit or vegetable",
+     "ex": "Put the orange peel in the bin.",
+     "g": "也可當動詞「削皮」；文中 fruit and vegetable peels 是名詞複數。"
     }
    },
    "grammar": [
     {
-     "pt": "both ... and ...",
-     "zh": "表示「…和…都」，連接兩個對等的部分。",
-     "ex": "both before and after we learn"
+     "pt": "how to + 原形動詞",
+     "zh": "how to 表示「如何做某事」。",
+     "ex": "how to keep fruits and vegetables fresh for longer"
     },
     {
-     "pt": "be worse at + V-ing",
-     "zh": "表示「比較不擅長做某事」，at 後面接動名詞。",
-     "ex": "were 40 percent worse at making new memories"
+     "pt": "be based on",
+     "zh": "be based on 表示「以……為基礎」。",
+     "ex": "Her idea is based on plants."
     },
     {
-     "pt": "祈使句",
-     "zh": "用原形動詞開頭，給別人建議或指示。",
-     "ex": "Keep your bedroom cool, around 18°C."
+     "pt": "can 表示可能",
+     "zh": "can + 原形動詞也能表示「可能會」。",
+     "ex": "But these ways can hurt the environment."
     }
    ],
    "questions": [
     {
-     "q": "What does Walker call the hippocampus?",
+     "q": "What is Jenny Du's job?",
      "opts": [
-      "An inbox for new information",
-      "A heart for the body",
-      "A clock for sleep"
-     ],
-     "a": 0
-    },
-    {
-     "q": "What happens the day after people lose one hour of sleep in spring?",
-     "opts": [
-      "Heart attacks fall by 21 percent.",
-      "Heart attacks rise by 24 percent.",
-      "Nothing changes."
+      "A farmer and cook",
+      "An engineer and chemist",
+      "A doctor"
      ],
      "a": 1
     },
     {
-     "q": "Which is one of Walker's tips?",
+     "q": "What problem do plastic packaging and fridges have?",
      "opts": [
-      "Sleep in a warm room.",
-      "Sleep only on weekends.",
-      "Go to bed at the same time every day."
+      "They can hurt the environment.",
+      "They make food taste bad.",
+      "They are hard to find."
      ],
-     "a": 2
+     "a": 0
+    },
+    {
+     "q": "Her idea uses elements like those found in ____.",
+     "opts": [
+      "metal cans",
+      "fruit and vegetable peels",
+      "plastic bags"
+     ],
+     "a": 1
     }
    ],
    "keySentences": [
     {
-     "s": "Sleep also protects our health.",
-     "target": "health"
+     "s": "This can help food stay fresh longer.",
+     "target": "fresh"
     },
     {
-     "s": "At the end, he gives two simple tips.",
-     "target": "tips"
+     "s": "But these ways can hurt the environment.",
+     "target": "environment"
     }
    ],
    "targetWords": [
-    "superpower",
-    "memory",
-    "information"
+    "throw away",
+    "engineer",
+    "fresh"
    ]
   }
  ],
@@ -587,585 +587,600 @@
     "id": "b2-1",
     "level": "B2",
     "kind": "news",
-    "title": "What Cameras Reveal About Young Whale Sharks",
-    "zh": "攝影機揭開幼鯨鯊的祕密生活",
+    "title": "Roman Space Telescope Unveils Its First Views",
+    "zh": "羅曼太空望遠鏡首度公開影像",
     "source": {
-     "name": "ScienceDaily：Shark-mounted cameras reveal the secret lives of the world's largest fish",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm"
+     "name": "ScienceDaily：NASA reveals stunning first images from its revolutionary Roman Space Telescope",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261210215134.htm"
     },
     "note": "學習用短文，依參考資料改寫成 B2 程度，延伸閱讀請看來源連結。",
     "paras": [
-     "Although whale sharks are the largest fish on the planet, surprisingly little is known about how they actually feed. To find out, researchers attached cameras to juvenile whale sharks at Ningaloo Reef in Western Australia. The aim was to see the sharks' daily routine from the animals' own point of view.",
-     "The footage revealed that the young sharks spent most of their time feeding with little effort, before switching to active feeding when they found krill. Some sharks fed as deep as about 70 meters. This pattern shows that they do not always work hard for their food.",
-     "Altogether, the team identified 36 distinct behaviors, which suggests that whale sharks feed across a wider range than basking sharks and whales.",
-     "The study, published in the journal Marine Biology, offers a rare look at these gentle giants in their natural environment and could improve our understanding of how they survive."
+     "NASA has released the first seven views captured by its Nancy Grace Roman Space Telescope, which launched on August 30. The images, unveiled at the American Geophysical Union meeting in San Francisco, prove that the telescope can survey huge stretches of sky without sacrificing image quality.",
+     "One of the pictures contains more than 10 billion pixels, while a portrait of the Carina Nebula Complex covers roughly 19,000 square light-years. Another mosaic, stitched together from 28 separate fields, reveals around 300 million stars at the heart of the Milky Way.",
+     "Engineers also tested a coronagraph, an instrument that suppresses the glare of a star so that fainter objects nearby become visible. This demonstration matters for a proposed future observatory designed to search for habitable worlds.",
+     "Calibration is still under way, but full science operations are expected to begin by January 1, 2027, with about 1.4 terabytes of data arriving every day."
     ],
     "glossary": {
-     "attach": {
+     "release": {
       "pos": "v.",
-      "ipa": "/əˈtætʃ/",
-      "zh": "裝上；附加",
-      "def": "to fasten or join one thing to another",
-      "ex": "Please attach the photo to your email.",
-      "g": "attach A to B 表示「把 A 裝在 B 上」，文中 attached cameras to juvenile whale sharks。"
+      "ipa": "/rɪˈlis/",
+      "zh": "公開；發布",
+      "def": "to make something available for people to see or use",
+      "ex": "The company released its new phone today.",
+      "g": "文中 has released 是現在完成式，強調剛發布、與現在有關。"
      },
-     "juvenile": {
+     "survey": {
+      "pos": "v.",
+      "ipa": "/sərˈveɪ/",
+      "zh": "全面觀測；勘查",
+      "def": "to look at or examine all of a large area",
+      "ex": "The drone surveyed the whole forest.",
+      "g": "動詞重音在後（sur-VEY），名詞重音在前（SUR-vey）。"
+     },
+     "sacrifice": {
+      "pos": "v.",
+      "ipa": "/ˈsækrəˌfaɪs/",
+      "zh": "犧牲",
+      "def": "to give up something valuable in order to get something else",
+      "ex": "She sacrificed her free time to study.",
+      "g": "介系詞 without 後面接動名詞：without sacrificing image quality。"
+     },
+     "separate": {
       "pos": "adj.",
-      "ipa": "/ˈdʒuvənəl/",
-      "zh": "幼年的；未成年的",
-      "def": "young; not yet fully grown",
-      "ex": "Juvenile birds stay close to their parents.",
-      "g": "科學文章常用 juvenile 代替 young，語氣較正式。"
-     },
-     "footage": {
-      "pos": "n.",
-      "ipa": "/ˈfʊtɪdʒ/",
-      "zh": "影片片段",
-      "def": "film or video of an event",
-      "ex": "The news showed footage of the storm.",
-      "g": "footage 是不可數名詞，前面不加 a。"
+      "ipa": "/ˈsɛpərɪt/",
+      "zh": "分開的；各自的",
+      "def": "different and not joined to each other",
+      "ex": "Keep the two files in separate folders.",
+      "g": "形容詞讀 /ˈsɛpərɪt/，動詞讀 /ˈsɛpəˌreɪt/；文中 28 separate fields 是形容詞。"
      },
      "reveal": {
       "pos": "v.",
       "ipa": "/rɪˈvil/",
-      "zh": "揭露；顯示",
+      "zh": "顯示；揭露",
       "def": "to show something that was hidden or not known",
-      "ex": "The test revealed a problem with the engine.",
-      "g": "reveal + that 子句，說明「揭露了什麼」。"
+      "ex": "The photo reveals tiny details.",
+      "g": "主詞 another mosaic 是單數，動詞用 reveals。"
      },
-     "switch": {
-      "pos": "v.",
-      "ipa": "/swɪtʃ/",
-      "zh": "轉換；改變",
-      "def": "to change from one thing to another",
-      "ex": "She switched to a new job last year.",
-      "g": "before switching to ... 中 before 是介系詞，後接動名詞；switch to 表示「轉換成」。"
-     },
-     "distinct": {
-      "pos": "adj.",
-      "ipa": "/dɪˈstɪŋkt/",
-      "zh": "不同的；明顯區別的",
-      "def": "clearly different from something else",
-      "ex": "There are two distinct types of this plant.",
-      "g": "36 distinct behaviors 強調每一種行為都清楚不同。"
-     },
-     "range": {
+     "instrument": {
       "pos": "n.",
-      "ipa": "/reɪndʒ/",
-      "zh": "範圍",
-      "def": "the area or set of things that something covers",
-      "ex": "The shop sells a wide range of shoes.",
-      "g": "a wider range than ... 用比較級表示「範圍比…更廣」。"
+      "ipa": "/ˈɪnstrəmənt/",
+      "zh": "儀器",
+      "def": "a tool used for measuring or doing scientific work",
+      "ex": "The pilot checked every instrument.",
+      "g": "文中 a coronagraph, an instrument that... 用同位語解釋專有名詞。"
      },
-     "survive": {
-      "pos": "v.",
-      "ipa": "/sərˈvaɪv/",
-      "zh": "生存；存活",
-      "def": "to continue to live, especially in difficult conditions",
-      "ex": "These plants survive without much water.",
-      "g": "how they survive 是間接問句，當 understanding of 的受詞。"
+     "faint": {
+      "pos": "adj.",
+      "ipa": "/feɪnt/",
+      "zh": "微弱的；模糊的",
+      "def": "not strong or bright and difficult to see or hear",
+      "ex": "We saw a faint light in the distance.",
+      "g": "比較級 fainter：fainter objects「較暗的天體」。"
+     },
+     "operation": {
+      "pos": "n.",
+      "ipa": "/ˌɑpəˈreɪʃən/",
+      "zh": "運作；作業",
+      "def": "the process of working or being used",
+      "ex": "The new train line began operations last year.",
+      "g": "文中 full science operations 用複數，指整體科學作業。"
      }
     },
     "grammar": [
      {
-      "pt": "Although 讓步子句",
-      "zh": "表示「雖然…」，主要子句不再加 but。",
-      "ex": "Although whale sharks are the largest fish on the planet"
-     },
-     {
       "pt": "非限定關係子句 which",
-      "zh": "逗號後的 which 指前面整件事。",
-      "ex": "which suggests that whale sharks feed across a wider range"
+      "zh": "逗號 + which 補充先行詞的額外資訊。",
+      "ex": "its Nancy Grace Roman Space Telescope, which launched on August 30"
      },
      {
-      "pt": "分詞片語當形容詞",
-      "zh": "published in ... 補充說明 the study。",
-      "ex": "The study, published in the journal Marine Biology"
+      "pt": "while 表對比",
+      "zh": "while 連接兩個並列的事實，帶有對照意味。",
+      "ex": "while a portrait of the Carina Nebula Complex covers roughly 19,000 square light-years"
+     },
+     {
+      "pt": "so that 表目的",
+      "zh": "so that + 子句表示「為了讓……」。",
+      "ex": "so that fainter objects nearby become visible"
+     },
+     {
+      "pt": "with + 名詞 + V-ing",
+      "zh": "with 構句補充伴隨狀況。",
+      "ex": "with about 1.4 terabytes of data arriving every day"
      }
     ],
     "questions": [
      {
-      "q": "What did the researchers attach to the sharks?",
+      "q": "What do the first images mainly prove?",
       "opts": [
-       "Cameras",
-       "Lights",
-       "Satellite phones"
+       "Roman can survey wide areas of sky while keeping image quality.",
+       "Roman has already found habitable planets.",
+       "Roman can only photograph nearby stars."
       ],
       "a": 0
      },
      {
-      "q": "What made the sharks switch to active feeding?",
+      "q": "What is the purpose of a coronagraph?",
       "opts": [
-       "Cold water",
-       "Finding krill",
-       "Other sharks"
+       "To store data",
+       "To reduce a star's glare so dimmer objects can be seen",
+       "To make stars look brighter"
       ],
       "a": 1
      },
      {
-      "q": "What does the number of behaviors suggest?",
+      "q": "Which statement is true?",
       "opts": [
-       "Whale sharks feed in only one way.",
-       "Whale sharks rarely feed.",
-       "Whale sharks feed across a wider range than basking sharks and whales."
+       "Full science operations have already begun.",
+       "Calibration is finished.",
+       "Full science operations should begin by January 1, 2027."
       ],
       "a": 2
      }
     ],
     "keySentences": [
      {
-      "s": "To find out, researchers attached cameras to juvenile whale sharks at Ningaloo Reef in Western Australia.",
-      "target": "attached"
+      "s": "NASA has released the first seven views captured by its Nancy Grace Roman Space Telescope, which launched on August 30.",
+      "target": "released"
      },
      {
-      "s": "Altogether, the team identified 36 distinct behaviors, which suggests that whale sharks feed across a wider range than basking sharks and whales.",
-      "target": "distinct"
+      "s": "Another mosaic, stitched together from 28 separate fields, reveals around 300 million stars at the heart of the Milky Way.",
+      "target": "separate"
      }
     ],
     "targetWords": [
-     "attach",
-     "juvenile",
-     "footage"
+     "release",
+     "survey",
+     "sacrifice"
     ]
    },
    {
     "id": "b2-2",
     "level": "B2",
     "kind": "news",
-    "title": "Taiwan Launches a Smart Nation Action Plan",
-    "zh": "台灣啟動智慧國家行動計畫",
+    "title": "The Bell Frog's Hidden Flash of Blue",
+    "zh": "鐘蛙隱藏的藍色閃光",
     "source": {
-     "name": "Taipei Times：Lai unveils action plan to boost Taiwan tech",
-     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/12/2003869334"
+     "name": "ScienceDaily：This Australian frog has a hidden color-shifting superpower",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
     },
     "note": "學習用短文，依參考資料改寫成 B2 程度，延伸閱讀請看來源連結。",
     "paras": [
-     "President Lai Ching-te unveiled the Taiwan Smart Nation Action Plan on December 11, speaking at a groundbreaking ceremony for an innovation hub in Shalun, Tainan. The plan sets out how Taiwan hopes to grow its technology sector in the coming years.",
-     "The plan rests on three pillars. The first focuses on sovereign AI infrastructure. Over the next decade, the government aims to attract US$100 billion in investment through public-private partnerships and to establish at least two gigawatts of advanced computing capacity.",
-     "The second pillar builds on Taiwan's semiconductor strength to develop core technologies, including robotics, quantum technology, space and biomedicine. These projects will be developed together with partners in Taiwan and around the world.",
-     "The third pillar promotes practical AI services. It aims to help small and medium-sized enterprises adopt AI, while also digitizing healthcare, transportation and public services."
+     "Researchers at the University of Newcastle in Australia have discovered that the endangered green and golden bell frog has a hidden talent: its skin shifts color depending on the angle from which it is viewed.",
+     "This optical effect, known as iridescence, is one of the clearest examples ever documented in an amphibian, and it is the first time it has been recorded in this particular species.",
+     "The striking blue patches on the frog's inner thighs normally stay out of sight. When the frog moves or leaps, however, they flash into view, which the researchers suggest may startle or distract a predator.",
+     "After photographing the frogs from different angles, the team concluded that the blue probably comes from tiny reflective platelets arranged in an ordered pattern, much like those in butterfly wings. The study, led by conservation biologist Dr. John Gould, appeared in Austral Ecology."
     ],
     "glossary": {
-     "unveil": {
+     "endangered": {
+      "pos": "adj.",
+      "ipa": "/ɪnˈdeɪndʒərd/",
+      "zh": "瀕臨絕種的",
+      "def": "(of an animal or plant) at serious risk of disappearing",
+      "ex": "The panda was once highly endangered.",
+      "g": "形容詞放在名詞前：the endangered green and golden bell frog。"
+     },
+     "shift": {
       "pos": "v.",
-      "ipa": "/ʌnˈveɪl/",
-      "zh": "公布；揭幕",
-      "def": "to show or announce something new for the first time",
-      "ex": "The company unveiled its new phone today.",
-      "g": "un-（去除）+ veil（面紗），新聞常用來表示「正式公布」計畫或產品。"
+      "ipa": "/ʃɪft/",
+      "zh": "改變；轉變",
+      "def": "to change from one position, direction or state to another",
+      "ex": "Public opinion has shifted over time.",
+      "g": "主詞 its skin 為單數，動詞加 s：shifts color。"
      },
-     "pillar": {
-      "pos": "n.",
-      "ipa": "/ˈpɪlər/",
-      "zh": "支柱；核心部分",
-      "def": "one of the most important parts of a plan or system",
-      "ex": "Education is a pillar of a strong society.",
-      "g": "rests on three pillars 是比喻，把計畫比成靠三根柱子撐起來。"
-     },
-     "infrastructure": {
-      "pos": "n.",
-      "ipa": "/ˈɪnfrəˌstrʌktʃər/",
-      "zh": "基礎設施",
-      "def": "the basic systems a country needs, such as roads, power and networks",
-      "ex": "The city is improving its infrastructure.",
-      "g": "AI infrastructure 指運算中心、網路等支撐 AI 的基礎建設；不可數名詞。"
-     },
-     "decade": {
-      "pos": "n.",
-      "ipa": "/ˈdɛkeɪd/",
-      "zh": "十年",
-      "def": "a period of ten years",
-      "ex": "Prices have risen over the last decade.",
-      "g": "over the next decade 表示「在未來十年間」。"
-     },
-     "attract": {
+     "document": {
       "pos": "v.",
-      "ipa": "/əˈtrækt/",
-      "zh": "吸引",
-      "def": "to make people or money come to a place",
-      "ex": "The festival attracts many visitors.",
-      "g": "aims to attract ... 是 aim + to 不定詞，表示目標。"
+      "ipa": "/ˈdɑkjəˌmɛnt/",
+      "zh": "記錄（並留下證據）",
+      "def": "to record the details of something",
+      "ex": "Scientists documented every change.",
+      "g": "文中 ever documented 是過去分詞片語，修飾 examples。"
      },
-     "establish": {
-      "pos": "v.",
-      "ipa": "/ɪˈstæblɪʃ/",
-      "zh": "建立；設立",
-      "def": "to start or create something that will last",
-      "ex": "The school was established in 1950.",
-      "g": "與 attract 並列在 aims to ... and to establish ... 之中。"
-     },
-     "semiconductor": {
+     "species": {
       "pos": "n.",
-      "ipa": "/ˌsɛmikənˈdʌktər/",
-      "zh": "半導體",
-      "def": "a material used to make computer chips",
-      "ex": "Taiwan is famous for its semiconductor companies.",
-      "g": "文中 semiconductor strength 是名詞修飾名詞，指「半導體方面的實力」。"
+      "ipa": "/ˈspiʃiz/",
+      "zh": "物種",
+      "def": "a group of animals or plants of the same type",
+      "ex": "This species lives only in Taiwan.",
+      "g": "單複數同形：one species / two species。"
      },
-     "adopt": {
+     "striking": {
+      "pos": "adj.",
+      "ipa": "/ˈstraɪkɪŋ/",
+      "zh": "醒目的；引人注目的",
+      "def": "very noticeable or attractive",
+      "ex": "She has striking blue eyes.",
+      "g": "-ing 形容詞，修飾 blue patches。"
+     },
+     "startle": {
       "pos": "v.",
-      "ipa": "/əˈdɑpt/",
-      "zh": "採用",
-      "def": "to start using a new method or idea",
-      "ex": "Many schools have adopted online lessons.",
-      "g": "help + 受詞 + 原形動詞：help ... enterprises adopt AI。"
+      "ipa": "/ˈstɑrtəl/",
+      "zh": "使嚇一跳",
+      "def": "to suddenly surprise or slightly frighten someone",
+      "ex": "The loud noise startled the baby.",
+      "g": "may + 原形動詞：may startle or distract a predator。"
+     },
+     "distract": {
+      "pos": "v.",
+      "ipa": "/dɪˈstrækt/",
+      "zh": "使分心",
+      "def": "to take someone's attention away from something",
+      "ex": "Don't distract the driver.",
+      "g": "與 startle 並列，共用助動詞 may。"
+     },
+     "arrange": {
+      "pos": "v.",
+      "ipa": "/əˈreɪndʒ/",
+      "zh": "排列；安排",
+      "def": "to put things in a particular order or position",
+      "ex": "The books are arranged by size.",
+      "g": "文中 platelets arranged in an ordered pattern 是過去分詞片語，省略了 that are。"
      }
     },
     "grammar": [
      {
-      "pt": "分詞構句表示同時",
-      "zh": "speaking at ... 補充說明「公布時正在…演講」。",
-      "ex": "speaking at a groundbreaking ceremony for an innovation hub"
+      "pt": "冒號引出說明",
+      "zh": "冒號後面具體說明前面提到的 hidden talent。",
+      "ex": "has a hidden talent: its skin shifts color"
      },
      {
-      "pt": "aim to + 原形動詞",
-      "zh": "表示「目標是…」，可用 and to 連接兩個目標。",
-      "ex": "the government aims to attract US$100 billion in investment"
+      "pt": "介系詞 + which",
+      "zh": "from which 引導關係子句，介系詞移到關係代名詞前面。",
+      "ex": "the angle from which it is viewed"
      },
      {
-      "pt": "while also + V-ing",
-      "zh": "表示「同時也…」。",
-      "ex": "while also digitizing healthcare, transportation and public services"
+      "pt": "however 插入句中",
+      "zh": "however 可放在句中，用逗號隔開，表示轉折。",
+      "ex": "When the frog moves or leaps, however, they flash into view"
+     },
+     {
+      "pt": "過去分詞片語修飾名詞",
+      "zh": "led by... 修飾 the study，相當於 which was led by。",
+      "ex": "The study, led by conservation biologist Dr. John Gould, appeared in Austral Ecology."
      }
     ],
     "questions": [
      {
-      "q": "Where did President Lai unveil the plan?",
+      "q": "What is new about this study?",
       "opts": [
-       "At an innovation hub site in Shalun, Tainan",
-       "At a chip factory in Hsinchu",
-       "At a conference overseas"
+       "It is the first record of iridescence in this frog species.",
+       "It found a new frog species.",
+       "It showed that all frogs are blue."
       ],
       "a": 0
      },
      {
-      "q": "What does the first pillar focus on?",
+      "q": "According to the researchers, the blue flash may ____.",
       "opts": [
-       "Tourism",
-       "Sovereign AI infrastructure",
-       "Farming"
+       "help the frog attract a mate",
+       "startle or distract a predator",
+       "keep the frog cool"
       ],
       "a": 1
      },
      {
-      "q": "Who will the third pillar help to adopt AI?",
+      "q": "What does the blue color probably come from?",
       "opts": [
-       "Only large companies",
-       "Foreign governments",
-       "Small and medium-sized enterprises"
+       "Blue food the frog eats",
+       "Reflective platelets in an ordered pattern",
+       "Sunburn"
       ],
-      "a": 2
+      "a": 1
      }
     ],
     "keySentences": [
      {
-      "s": "The plan rests on three pillars.",
-      "target": "pillars"
+      "s": "The striking blue patches on the frog's inner thighs normally stay out of sight.",
+      "target": "striking"
      },
      {
-      "s": "The third pillar promotes practical AI services.",
-      "target": "pillar"
+      "s": "When the frog moves or leaps, however, they flash into view, which the researchers suggest may startle or distract a predator.",
+      "target": "startle"
      }
     ],
     "targetWords": [
-     "unveil",
-     "pillar",
-     "infrastructure"
+     "endangered",
+     "shift",
+     "document"
     ]
    },
    {
     "id": "b2-3",
     "level": "B2",
     "kind": "news",
-    "title": "Explosive Volcanic Rocks Found Near the Challenger Deep",
-    "zh": "挑戰者深淵附近發現爆發型火山岩",
+    "title": "Bacteria Grow a Plastic Alternative",
+    "zh": "細菌長出塑膠替代品",
     "source": {
-     "name": "ScienceDaily：Robot submarine makes a record-breaking volcanic discovery in Earth's deepest ocean trench",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm"
+     "name": "ScienceDaily：Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
     },
     "note": "學習用短文，依參考資料改寫成 B2 程度，延伸閱讀請看來源連結。",
     "paras": [
-     "A remotely operated vehicle has found evidence of explosive volcanic activity deeper than ever recorded beneath the ocean. The finding comes from one of the most remote places on Earth.",
-     "During an expedition in late 2024, the robot submarine Jason/Medea made seven dives across roughly 300 kilometers near the Challenger Deep in the Mariana Trench, the deepest part of any ocean.",
-     "At a depth of 6,148 meters, it came across pyroclastic rocks, which form when volcanoes erupt violently. According to the research team, led by Robert Stern of the University of Texas at Dallas, these are the deepest explosive underwater volcanic deposits documented so far.",
-     "However, the eruption sites themselves have not yet been identified, and the trench floor, around 11,000 meters down, remains beyond the reach of current equipment. More advanced robots will be needed to explore it."
+     "Conventional plastics break down into microplastics and can release chemicals such as BPA and phthalates. Hoping to offer a cleaner alternative, researchers from Rice University and the University of Houston have turned to bacterial cellulose, a material that certain bacteria produce naturally.",
+     "Normally, the nanofibers in bacterial cellulose grow in random directions, which limits their strength. The team, led by Muhammad Maksud Rahman, solved this by placing the bacteria inside a rotating bioreactor that guides the fibers into alignment as they form.",
+     "The resulting sheets reached a tensile strength of up to 436 megapascals. When the researchers added boron nitride nanosheets during growth, the hybrid material became about 27 percent stronger and moved heat away three times faster.",
+     "Flexible, foldable and transparent, the sheets could eventually be used in packaging, textiles and electronics. However, replacing plastics widely will depend on producing them on an industrial scale."
     ],
     "glossary": {
-     "remotely": {
+     "conventional": {
+      "pos": "adj.",
+      "ipa": "/kənˈvɛnʃənəl/",
+      "zh": "傳統的；一般的",
+      "def": "of the usual type that has been used for a long time",
+      "ex": "Electric cars are replacing conventional cars.",
+      "g": "修飾名詞放前面：conventional plastics。"
+     },
+     "alternative": {
+      "pos": "n.",
+      "ipa": "/ɔlˈtɜrnətɪv/",
+      "zh": "替代品；替代方案",
+      "def": "something you can use or do instead of something else",
+      "ex": "Tea is a good alternative to coffee.",
+      "g": "常用 an alternative to + 名詞；文中 a cleaner alternative 用比較級修飾。"
+     },
+     "random": {
+      "pos": "adj.",
+      "ipa": "/ˈrændəm/",
+      "zh": "隨機的；雜亂的",
+      "def": "happening without a pattern or plan",
+      "ex": "The numbers were chosen in random order.",
+      "g": "in random directions「朝各個方向亂長」。"
+     },
+     "align": {
+      "pos": "v.",
+      "ipa": "/əˈlaɪn/",
+      "zh": "對齊；排成一直線",
+      "def": "to put things in a straight line or in the same direction",
+      "ex": "Align the text to the left.",
+      "g": "名詞 alignment；文中 into alignment「進入整齊排列的狀態」。"
+     },
+     "resulting": {
+      "pos": "adj.",
+      "ipa": "/rɪˈzʌltɪŋ/",
+      "zh": "因此產生的",
+      "def": "caused by the thing just mentioned",
+      "ex": "The storm and the resulting floods closed the road.",
+      "g": "放在名詞前，表示「由前述過程產生的」：the resulting sheets。"
+     },
+     "flexible": {
+      "pos": "adj.",
+      "ipa": "/ˈflɛksəbəl/",
+      "zh": "可彎曲的；有彈性的",
+      "def": "able to bend easily without breaking",
+      "ex": "This phone case is soft and flexible.",
+      "g": "句首形容詞片語 Flexible, foldable and transparent 補充說明主詞 the sheets。"
+     },
+     "transparent": {
+      "pos": "adj.",
+      "ipa": "/trænsˈpɛrənt/",
+      "zh": "透明的",
+      "def": "clear enough to see through",
+      "ex": "The box is made of transparent plastic.",
+      "g": "與 flexible、foldable 並列，三個形容詞用逗號和 and 連接。"
+     },
+     "eventually": {
       "pos": "adv.",
-      "ipa": "/rɪˈmoʊtli/",
-      "zh": "遠端地",
-      "def": "from a distance, using radio or computer signals",
-      "ex": "The drone is controlled remotely.",
-      "g": "remotely operated vehicle（ROV）是「遙控載具」，副詞 remotely 修飾 operated。"
-     },
-     "evidence": {
-      "pos": "n.",
-      "ipa": "/ˈɛvədəns/",
-      "zh": "證據",
-      "def": "facts or signs that show something is true",
-      "ex": "There is no evidence that he was there.",
-      "g": "evidence 是不可數名詞，文中 evidence of ... 表示「…的證據」。"
-     },
-     "expedition": {
-      "pos": "n.",
-      "ipa": "/ˌɛkspəˈdɪʃən/",
-      "zh": "探險；考察",
-      "def": "an organized trip to explore or study a place",
-      "ex": "They joined an expedition to the South Pole.",
-      "g": "During an expedition 表示「在一次考察期間」。"
-     },
-     "depth": {
-      "pos": "n.",
-      "ipa": "/dɛpθ/",
-      "zh": "深度",
-      "def": "how deep something is",
-      "ex": "The fish live at a depth of 200 meters.",
-      "g": "at a depth of + 數字 是描述深度的固定說法；形容詞是 deep。"
-     },
-     "erupt": {
-      "pos": "v.",
-      "ipa": "/ɪˈrʌpt/",
-      "zh": "（火山）爆發",
-      "def": "(of a volcano) to throw out hot rock, gas and ash",
-      "ex": "The volcano erupted last year.",
-      "g": "erupt violently 用副詞修飾動詞；名詞是 eruption。"
-     },
-     "deposit": {
-      "pos": "n.",
-      "ipa": "/dɪˈpɑzɪt/",
-      "zh": "沉積物；礦床",
-      "def": "a layer of rock or other material left in a place",
-      "ex": "Rich gold deposits were found in the hills.",
-      "g": "volcanic deposits 指火山噴發後留下的岩石堆積。"
-     },
-     "identify": {
-      "pos": "v.",
-      "ipa": "/aɪˈdɛntəˌfaɪ/",
-      "zh": "確認；找出",
-      "def": "to find out exactly what or where something is",
-      "ex": "Doctors identified the cause of the illness.",
-      "g": "have not yet been identified 是現在完成式被動語態。"
-     },
-     "equipment": {
-      "pos": "n.",
-      "ipa": "/ɪˈkwɪpmənt/",
-      "zh": "設備；器材",
-      "def": "the tools and machines needed for a job",
-      "ex": "The lab bought new equipment.",
-      "g": "equipment 是不可數名詞，不可說 equipments。"
+      "ipa": "/ɪˈvɛntʃuəli/",
+      "zh": "最終；終究",
+      "def": "at the end of a long time or process",
+      "ex": "He eventually found a job.",
+      "g": "副詞放在助動詞 could be 之間：could eventually be used。"
      }
     },
     "grammar": [
      {
-      "pt": "比較級 + than ever",
-      "zh": "表示「比以往任何時候都…」。",
-      "ex": "deeper than ever recorded beneath the ocean"
+      "pt": "分詞構句 Hoping to...",
+      "zh": "現在分詞片語放句首，說明主詞的動機。",
+      "ex": "Hoping to offer a cleaner alternative"
      },
      {
-      "pt": "同位語",
-      "zh": "逗號後的名詞片語補充說明前面的名詞。",
-      "ex": "the Mariana Trench, the deepest part of any ocean"
+      "pt": "非限定 which 指整句",
+      "zh": "which 指前面整件事（纖維亂長），而非單一名詞。",
+      "ex": "which limits their strength"
      },
      {
-      "pt": "現在完成被動 + not yet",
-      "zh": "表示「到目前為止還沒被…」。",
-      "ex": "have not yet been identified"
+      "pt": "by + V-ing 表方法",
+      "zh": "by + 動名詞說明「藉由什麼方法」。",
+      "ex": "solved this by placing the bacteria inside a rotating bioreactor"
      },
      {
-      "pt": "beyond the reach of",
-      "zh": "表示「超出…能及的範圍」。",
-      "ex": "remains beyond the reach of current equipment"
+      "pt": "depend on + 動名詞",
+      "zh": "介系詞 on 後面接 V-ing。",
+      "ex": "will depend on producing them on an industrial scale"
      }
     ],
     "questions": [
      {
-      "q": "What did the robot find at 6,148 meters?",
+      "q": "Why did the team use a rotating bioreactor?",
       "opts": [
-       "Pyroclastic rocks",
-       "Gold",
-       "A new fish"
-      ],
-      "a": 0
-     },
-     {
-      "q": "How many dives did Jason/Medea make?",
-      "opts": [
-       "Three",
-       "Seven",
-       "Eleven"
+       "To kill harmful bacteria",
+       "To guide the fibers into alignment",
+       "To make the sheets colorful"
       ],
       "a": 1
      },
      {
-      "q": "What is still unknown?",
+      "q": "What happened when boron nitride nanosheets were added?",
       "opts": [
-       "The name of the trench",
-       "The depth of the rocks",
-       "Where the eruptions took place"
+       "The material became weaker.",
+       "The material became stronger and moved heat away faster.",
+       "The material turned into plastic."
       ],
-      "a": 2
+      "a": 1
+     },
+     {
+      "q": "What is the main challenge mentioned at the end?",
+      "opts": [
+       "Producing the sheets on an industrial scale",
+       "Making the sheets heavier",
+       "Finding any use for them"
+      ],
+      "a": 0
      }
     ],
     "keySentences": [
      {
-      "s": "At a depth of 6,148 meters, it came across pyroclastic rocks, which form when volcanoes erupt violently.",
-      "target": "depth"
+      "s": "The resulting sheets reached a tensile strength of up to 436 megapascals.",
+      "target": "resulting"
      },
      {
-      "s": "A remotely operated vehicle has found evidence of explosive volcanic activity deeper than ever recorded beneath the ocean.",
-      "target": "remotely"
+      "s": "Normally, the nanofibers in bacterial cellulose grow in random directions, which limits their strength.",
+      "target": "random"
      }
     ],
     "targetWords": [
-     "remotely",
-     "evidence",
-     "expedition"
+     "conventional",
+     "alternative",
+     "random"
     ]
    },
    {
     "id": "b2-4",
     "level": "B2",
     "kind": "ted",
-    "title": "Why Sleep Is Your Superpower",
-    "zh": "為什麼睡眠是你的超能力",
+    "title": "A Plant-Based Way to Keep Produce Fresh",
+    "zh": "用植物成分讓蔬果保鮮",
     "source": {
-     "name": "TED：Matt Walker, Sleep is your superpower",
-     "url": "https://www.ted.com/talks/matt_walker_sleep_is_your_superpower"
+     "name": "TED：Jenny Du, The science of making fruits and veggies last longer",
+     "url": "https://www.ted.com/talks/jenny_du_the_science_of_making_fruits_and_veggies_last_longer"
     },
     "note": "內容主題取自 TED 熱門演講。內文為學習用改寫，不是講者原話，請看原演講了解細節。",
     "paras": [
-     "In his popular TED talk, sleep scientist Matt Walker argues that sleep is essential both before and after learning. He describes a study in which people deprived of sleep showed a 40 percent deficit in forming new memories.",
-     "Walker compares the hippocampus to an informational inbox. During deep sleep, he explains, brain waves act like a file-transfer system, moving memories into long-term storage.",
-     "Sleep matters for the body, too. Walker notes that in spring, when daylight saving time costs people an hour of sleep, heart attacks rise by 24 percent the following day. In autumn, when an hour is gained, they fall by 21 percent. Walker also reports that a single night of only four hours of sleep reduces the activity of natural killer cells, which fight disease, by 70 percent.",
-     "He finishes with two tips: keep a regular schedule, and sleep in a cool room of around 18°C."
+     "Food waste is a massive global problem, and the methods we rely on to prevent it come with their own costs. In her TED talk, engineer and chemist Jenny Du explores whether there is a smarter way to keep produce fresh.",
+     "Most modern preservation depends on plastic packaging and refrigeration, both of which take a toll on the environment. Rather than adding more of the same, Du asks whether nature might already hold a better solution.",
+     "Her answer is a simple, plant-based innovation built from the same kinds of elements found in the peels of fruits and vegetables. By extending the shelf life of produce, it could help reduce the amount of food that ends up being thrown away.",
+     "According to Du, this approach could support a healthier and more sustainable food system."
     ],
     "glossary": {
-     "essential": {
+     "massive": {
       "pos": "adj.",
-      "ipa": "/ɪˈsɛnʃəl/",
-      "zh": "必要的；極重要的",
-      "def": "completely necessary",
-      "ex": "Water is essential for life.",
-      "g": "be essential + before/after 表示「在…時候是必要的」；常與 for 連用。"
+      "ipa": "/ˈmæsɪv/",
+      "zh": "巨大的；嚴重的",
+      "def": "very large in size, amount or degree",
+      "ex": "The city has a massive traffic problem.",
+      "g": "比 big 更強烈，常修飾 problem、amount 等抽象名詞。"
      },
-     "deprive": {
+     "rely on": {
+      "pos": "phr. v.",
+      "ipa": "/rɪˈlaɪ ɑn/",
+      "zh": "依賴",
+      "def": "to need something in order to continue or succeed",
+      "ex": "Many farmers rely on rain.",
+      "g": "文中 the methods we rely on 省略了關係代名詞 that，介系詞 on 留在句尾。"
+     },
+     "preservation": {
+      "pos": "n.",
+      "ipa": "/ˌprɛzərˈveɪʃən/",
+      "zh": "保存",
+      "def": "the act of keeping something in good condition",
+      "ex": "Salt is used for food preservation.",
+      "g": "動詞 preserve 的名詞形；文中 modern preservation 為不可數。"
+     },
+     "take a toll": {
+      "pos": "idiom",
+      "ipa": "/teɪk ə toʊl/",
+      "zh": "造成損害",
+      "def": "to have a bad effect over time",
+      "ex": "Stress can take a toll on your health.",
+      "g": "常用 take a toll on + 名詞：take a toll on the environment。"
+     },
+     "innovation": {
+      "pos": "n.",
+      "ipa": "/ˌɪnəˈveɪʃən/",
+      "zh": "創新；新發明",
+      "def": "a new idea, method or product",
+      "ex": "The phone was a major innovation.",
+      "g": "可數名詞：a plant-based innovation。"
+     },
+     "extend": {
       "pos": "v.",
-      "ipa": "/dɪˈpraɪv/",
-      "zh": "剝奪",
-      "def": "to take something important away from someone",
-      "ex": "The prisoners were deprived of food.",
-      "g": "deprived of sleep 是過去分詞片語，修飾 people，等於 who were deprived of sleep。"
+      "ipa": "/ɪkˈstɛnd/",
+      "zh": "延長",
+      "def": "to make something last longer",
+      "ex": "They extended the deadline by a week.",
+      "g": "by + V-ing：By extending the shelf life「藉由延長保存期限」。"
      },
-     "deficit": {
+     "shelf life": {
       "pos": "n.",
-      "ipa": "/ˈdɛfəsɪt/",
-      "zh": "不足；缺損",
-      "def": "the amount by which something is less than it should be",
-      "ex": "The child has a deficit in attention.",
-      "g": "a 40 percent deficit in ... 表示「在…方面少了 40%」。"
+      "ipa": "/ʃɛlf laɪf/",
+      "zh": "保存期限",
+      "def": "the length of time food or a product can be kept before it goes bad",
+      "ex": "Bread has a short shelf life.",
+      "g": "複合名詞，常用 extend / shorten the shelf life。"
      },
-     "hippocampus": {
-      "pos": "n.",
-      "ipa": "/ˌhɪpəˈkæmpəs/",
-      "zh": "海馬迴",
-      "def": "a part of the brain that helps form new memories",
-      "ex": "The hippocampus is important for learning.",
-      "g": "compare A to B 表示「把 A 比作 B」。"
-     },
-     "transfer": {
-      "pos": "n.",
-      "ipa": "/ˈtrænsfər/",
-      "zh": "傳輸；轉移",
-      "def": "the act of moving something from one place to another",
-      "ex": "The bank transfer took one day.",
-      "g": "file-transfer system 用連字號組成複合形容詞。"
-     },
-     "storage": {
-      "pos": "n.",
-      "ipa": "/ˈstɔrɪdʒ/",
-      "zh": "儲存",
-      "def": "the keeping of things until they are needed",
-      "ex": "We need more storage space.",
-      "g": "long-term storage 是「長期儲存」。"
-     },
-     "daylight saving time": {
-      "pos": "n. phr.",
-      "ipa": "/ˈdeɪˌlaɪt ˈseɪvɪŋ taɪm/",
-      "zh": "日光節約時間",
-      "def": "the period when clocks are moved one hour forward",
-      "ex": "Daylight saving time starts in March in the US.",
-      "g": "文中 when 子句說明「日光節約時間讓人少睡一小時」的時候。"
-     },
-     "regular": {
+     "sustainable": {
       "pos": "adj.",
-      "ipa": "/ˈrɛɡjələr/",
-      "zh": "規律的",
-      "def": "happening at the same times each day or week",
-      "ex": "Try to eat at regular times.",
-      "g": "keep a regular schedule 表示「維持規律作息」。"
+      "ipa": "/səˈsteɪnəbəl/",
+      "zh": "永續的",
+      "def": "able to continue without harming the environment",
+      "ex": "We need more sustainable energy.",
+      "g": "比較級用 more sustainable。"
      }
     },
     "grammar": [
      {
-      "pt": "in which 關係子句",
-      "zh": "介系詞 + which 引導關係子句，指「在那項研究中」。",
-      "ex": "a study in which people deprived of sleep showed"
+      "pt": "both of which",
+      "zh": "非限定關係子句，指前面提到的兩樣東西。",
+      "ex": "both of which take a toll on the environment"
      },
      {
-      "pt": "插入語",
-      "zh": "he explains 插在句中，表示這是講者的說法。",
-      "ex": "During deep sleep, he explains, brain waves act like"
+      "pt": "Rather than + V-ing",
+      "zh": "rather than 表示「而不是……」，後面接動名詞。",
+      "ex": "Rather than adding more of the same"
      },
      {
-      "pt": "分詞構句表示結果",
-      "zh": "moving ... 說明腦波運作帶來的結果。",
-      "ex": "moving memories into long-term storage"
+      "pt": "過去分詞片語修飾名詞",
+      "zh": "built from... 與 found in... 都是省略 that is 的過去分詞片語。",
+      "ex": "built from the same kinds of elements found in the peels of fruits and vegetables"
+     },
+     {
+      "pt": "end up + V-ing",
+      "zh": "end up being thrown away「最後落得被丟掉」。",
+      "ex": "ends up being thrown away"
      }
     ],
     "questions": [
      {
-      "q": "What does Walker compare the hippocampus to?",
+      "q": "What is the problem with current preservation methods?",
       "opts": [
-       "An informational inbox",
-       "A battery",
-       "A camera"
-      ],
-      "a": 0
-     },
-     {
-      "q": "What happens to heart attacks the day after daylight saving time starts?",
-      "opts": [
-       "They fall by 21 percent.",
-       "They rise by 24 percent.",
-       "They stay the same."
+       "They are too slow.",
+       "They harm the environment.",
+       "They make food spoil faster."
       ],
       "a": 1
      },
      {
-      "q": "Which is one of Walker's tips?",
+      "q": "What is Du's innovation based on?",
       "opts": [
-       "Sleep in a warm room.",
-       "Drink coffee before bed.",
-       "Keep a regular schedule."
+       "Plastic film",
+       "Elements like those in fruit and vegetable peels",
+       "Colder refrigerators"
       ],
-      "a": 2
+      "a": 1
+     },
+     {
+      "q": "What is the main goal of her idea?",
+      "opts": [
+       "To extend shelf life and reduce food waste",
+       "To grow bigger fruit",
+       "To replace farmers"
+      ],
+      "a": 0
      }
     ],
     "keySentences": [
      {
-      "s": "Walker compares the hippocampus to an informational inbox.",
-      "target": "hippocampus"
+      "s": "According to Du, this approach could support a healthier and more sustainable food system.",
+      "target": "sustainable"
      },
      {
-      "s": "He finishes with two tips: keep a regular schedule, and sleep in a cool room of around 18°C.",
-      "target": "regular"
+      "s": "Food waste is a massive global problem, and the methods we rely on to prevent it come with their own costs.",
+      "target": "massive"
      }
     ],
     "targetWords": [
-     "essential",
-     "deprive",
-     "deficit"
+     "massive",
+     "rely on",
+     "preservation"
     ]
    }
   ],
@@ -1174,600 +1189,600 @@
     "id": "c1-1",
     "level": "C1",
     "kind": "news",
-    "title": "Riding Along with the Ocean's Gentle Giants",
-    "zh": "跟著海洋溫柔巨人一起潛游",
+    "title": "Roman's Debut: Billions of Pixels and a Promise",
+    "zh": "羅曼望遠鏡首秀：數十億像素與一個承諾",
     "source": {
-     "name": "ScienceDaily：Shark-mounted cameras reveal the secret lives of the world's largest fish",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm"
+     "name": "ScienceDaily：NASA reveals stunning first images from its revolutionary Roman Space Telescope",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261210215134.htm"
     },
     "note": "學習用短文，依參考資料改寫成 C1 程度，延伸閱讀請看來源連結。",
     "paras": [
-     "For all their fame as the largest fish alive, whale sharks have long kept the details of their feeding lives hidden. Researchers working at Ningaloo Reef, off Western Australia, set out to change that by fitting juvenile sharks with animal-borne cameras. The cameras, in effect, let scientists see the ocean through the sharks' eyes.",
-     "What the footage captured was a creature that conserves its energy. Cruising through the water, the young sharks spent most of their time engaged in low-effort feeding, only shifting into a more active mode once they encountered krill. Some were recorded feeding at depths of around 70 meters.",
-     "Not only did the cameras confirm familiar habits, but they also documented 36 distinct behaviors in total. Taken together, these observations point to a feeding repertoire broader than that of basking sharks or whales. Such variety hints at an animal far more adaptable in its search for food than its slow, easygoing image might imply.",
-     "Published in Marine Biology, the work underlines how much remains to be learned even about animals that are, quite literally, hard to miss. Close-up records of this kind could prove invaluable for anyone hoping to understand, and ultimately safeguard, a species whose daily routine has largely unfolded out of sight."
+     "Less than four months after lifting off on August 30, the Nancy Grace Roman Space Telescope has delivered its first seven views, which NASA unveiled at the American Geophysical Union meeting in San Francisco. Rarely does a debut make its case so plainly: the images show that Roman can sweep across vast swaths of sky without trading away sharpness.",
+     "The numbers alone are staggering. One frame exceeds 10 billion pixels, and a portrait of the Carina Nebula Complex, spanning some 19,000 square light-years, runs to over a billion. Stitched together from 28 fields, a mosaic of the Milky Way's crowded core captures roughly 300 million stars, while Fornax A, some 65 million light-years away, still bears shells left by a galactic merger about 3 billion years ago.",
+     "Equally telling was a quieter test. Pointing its coronagraph at Beta Carinae, 113 light-years away, the team showed that a star's overwhelming glare can be suppressed in space, a capability on which NASA's proposed Habitable Worlds Observatory would depend.",
+     "None of this, it should be stressed, amounts to published science; these are demonstrations, and calibration is still under way. Once full operations begin, expected by January 1, 2027, the floodgates will open, with about 1.4 terabytes of data pouring in every day."
     ],
     "glossary": {
-     "conserve": {
-      "pos": "v.",
-      "ipa": "/kənˈsɝv/",
-      "zh": "保存；節省",
-      "def": "to use as little of something as possible so that it lasts",
-      "ex": "Turn off the lights to conserve energy.",
-      "g": "a creature that conserves its energy 用關係子句描述鯊魚的特性；名詞是 conservation。"
-     },
-     "engage": {
-      "pos": "v.",
-      "ipa": "/ɪnˈɡeɪdʒ/",
-      "zh": "從事；參與",
-      "def": "to take part in an activity",
-      "ex": "Students engaged in a lively discussion.",
-      "g": "engaged in low-effort feeding 是過去分詞片語，表示「忙於、從事」。"
-     },
-     "encounter": {
-      "pos": "v.",
-      "ipa": "/ɪnˈkaʊntər/",
-      "zh": "遇到",
-      "def": "to meet or find something, often unexpectedly",
-      "ex": "We encountered heavy traffic on the way.",
-      "g": "once they encountered krill 中 once 是連接詞「一旦」。"
-     },
-     "document": {
-      "pos": "v.",
-      "ipa": "/ˈdɑkjəˌmɛnt/",
-      "zh": "記錄",
-      "def": "to record the details of something",
-      "ex": "The scientists documented every change.",
-      "g": "在 Not only did ..., but they also documented ... 的倒裝結構中當第二個動詞。"
-     },
-     "repertoire": {
+     "swath": {
       "pos": "n.",
-      "ipa": "/ˈrɛpərˌtwɑr/",
-      "zh": "全部本領；（技能）庫",
-      "def": "the full range of things a person or animal can do",
-      "ex": "The bird has a large repertoire of songs.",
-      "g": "a feeding repertoire 指鯨鯊所有的覓食方式；是法語借字，注意發音。"
+      "ipa": "/swɑθ/",
+      "zh": "一大片（區域）",
+      "def": "a long, wide area of land or sky",
+      "ex": "Fires burned vast swaths of forest.",
+      "g": "常用 vast / huge swaths of + 名詞，強調範圍廣大。"
      },
-     "underline": {
-      "pos": "v.",
-      "ipa": "/ˌʌndərˈlaɪn/",
-      "zh": "強調；突顯",
-      "def": "to emphasize that something is important or true",
-      "ex": "The report underlines the need for action.",
-      "g": "the work underlines how much ... 後接名詞子句。"
-     },
-     "invaluable": {
+     "staggering": {
       "pos": "adj.",
-      "ipa": "/ɪnˈvæljəbəl/",
-      "zh": "非常寶貴的",
-      "def": "extremely useful",
-      "ex": "Her advice was invaluable to me.",
-      "g": "注意：invaluable 不是「沒價值」，而是「價值高到無法估算」。"
+      "ipa": "/ˈstæɡərɪŋ/",
+      "zh": "驚人的",
+      "def": "so large or surprising that it is difficult to believe",
+      "ex": "The cost was staggering.",
+      "g": "文中作補語：The numbers alone are staggering，alone 強調「光是數字就……」。"
      },
-     "safeguard": {
+     "merger": {
+      "pos": "n.",
+      "ipa": "/ˈmɜrdʒər/",
+      "zh": "合併",
+      "def": "the joining of two or more things into one",
+      "ex": "The merger created the largest bank in the country.",
+      "g": "天文學中 galactic merger 指星系合併。"
+     },
+     "telling": {
+      "pos": "adj.",
+      "ipa": "/ˈtɛlɪŋ/",
+      "zh": "能說明問題的；意味深長的",
+      "def": "showing important information that was not obvious before",
+      "ex": "Her silence was very telling.",
+      "g": "文中倒裝 Equally telling was a quieter test，把形容詞補語提前以強調。"
+     },
+     "overwhelming": {
+      "pos": "adj.",
+      "ipa": "/ˌoʊvərˈwɛlmɪŋ/",
+      "zh": "壓倒性的；強烈得難以應付的",
+      "def": "very great or strong, so it is hard to deal with",
+      "ex": "The noise was overwhelming.",
+      "g": "修飾 glare，說明星光強到掩蓋周圍天體。"
+     },
+     "suppress": {
       "pos": "v.",
-      "ipa": "/ˈseɪfˌɡɑrd/",
-      "zh": "保護；捍衛",
-      "def": "to protect something from harm or loss",
-      "ex": "Laws safeguard the rights of workers.",
-      "g": "understand, and ultimately safeguard, a species 用逗號插入第二個動詞，兩個動詞共用受詞。"
+      "ipa": "/səˈprɛs/",
+      "zh": "抑制；壓制",
+      "def": "to stop something from being seen, heard or felt",
+      "ex": "He tried to suppress a laugh.",
+      "g": "文中被動 can be suppressed，主詞是被壓制的星光。"
+     },
+     "calibration": {
+      "pos": "n.",
+      "ipa": "/ˌkæləˈbreɪʃən/",
+      "zh": "校準",
+      "def": "the process of checking and adjusting an instrument so it measures correctly",
+      "ex": "The scale needs regular calibration.",
+      "g": "常搭配 under way：calibration is still under way「仍在進行」。"
+     },
+     "floodgate": {
+      "pos": "n.",
+      "ipa": "/ˈflʌdˌɡeɪt/",
+      "zh": "閘門",
+      "def": "a gate that controls a flow of water; (the floodgates open) a large amount of something suddenly arrives",
+      "ex": "The new law opened the floodgates to complaints.",
+      "g": "慣用語 the floodgates will open 比喻資料將大量湧入。"
      }
     },
     "grammar": [
      {
-      "pt": "For all + 名詞（讓步）",
-      "zh": "表示「儘管有…」，等於 despite。",
-      "ex": "For all their fame as the largest fish alive"
+      "pt": "否定副詞倒裝 Rarely does...",
+      "zh": "Rarely 放句首時，助動詞 does 提到主詞前。",
+      "ex": "Rarely does a debut make its case so plainly"
      },
      {
-      "pt": "Not only 倒裝",
-      "zh": "Not only 放句首時，助動詞移到主詞前。",
-      "ex": "Not only did the cameras confirm familiar habits"
+      "pt": "補語倒裝",
+      "zh": "形容詞補語提前，主詞移到動詞後，強調對比。",
+      "ex": "Equally telling was a quieter test."
      },
      {
       "pt": "分詞構句",
-      "zh": "Cruising / Taken together 以分詞開頭，省略主詞。",
-      "ex": "Taken together, these observations point to"
+      "zh": "Pointing... 與 Stitched... 以分詞片語交代動作或狀態，主詞與主要子句相同。",
+      "ex": "Pointing its coronagraph at Beta Carinae, 113 light-years away"
      },
      {
-      "pt": "that of 代替前面名詞",
-      "zh": "that 代替 feeding repertoire，避免重複。",
-      "ex": "broader than that of basking sharks"
+      "pt": "插入語 it should be stressed",
+      "zh": "插入語表明作者的立場，提醒讀者重點。",
+      "ex": "None of this, it should be stressed, amounts to published science"
      }
     ],
     "questions": [
      {
-      "q": "What can be inferred about the sharks' usual feeding style?",
+      "q": "What can be inferred from the final paragraph?",
       "opts": [
-       "They save energy unless rich food such as krill is available.",
-       "They hunt fast all day long.",
-       "They only feed at the surface."
-      ],
-      "a": 0
-     },
-     {
-      "q": "Why does the writer say whale sharks are 'hard to miss'?",
-      "opts": [
-       "They make loud noises.",
-       "They are enormous, yet much about them is still unknown.",
-       "They always stay near boats."
+       "The images are already peer-reviewed discoveries.",
+       "The real scientific value of Roman is still mostly ahead.",
+       "Roman has stopped collecting data."
       ],
       "a": 1
      },
      {
-      "q": "What does the comparison with basking sharks and whales suggest?",
+      "q": "Why does the writer call the coronagraph test 'equally telling'?",
       "opts": [
-       "Whale sharks eat less than other filter feeders.",
-       "Whale sharks are related to whales.",
-       "Whale sharks feed in a more varied way."
+       "It hints at the telescope's usefulness for future planet-hunting missions.",
+       "It produced the largest image.",
+       "It discovered a new galaxy."
       ],
-      "a": 2
+      "a": 0
+     },
+     {
+      "q": "The phrase 'without trading away sharpness' suggests that ____.",
+      "opts": [
+       "wide views usually come at the cost of detail",
+       "sharp images are cheap to produce",
+       "Roman takes blurry photos"
+      ],
+      "a": 0
      }
     ],
     "keySentences": [
      {
-      "s": "What the footage captured was a creature that conserves its energy.",
-      "target": "conserves"
+      "s": "The numbers alone are staggering.",
+      "target": "staggering"
      },
      {
-      "s": "Not only did the cameras confirm familiar habits, but they also documented 36 distinct behaviors in total.",
-      "target": "documented"
+      "s": "Equally telling was a quieter test.",
+      "target": "telling"
      }
     ],
     "targetWords": [
-     "conserve",
-     "engage",
-     "encounter"
+     "swath",
+     "staggering",
+     "merger"
     ]
    },
    {
     "id": "c1-2",
     "level": "C1",
     "kind": "news",
-    "title": "Taiwan Bets on a Smart Nation",
-    "zh": "台灣押注智慧國家",
+    "title": "The Bell Frog's Iridescent Secret",
+    "zh": "鐘蛙的虹彩祕密",
     "source": {
-     "name": "Taipei Times：Lai unveils action plan to boost Taiwan tech",
-     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/12/2003869334"
+     "name": "ScienceDaily：This Australian frog has a hidden color-shifting superpower",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
     },
     "note": "學習用短文，依參考資料改寫成 C1 程度，延伸閱讀請看來源連結。",
     "paras": [
-     "Breaking ground on an innovation hub in Shalun, Tainan, on December 11, President Lai Ching-te used the occasion to unveil the Taiwan Smart Nation Action Plan, an ambitious blueprint resting on three pillars. Lai presented it as a way to build on the island's existing strengths rather than start from scratch.",
-     "At its heart lies sovereign AI infrastructure. Over the coming decade, the government intends to draw in US$100 billion through public-private partnerships and to stand up at least two gigawatts of advanced computing capacity. The pillar also covers home-grown AI models and platforms, data governance, and the energy and cybersecurity needed to keep everything running.",
-     "The second pillar leans on what Taiwan already does best. Leveraging its pivotal place in the global semiconductor industry, the island hopes to push into uncrewed vehicles, robotics, quantum technology, space, biomedicine and advanced manufacturing, working with partners at home and abroad.",
-     "Only with the third pillar does the plan reach everyday life. Here the emphasis shifts to practical AI services: helping small and medium-sized enterprises adopt the technology and digitizing healthcare, transportation and public services. Tainan, for its part, is angling to become a model smart city. How quickly such goals translate into results will, of course, depend partly on the private investment the plan hopes to attract."
+     "Few creatures guard a secret quite as stylishly as the green and golden bell frog. Researchers at Australia's University of Newcastle have found that the skin of this endangered amphibian shifts in hue as the angle of view changes, a phenomenon known as iridescence.",
+     "Not only is it among the clearest cases ever documented in an amphibian, but it is also the first time the effect has been recorded in this species. Given that the frog is endangered, any new insight into how it copes in the wild carries extra weight.",
+     "The most intriguing detail lies on the frog's inner thighs, where vivid blue patches remain tucked out of sight. Only when the animal moves or leaps do they flash into view, and researchers suspect this burst of color may startle or distract a would-be predator. Hidden at rest yet on show in motion, the color is anything but decorative.",
+     "Drawing on photographs taken from a range of angles, the study suggests that the blue stems from reflective platelets arranged in an orderly rather than random fashion, a structure reminiscent of butterfly wings. Led by conservation biologist Dr. John Gould, the work was published in Austral Ecology."
     ],
     "glossary": {
-     "ambitious": {
+     "hue": {
+      "pos": "n.",
+      "ipa": "/hju/",
+      "zh": "色調；顏色",
+      "def": "a color or a shade of a color",
+      "ex": "The sky turned a pink hue at sunset.",
+      "g": "文中 shifts in hue「色調改變」，比 color 更書面。"
+     },
+     "phenomenon": {
+      "pos": "n.",
+      "ipa": "/fəˈnɑməˌnɑn/",
+      "zh": "現象",
+      "def": "something that happens or exists, especially something unusual",
+      "ex": "Rainbows are a natural phenomenon.",
+      "g": "複數為 phenomena；文中以同位語 a phenomenon known as... 收尾。"
+     },
+     "intriguing": {
       "pos": "adj.",
-      "ipa": "/æmˈbɪʃəs/",
-      "zh": "雄心勃勃的；規模龐大的",
-      "def": "needing a lot of effort, money or time to succeed",
-      "ex": "It is an ambitious plan to clean the whole river.",
-      "g": "an ambitious blueprint 形容計畫目標遠大。"
+      "ipa": "/ɪnˈtriɡɪŋ/",
+      "zh": "引人入勝的",
+      "def": "very interesting because it is unusual or mysterious",
+      "ex": "She told an intriguing story.",
+      "g": "最高級 the most intriguing detail 作主詞，搭配 lies on 表位置。"
      },
-     "blueprint": {
-      "pos": "n.",
-      "ipa": "/ˈbluˌprɪnt/",
-      "zh": "藍圖；計畫",
-      "def": "a detailed plan for achieving something",
-      "ex": "The report is a blueprint for reform.",
-      "g": "原指建築藍圖，引申為「整體規劃」。"
-     },
-     "sovereign": {
+     "vivid": {
       "pos": "adj.",
-      "ipa": "/ˈsɑvrən/",
-      "zh": "自主的；主權的",
-      "def": "independent and controlled by the country itself",
-      "ex": "The country wants sovereign control of its data.",
-      "g": "sovereign AI 指國家能自主掌握的 AI 能力。"
+      "ipa": "/ˈvɪvɪd/",
+      "zh": "鮮豔的",
+      "def": "very bright and strong in color",
+      "ex": "The painting uses vivid colors.",
+      "g": "修飾 blue patches，與後面 tucked out of sight 形成反差。"
      },
-     "capacity": {
-      "pos": "n.",
-      "ipa": "/kəˈpæsəti/",
-      "zh": "容量；產能",
-      "def": "the amount that something can produce or hold",
-      "ex": "The new plant will double our capacity.",
-      "g": "computing capacity 指「運算能力」，常用 gigawatts 衡量資料中心規模。"
-     },
-     "governance": {
-      "pos": "n.",
-      "ipa": "/ˈɡʌvərnəns/",
-      "zh": "治理；管理",
-      "def": "the way an organization or system is controlled",
-      "ex": "Good data governance protects users.",
-      "g": "data governance 是「資料治理」；不可數名詞。"
-     },
-     "leverage": {
+     "tuck": {
       "pos": "v.",
-      "ipa": "/ˈlɛvərɪdʒ/",
-      "zh": "利用（優勢）",
-      "def": "to use something you have to gain an advantage",
-      "ex": "The company leveraged its brand to enter new markets.",
-      "g": "Leveraging its pivotal place ... 是分詞構句，主詞是後面的 the island。"
+      "ipa": "/tʌk/",
+      "zh": "藏入；塞進",
+      "def": "to put something in a safe, hidden or tidy place",
+      "ex": "He tucked the letter into his pocket.",
+      "g": "remain tucked out of sight「一直藏著不露」，remain + 過去分詞表狀態。"
      },
-     "pivotal": {
+     "would-be": {
       "pos": "adj.",
-      "ipa": "/ˈpɪvətəl/",
-      "zh": "關鍵的；樞紐的",
-      "def": "very important because other things depend on it",
-      "ex": "She played a pivotal role in the project.",
-      "g": "pivot 是「樞軸」，pivotal place 指產業鏈中的關鍵地位。"
+      "ipa": "/ˈwʊd ˌbi/",
+      "zh": "潛在的；想要成為的",
+      "def": "hoping or trying to be or do something",
+      "ex": "The guard stopped a would-be thief.",
+      "g": "只放在名詞前：a would-be predator「想吃牠的掠食者」。"
      },
-     "angle": {
+     "stem": {
       "pos": "v.",
-      "ipa": "/ˈæŋɡəl/",
-      "zh": "謀求；力爭",
-      "def": "to try to get something, often indirectly",
-      "ex": "He is angling for a promotion.",
-      "g": "be angling to / for 是慣用說法，表示「設法爭取」。"
+      "ipa": "/stɛm/",
+      "zh": "源自",
+      "def": "(stem from) to be caused by something",
+      "ex": "His fear stems from a bad experience.",
+      "g": "固定搭配 stem from；文中 stems from reflective platelets。"
+     },
+     "reminiscent": {
+      "pos": "adj.",
+      "ipa": "/ˌrɛməˈnɪsənt/",
+      "zh": "使人聯想到的",
+      "def": "making you think of something similar",
+      "ex": "The smell was reminiscent of my grandmother's kitchen.",
+      "g": "固定搭配 reminiscent of + 名詞。"
      }
     },
     "grammar": [
      {
-      "pt": "分詞構句表示時間",
-      "zh": "Breaking ground ... 說明公布計畫的場合。",
-      "ex": "Breaking ground on an innovation hub in Shalun"
+      "pt": "Not only... but also 倒裝",
+      "zh": "Not only 放句首時，be 動詞移到主詞前。",
+      "ex": "Not only is it among the clearest cases ever documented in an amphibian"
      },
      {
-      "pt": "地方副詞倒裝",
-      "zh": "At its heart 放句首，主詞與動詞倒裝。",
-      "ex": "At its heart lies sovereign AI infrastructure."
+      "pt": "Only when... 倒裝",
+      "zh": "Only when 子句放句首，主要子句的助動詞 do 提前。",
+      "ex": "Only when the animal moves or leaps do they flash into view"
      },
      {
-      "pt": "Only with ... 倒裝",
-      "zh": "Only + 介系詞片語置首，助動詞 does 移到主詞前。",
-      "ex": "Only with the third pillar does the plan reach everyday life."
+      "pt": "Given that 表前提",
+      "zh": "Given that + 子句，意思是「考慮到……」。",
+      "ex": "Given that the frog is endangered"
      },
      {
-      "pt": "for its part",
-      "zh": "慣用語，表示「就…而言、在…這方面」。",
-      "ex": "Tainan, for its part, is angling to become a model smart city."
+      "pt": "分詞構句 Drawing on / Led by",
+      "zh": "現在分詞與過去分詞片語放句首，交代依據與主導者。",
+      "ex": "Led by conservation biologist Dr. John Gould"
      }
     ],
     "questions": [
      {
-      "q": "Which pillar seems most directly linked to ordinary citizens' daily lives?",
+      "q": "Why does the writer say the finding 'carries extra weight'?",
       "opts": [
-       "The third pillar",
-       "The first pillar",
-       "The second pillar"
+       "Because the frog is rare and understanding it may help protect it",
+       "Because the frog is very heavy",
+       "Because the study was very expensive"
       ],
       "a": 0
      },
      {
-      "q": "What does 'leans on what Taiwan already does best' imply?",
+      "q": "What can be inferred about the blue patches?",
       "opts": [
-       "Taiwan will stop making chips.",
-       "The plan builds on Taiwan's existing chip strength.",
-       "Taiwan will rely on foreign chips."
+       "They are visible all the time.",
+       "Their sudden appearance may serve a defensive purpose.",
+       "They help the frog breathe."
       ],
       "a": 1
      },
      {
-      "q": "Why might energy and cybersecurity be included in the first pillar?",
+      "q": "Why does the writer mention butterfly wings?",
       "opts": [
-       "They are unrelated extras.",
-       "They are needed only for tourism.",
-       "Large computing centers need reliable power and protection to keep running."
+       "To compare the frog's color-producing structure to a familiar example",
+       "To show that frogs eat butterflies",
+       "To explain how frogs fly"
       ],
-      "a": 2
+      "a": 0
      }
     ],
     "keySentences": [
      {
-      "s": "At its heart lies sovereign AI infrastructure.",
-      "target": "sovereign"
+      "s": "The most intriguing detail lies on the frog's inner thighs, where vivid blue patches remain tucked out of sight.",
+      "target": "intriguing"
      },
      {
-      "s": "Tainan, for its part, is angling to become a model smart city.",
-      "target": "angling"
+      "s": "Only when the animal moves or leaps do they flash into view, and researchers suspect this burst of color may startle or distract a would-be predator.",
+      "target": "would-be"
      }
     ],
     "targetWords": [
-     "ambitious",
-     "blueprint",
-     "sovereign"
+     "hue",
+     "phenomenon",
+     "intriguing"
     ]
    },
    {
     "id": "c1-3",
     "level": "C1",
     "kind": "news",
-    "title": "Fire in the Deep: Record Volcanic Find in the Mariana Trench",
-    "zh": "深海之火：馬里亞納海溝創紀錄的火山發現",
+    "title": "Spinning Bacteria into a Plastic Rival",
+    "zh": "讓細菌「轉」出塑膠的對手",
     "source": {
-     "name": "ScienceDaily：Robot submarine makes a record-breaking volcanic discovery in Earth's deepest ocean trench",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm"
+     "name": "ScienceDaily：Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
     },
     "note": "學習用短文，依參考資料改寫成 C1 程度，延伸閱讀請看來源連結。",
     "paras": [
-     "Far below the reach of sunlight, a robot has turned up evidence that volcanoes once erupted explosively at depths no one had thought to document before. The finding adds an unexpected chapter to what is known about the deep Pacific.",
-     "The discovery came during a late-2024 expedition to the region near the Challenger Deep, the lowest point in the Mariana Trench. Over seven dives spanning roughly 300 kilometers, the remotely operated vehicle Jason/Medea surveyed the sea floor in the trench's forearc region.",
-     "At 6,148 meters down, it encountered pyroclastic rocks, the fragmented debris typically left behind by violent eruptions. Never before, according to a team led by Robert Stern of the University of Texas at Dallas, had explosive underwater volcanic deposits been documented this deep. The find is all the more striking because the site lies close to the deepest point on the planet, a place few instruments have ever been able to examine.",
-     "Even so, the story is far from complete. Researchers have yet to pin down the vents responsible, and the trench floor itself, some 11,000 meters below the surface, lies beyond what current equipment can reach. Until technology catches up, much of Earth's deepest volcanic history will remain in the dark."
+     "Cheap, durable and ubiquitous, plastic has a well-documented dark side: it crumbles into microplastics and can leach chemicals such as BPA and phthalates. It is against this backdrop that researchers at Rice University and the University of Houston have turned to an unlikely ally, bacteria.",
+     "Certain microbes naturally spin out bacterial cellulose, yet left to their own devices they lay down nanofibers in a haphazard tangle, capping the material's strength. The team, led by Muhammad Maksud Rahman, sidestepped this by growing the bacteria in a rotating bioreactor, coaxing the fibers into alignment as they formed, an approach they call dynamic biosynthesis.",
+     "The payoff proved striking indeed. Aligned sheets reached a tensile strength of up to 436 megapascals, and with boron nitride nanosheets added during growth, a hybrid climbed to about 553, while shedding heat three times faster than comparison samples.",
+     "Flexible, foldable and transparent, the sheets are being pitched for everything from packaging to electronics and energy storage. Whether they can genuinely dethrone plastic, though, hinges on a question the study leaves open: can the method be scaled up to industrial levels? Published in Nature Communications, the work is a promising start rather than a finished story."
     ],
     "glossary": {
-     "span": {
-      "pos": "v.",
-      "ipa": "/spæn/",
-      "zh": "橫跨；涵蓋",
-      "def": "to cover a particular distance or period",
-      "ex": "The bridge spans the river.",
-      "g": "seven dives spanning roughly 300 kilometers 是現在分詞修飾 dives。"
-     },
-     "survey": {
-      "pos": "v.",
-      "ipa": "/sərˈveɪ/",
-      "zh": "勘測；調查",
-      "def": "to examine and record the features of an area",
-      "ex": "Engineers surveyed the land before building.",
-      "g": "動詞重音在第二音節，名詞 survey 重音在第一音節。"
-     },
-     "fragment": {
-      "pos": "v.",
-      "ipa": "/ˈfræɡˌmɛnt/",
-      "zh": "使碎裂",
-      "def": "to break into small pieces",
-      "ex": "The glass fragmented when it hit the floor.",
-      "g": "fragmented debris 用過去分詞當形容詞，表示「碎裂的」。"
-     },
-     "debris": {
-      "pos": "n.",
-      "ipa": "/dəˈbri/",
-      "zh": "碎片；殘骸",
-      "def": "broken pieces left after something is destroyed",
-      "ex": "Workers cleared the debris after the storm.",
-      "g": "debris 是不可數名詞，字尾 s 不發音。"
-     },
-     "striking": {
+     "ubiquitous": {
       "pos": "adj.",
-      "ipa": "/ˈstraɪkɪŋ/",
-      "zh": "引人注目的；驚人的",
-      "def": "very unusual or noticeable",
-      "ex": "There is a striking difference between the two.",
-      "g": "all the more striking because ... 表示「因為…所以更加驚人」。"
+      "ipa": "/juˈbɪkwətəs/",
+      "zh": "無所不在的",
+      "def": "seeming to be everywhere",
+      "ex": "Smartphones are ubiquitous these days.",
+      "g": "句首三個形容詞 Cheap, durable and ubiquitous 修飾主詞 plastic。"
      },
-     "instrument": {
+     "leach": {
+      "pos": "v.",
+      "ipa": "/litʃ/",
+      "zh": "（化學物質）滲出",
+      "def": "(of a substance) to come out of something and into the surroundings",
+      "ex": "Chemicals can leach from old pipes into water.",
+      "g": "文中 can leach chemicals 當及物動詞，意為「釋出化學物質」。"
+     },
+     "backdrop": {
       "pos": "n.",
-      "ipa": "/ˈɪnstrəmənt/",
-      "zh": "儀器",
-      "def": "a tool or device used for measuring or scientific work",
-      "ex": "The ship carries instruments to measure the water.",
-      "g": "few instruments have ever been able to ... 中 few 帶否定意味「幾乎沒有」。"
+      "ipa": "/ˈbækˌdrɑp/",
+      "zh": "背景",
+      "def": "the situation in which something happens",
+      "ex": "The talks took place against a backdrop of rising prices.",
+      "g": "固定搭配 against this backdrop「在這樣的背景下」；文中用分裂句 It is... that 強調。"
      },
-     "vent": {
+     "haphazard": {
+      "pos": "adj.",
+      "ipa": "/hæpˈhæzərd/",
+      "zh": "雜亂無章的",
+      "def": "not planned or organized",
+      "ex": "The books were stacked in a haphazard way.",
+      "g": "in a haphazard tangle「亂成一團」，與後文 alignment 形成對比。"
+     },
+     "coax": {
+      "pos": "v.",
+      "ipa": "/koʊks/",
+      "zh": "（耐心地）引導；誘使",
+      "def": "to gently persuade or guide something to do what you want",
+      "ex": "She coaxed the cat out from under the bed.",
+      "g": "coax + 受詞 + into + 名詞：coaxing the fibers into alignment。"
+     },
+     "payoff": {
       "pos": "n.",
-      "ipa": "/vɛnt/",
-      "zh": "噴口；通風口",
-      "def": "an opening through which gas, smoke or lava escapes",
-      "ex": "Hot gas rose from the vent.",
-      "g": "the vents responsible 中 responsible 放在名詞後面，表示「負責（造成）的」。"
+      "ipa": "/ˈpeɪˌɔf/",
+      "zh": "回報；成果",
+      "def": "a good result that comes from effort",
+      "ex": "The payoff for all that training was a gold medal.",
+      "g": "非正式但常見於新聞；The payoff proved striking「成果驚人」。"
      },
-     "pin down": {
-      "pos": "phr. v.",
-      "ipa": "/pɪn daʊn/",
-      "zh": "確定；查明",
-      "def": "to discover exact details about something",
-      "ex": "It's hard to pin down the cause of the problem.",
-      "g": "have yet to pin down 表示「尚未查明」，yet to 帶否定意味。"
+     "dethrone": {
+      "pos": "v.",
+      "ipa": "/diˈθroʊn/",
+      "zh": "取代……的地位",
+      "def": "to remove someone or something from a top position",
+      "ex": "The young player dethroned the champion.",
+      "g": "原意「廢黜王位」，文中比喻取代塑膠的主導地位。"
+     },
+     "hinge": {
+      "pos": "v.",
+      "ipa": "/hɪndʒ/",
+      "zh": "取決於",
+      "def": "(hinge on) to depend completely on something",
+      "ex": "The result hinges on one vote.",
+      "g": "固定搭配 hinge on；名詞子句 Whether... 作主詞，動詞用單數 hinges。"
      }
     },
     "grammar": [
      {
-      "pt": "Never before 倒裝",
-      "zh": "否定副詞置首，助動詞 had 移到主詞前。",
-      "ex": "Never before, according to a team led by Robert Stern"
+      "pt": "分裂句 It is... that",
+      "zh": "用 It is + 強調部分 + that 突顯研究出現的背景。",
+      "ex": "It is against this backdrop that researchers at Rice University and the University of Houston have turned to an unlikely ally"
      },
      {
-      "pt": "all the more + 形容詞 + because",
-      "zh": "表示「因為…而更加…」。",
-      "ex": "all the more striking because"
+      "pt": "慣用語 left to their own devices",
+      "zh": "過去分詞片語，意思是「放任不管的話」。",
+      "ex": "left to their own devices"
      },
      {
-      "pt": "have yet to + 原形",
-      "zh": "表示「尚未…」，語氣比 have not 正式。",
-      "ex": "have yet to pin down"
+      "pt": "名詞子句當主詞",
+      "zh": "Whether 子句作整句主詞，後接單數動詞。",
+      "ex": "Whether they can genuinely dethrone plastic, though, hinges on a question the study leaves open"
      },
      {
-      "pt": "形容詞後置",
-      "zh": "responsible 放在名詞後面修飾。",
-      "ex": "the vents responsible"
+      "pt": "rather than 對比",
+      "zh": "A rather than B，強調「是 A 而不是 B」。",
+      "ex": "a promising start rather than a finished story"
      }
     ],
     "questions": [
      {
-      "q": "Why is the find called 'all the more striking'?",
+      "q": "What does 'left to their own devices' imply about the bacteria?",
       "opts": [
-       "It was made in a place that very few instruments have been able to examine.",
-       "No one had ever visited the Pacific.",
-       "The rocks were made of gold."
+       "Without guidance, they produce disorganized fibers.",
+       "They need electronic devices to grow.",
+       "They produce stronger fibers on their own."
       ],
       "a": 0
      },
      {
-      "q": "What can be inferred about the trench floor?",
+      "q": "What is the writer's overall attitude toward the research?",
       "opts": [
-       "It was fully mapped on this trip.",
-       "It is too deep for today's equipment to study directly.",
-       "It has no volcanic history."
+       "Dismissive",
+       "Cautiously optimistic",
+       "Completely certain it will replace plastic"
       ],
       "a": 1
      },
      {
-      "q": "What does 'remain in the dark' most likely mean in the last sentence?",
+      "q": "Which question remains unanswered, according to the passage?",
       "opts": [
-       "Stay without sunlight forever",
-       "Be closed to scientists by law",
-       "Stay unknown or poorly understood"
+       "Whether the sheets are transparent",
+       "Whether the method works on an industrial scale",
+       "Whether bacteria can make cellulose"
       ],
-      "a": 2
+      "a": 1
      }
     ],
     "keySentences": [
      {
-      "s": "At 6,148 meters down, it encountered pyroclastic rocks, the fragmented debris typically left behind by violent eruptions.",
-      "target": "fragmented"
+      "s": "The payoff proved striking indeed.",
+      "target": "payoff"
      },
      {
-      "s": "Over seven dives spanning roughly 300 kilometers, the remotely operated vehicle Jason/Medea surveyed the sea floor in the trench's forearc region.",
-      "target": "spanning"
+      "s": "It is against this backdrop that researchers at Rice University and the University of Houston have turned to an unlikely ally, bacteria.",
+      "target": "backdrop"
      }
     ],
     "targetWords": [
-     "span",
-     "survey",
-     "fragment"
+     "ubiquitous",
+     "leach",
+     "backdrop"
     ]
    },
    {
     "id": "c1-4",
     "level": "C1",
     "kind": "ted",
-    "title": "Matt Walker on Why Sleep Is No Luxury",
-    "zh": "Matt Walker：睡眠不是奢侈品",
+    "title": "Borrowing from the Peel: Jenny Du on Food Waste",
+    "zh": "向果皮取經：杜珍妮談食物浪費",
     "source": {
-     "name": "TED：Matt Walker, Sleep is your superpower",
-     "url": "https://www.ted.com/talks/matt_walker_sleep_is_your_superpower"
+     "name": "TED：Jenny Du, The science of making fruits and veggies last longer",
+     "url": "https://www.ted.com/talks/jenny_du_the_science_of_making_fruits_and_veggies_last_longer"
     },
     "note": "內容主題取自 TED 熱門演講。內文為學習用改寫，不是講者原話，請看原演講了解細節。",
     "paras": [
-     "Far from being an optional luxury, sleep, according to neuroscientist Matt Walker, underpins nearly everything we do. In his widely viewed TED talk, he sets out to make the case that sleep is needed both before learning, to prepare the brain, and afterward, to lock new information in place.",
-     "To illustrate the point, Walker cites an experiment in which sleep-deprived participants showed a 40 percent deficit in their ability to form new memories. He likens the hippocampus to an informational inbox, and deep sleep to a file-transfer mechanism, with slow brain waves shifting fresh memories into long-term storage.",
-     "The consequences, he argues, extend well beyond the mind. Daylight saving time offers a kind of global experiment: when clocks spring forward and an hour of sleep is lost, heart attacks rise by 24 percent the next day, whereas the autumn shift brings a 21 percent drop. Restricting someone to four hours of sleep for a single night, he adds, cuts natural killer cell activity by 70 percent.",
-     "Rather than ending on alarm, Walker closes with two practical tips. Keep to a regular schedule, even at weekends, and keep the bedroom cool, at around 18°C, since the body needs to lower its core temperature to drift off."
+     "Each year, staggering quantities of food never make it to a plate, a waste problem that engineer and chemist Jenny Du tackles head-on in her TED talk. Her starting point is uncomfortable but hard to dispute: the very tools we use to keep food from spoiling come at an environmental price.",
+     "Plastic packaging and refrigeration, the twin pillars of modern preservation, both weigh on the planet. Rather than refining these familiar fixes, Du poses a more radical question: might nature have already devised a better answer? It is a question that shifts attention from what we wrap around food to what food might already offer.",
+     "Built from the same kinds of elements that occur in fruit and vegetable peels, her proposal is a deceptively simple, plant-based innovation designed to extend the shelf life of produce. In effect, the answer to a modern problem may lie in materials that fruit has always carried.",
+     "The implications reach well beyond the fruit bowl. Were such an approach widely adopted, less food would end up in the bin, and the broader food system could become both healthier and more sustainable, precisely the shift Du argues for. Listeners hoping for the technical details, however, will need to watch the talk itself."
     ],
     "glossary": {
-     "luxury": {
+     "tackle": {
+      "pos": "v.",
+      "ipa": "/ˈtækəl/",
+      "zh": "處理；應對",
+      "def": "to try to deal with a difficult problem",
+      "ex": "The city is tackling air pollution.",
+      "g": "常與 head-on 連用：tackle a problem head-on「正面處理問題」。"
+     },
+     "head-on": {
+      "pos": "adv.",
+      "ipa": "/ˌhɛd ˈɑn/",
+      "zh": "正面地；直接地",
+      "def": "in a direct way, without avoiding something",
+      "ex": "She dealt with the criticism head-on.",
+      "g": "副詞放在動詞片語後：tackles head-on。"
+     },
+     "dispute": {
+      "pos": "v.",
+      "ipa": "/dɪˈspjut/",
+      "zh": "質疑；爭論",
+      "def": "to say that something is not true or correct",
+      "ex": "Few people dispute the facts.",
+      "g": "hard to dispute「難以反駁」：形容詞 + to 不定詞。"
+     },
+     "spoil": {
+      "pos": "v.",
+      "ipa": "/spɔɪl/",
+      "zh": "（食物）變質",
+      "def": "(of food) to become bad and not safe to eat",
+      "ex": "Milk spoils quickly in hot weather.",
+      "g": "keep A from V-ing「防止 A……」：keep food from spoiling。"
+     },
+     "pillar": {
       "pos": "n.",
-      "ipa": "/ˈlʌɡʒəri/",
-      "zh": "奢侈品；可有可無的享受",
-      "def": "something enjoyable but not necessary",
-      "ex": "For many people, a long holiday is a luxury.",
-      "g": "Far from being an optional luxury 表示「絕非可有可無」。"
+      "ipa": "/ˈpɪlər/",
+      "zh": "支柱",
+      "def": "a very important part of a system",
+      "ex": "Education is a pillar of society.",
+      "g": "比喻用法：the twin pillars of modern preservation「現代保存法的兩大支柱」。"
      },
-     "underpin": {
+     "devise": {
       "pos": "v.",
-      "ipa": "/ˌʌndərˈpɪn/",
-      "zh": "支撐；作為…的基礎",
-      "def": "to support or form the basis of something",
-      "ex": "Trust underpins every good relationship.",
-      "g": "sleep ... underpins nearly everything 主詞與動詞被插入語隔開，要找準主詞。"
+      "ipa": "/dɪˈvaɪz/",
+      "zh": "設計出；想出",
+      "def": "to invent a plan, system or method",
+      "ex": "They devised a new way to test water.",
+      "g": "文中 might nature have already devised...? 用 might have + p.p. 推測過去。"
      },
-     "make the case": {
-      "pos": "phr.",
-      "ipa": "/meɪk ðə keɪs/",
-      "zh": "提出論點；論證",
-      "def": "to give reasons why something is true or should be done",
-      "ex": "She made the case for more school funding.",
-      "g": "make the case that + 子句，說明論點內容。"
+     "deceptively": {
+      "pos": "adv.",
+      "ipa": "/dɪˈsɛptɪvli/",
+      "zh": "看似（實則不然）",
+      "def": "in a way that seems different from how it really is",
+      "ex": "The task looks deceptively easy.",
+      "g": "deceptively simple「看似簡單，其實不簡單」，修飾形容詞。"
      },
-     "deprived": {
-      "pos": "adj.",
-      "ipa": "/dɪˈpraɪvd/",
-      "zh": "被剝奪的；缺乏的",
-      "def": "not having enough of something important",
-      "ex": "Sleep-deprived drivers are dangerous.",
-      "g": "sleep-deprived 是複合形容詞，前面名詞表示缺乏的東西。"
-     },
-     "liken": {
-      "pos": "v.",
-      "ipa": "/ˈlaɪkən/",
-      "zh": "把…比作",
-      "def": "to say that one thing is similar to another",
-      "ex": "He likened the city to a jungle.",
-      "g": "liken A to B，文中同一動詞後接兩組比喻，第二組省略動詞。"
-     },
-     "consequence": {
+     "implication": {
       "pos": "n.",
-      "ipa": "/ˈkɑnsəkwɛns/",
-      "zh": "後果；影響",
-      "def": "a result of an action or situation",
-      "ex": "Lack of sleep can have serious consequences.",
-      "g": "常用複數 consequences，extend beyond 表示「影響範圍超出」。"
-     },
-     "restrict": {
-      "pos": "v.",
-      "ipa": "/rɪˈstrɪkt/",
-      "zh": "限制",
-      "def": "to limit the amount or size of something",
-      "ex": "The rules restrict how much you can carry.",
-      "g": "Restricting someone to four hours 是動名詞片語當主詞，動詞用單數 cuts。"
-     },
-     "drift off": {
-      "pos": "phr. v.",
-      "ipa": "/drɪft ɔf/",
-      "zh": "漸漸入睡",
-      "def": "to fall asleep slowly",
-      "ex": "I drifted off while reading.",
-      "g": "drift 是「漂流」，drift off 生動描寫慢慢睡著。"
+      "ipa": "/ˌɪmpləˈkeɪʃən/",
+      "zh": "影響；含意",
+      "def": "a possible effect or result of something",
+      "ex": "The new rule has serious implications for schools.",
+      "g": "常用複數 implications，指深遠影響。"
      }
     },
     "grammar": [
      {
-      "pt": "Far from + V-ing",
-      "zh": "表示「絕非…；完全不是…」。",
-      "ex": "Far from being an optional luxury"
+      "pt": "假設語氣倒裝 Were...",
+      "zh": "省略 if，把 were 提到主詞前：Were such an approach widely adopted = If such an approach were widely adopted。",
+      "ex": "Were such an approach widely adopted, less food would end up in the bin"
      },
      {
-      "pt": "with + 受詞 + 分詞",
-      "zh": "附帶情況，說明腦波同時在做什麼。",
-      "ex": "with slow brain waves shifting fresh memories into long-term storage"
+      "pt": "the very 強調",
+      "zh": "the very + 名詞，強調「正是那個……」。",
+      "ex": "the very tools we use to keep food from spoiling"
      },
      {
-      "pt": "whereas 對比",
-      "zh": "連接兩個相反的情況。",
-      "ex": "whereas the autumn shift brings a 21 percent drop"
+      "pt": "過去分詞片語放句首",
+      "zh": "Built from... 修飾主詞 her proposal，說明其成分。",
+      "ex": "Built from the same kinds of elements that occur in fruit and vegetable peels"
      },
      {
       "pt": "Rather than + V-ing",
-      "zh": "表示「不…，而是…」。",
-      "ex": "Rather than ending on alarm"
+      "zh": "rather than 表示「與其……」，後接動名詞。",
+      "ex": "Rather than refining these familiar fixes"
      }
     ],
     "questions": [
      {
-      "q": "Why does Walker call daylight saving time 'a kind of global experiment'?",
+      "q": "Why does the writer call Du's starting point 'uncomfortable'?",
       "opts": [
-       "Because millions of people gain or lose an hour of sleep at the same time.",
-       "Because scientists invented it.",
-       "Because it only happens in labs."
+       "Because the tools meant to save food also harm the environment",
+       "Because her talk is very long",
+       "Because peels taste bad"
       ],
       "a": 0
      },
      {
-      "q": "What can be inferred from the 70 percent figure?",
+      "q": "What does 'deceptively simple' suggest about her proposal?",
       "opts": [
-       "Short sleep improves the immune system.",
-       "Even one short night can weaken the body's defenses.",
-       "Four hours of sleep is enough for adults."
+       "It is easy to copy at home.",
+       "It may look simple but involves more than it appears.",
+       "It does not work."
       ],
       "a": 1
      },
      {
-      "q": "What does 'Rather than ending on alarm' suggest about the talk's ending?",
+      "q": "What can be inferred from the last sentence?",
       "opts": [
-       "It ends with a frightening warning.",
-       "It ends with no advice.",
-       "It ends on a helpful, practical note."
+       "This article explains every technical detail.",
+       "The article gives only an overview of the talk.",
+       "The talk has no technical content."
       ],
-      "a": 2
+      "a": 1
      }
     ],
     "keySentences": [
      {
-      "s": "The consequences, he argues, extend well beyond the mind.",
-      "target": "consequences"
+      "s": "The implications reach well beyond the fruit bowl.",
+      "target": "implications"
      },
      {
-      "s": "Far from being an optional luxury, sleep, according to neuroscientist Matt Walker, underpins nearly everything we do.",
-      "target": "luxury"
+      "s": "Plastic packaging and refrigeration, the twin pillars of modern preservation, both weigh on the planet.",
+      "target": "pillars"
      }
     ],
     "targetWords": [
-     "luxury",
-     "underpin",
-     "make the case"
+     "tackle",
+     "head-on",
+     "dispute"
     ]
    }
   ]
