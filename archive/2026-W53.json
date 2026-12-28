@@ -1,0 +1,1710 @@
+{
+ "weekId": "2026-W53",
+ "range": "12/28 - 01/03",
+ "level": "A2-B1",
+ "bankWeek": 6,
+ "articles": [
+  {
+   "id": "a1",
+   "kind": "news",
+   "title": "Power from the Sun",
+   "zh": "來自太陽的能源",
+   "source": {
+    "name": "Wikipedia：Solar power",
+    "url": "https://en.wikipedia.org/wiki/Solar_power"
+   },
+   "note": "學習用短文，依參考資料改寫成 A2-B1 程度，延伸閱讀請看來源連結。",
+   "paras": [
+    "Every hour, the Sun sends more energy to Earth than people use in a whole year. Solar panels catch some of this sunlight and turn it into electricity.",
+    "You can see solar panels on roofs, farms and even on top of parking lots. Solar power does not make smoke, so it is good for the air and the climate.",
+    "The sun does not shine at night, so people store extra electricity in big batteries. As solar panels get cheaper, more homes and businesses are using them."
+   ],
+   "glossary": {
+    "energy": {
+     "pos": "noun",
+     "ipa": "/ˈen.ɚ.dʒi/",
+     "zh": "能源",
+     "def": "power that makes machines work",
+     "ex": "We need clean energy.",
+     "g": "不可數名詞。"
+    },
+    "whole": {
+     "pos": "adjective",
+     "ipa": "/hoʊl/",
+     "zh": "整個的",
+     "def": "all of something",
+     "ex": "a whole year",
+     "g": "the whole / a whole + 名詞。"
+    },
+    "panel": {
+     "pos": "noun",
+     "ipa": "/ˈpæn.əl/",
+     "zh": "板",
+     "def": "a flat piece of material",
+     "ex": "solar panels",
+     "g": "複數 panels。"
+    },
+    "sunlight": {
+     "pos": "noun",
+     "ipa": "/ˈsʌn.laɪt/",
+     "zh": "陽光",
+     "def": "light from the sun",
+     "ex": "Plants need sunlight.",
+     "g": "sun + light。"
+    },
+    "roof": {
+     "pos": "noun",
+     "ipa": "/ruːf/",
+     "zh": "屋頂",
+     "def": "the top of a building",
+     "ex": "There is a cat on the roof.",
+     "g": "複數 roofs。"
+    },
+    "climate": {
+     "pos": "noun",
+     "ipa": "/ˈklaɪ.mət/",
+     "zh": "氣候",
+     "def": "the usual weather of a place",
+     "ex": "a warm climate",
+     "g": "good for the climate 對氣候有益。"
+    },
+    "shine": {
+     "pos": "verb",
+     "ipa": "/ʃaɪn/",
+     "zh": "照耀",
+     "def": "to give out light",
+     "ex": "The sun is shining.",
+     "g": "does not shine 不照耀。"
+    },
+    "store": {
+     "pos": "verb",
+     "ipa": "/stɔːr/",
+     "zh": "儲存",
+     "def": "to keep something to use later",
+     "ex": "Store food in a cool place.",
+     "g": "store extra electricity 儲存多餘的電。"
+    }
+   },
+   "grammar": [
+    {
+     "pt": "比較級 more… than…",
+     "zh": "比…更多。",
+     "ex": "the Sun sends more energy to Earth than people use in a whole year"
+    },
+    {
+     "pt": "turn A into B",
+     "zh": "把 A 變成 B。",
+     "ex": "turn it into electricity"
+    },
+    {
+     "pt": "As + 比較級",
+     "zh": "隨著越來越…。",
+     "ex": "As solar panels get cheaper, more homes and businesses are using them."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What do solar panels turn sunlight into?",
+     "opts": [
+      "Electricity",
+      "Water",
+      "Wind"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why is solar power good for the air?",
+     "opts": [
+      "It does not make smoke",
+      "It is loud",
+      "It is heavy"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How do people use solar power at night?",
+     "opts": [
+      "Store electricity in batteries",
+      "Use the Moon",
+      "Turn off everything"
+     ],
+     "a": 0
+    }
+   ],
+   "keySentences": [
+    {
+     "s": "Solar panels catch some of this sunlight and turn it into electricity.",
+     "target": "panels"
+    },
+    {
+     "s": "You can see solar panels on roofs, farms and even on top of parking lots.",
+     "target": "roofs"
+    }
+   ],
+   "targetWords": [
+    "energy",
+    "whole",
+    "panel"
+   ]
+  },
+  {
+   "id": "a2",
+   "kind": "news",
+   "title": "A Dog's Life",
+   "zh": "狗狗的一生",
+   "source": {
+    "name": "Wikipedia：Dog",
+    "url": "https://en.wikipedia.org/wiki/Dog"
+   },
+   "note": "學習用短文，依參考資料改寫成 A2-B1 程度，延伸閱讀請看來源連結。",
+   "paras": [
+    "Dogs have lived with people for thousands of years. They were probably the first animals that humans kept. Today, there are hundreds of kinds of dogs, from tiny to very large.",
+    "Dogs are smart and loyal. They can learn many words and understand our feelings. Some dogs work as guide dogs for blind people, and others help police or find people after earthquakes.",
+    "Having a dog is fun, but it is also a big job. Dogs need food, walks, training and visits to the vet. A good owner takes care of a dog for its whole life."
+   ],
+   "glossary": {
+    "thousand": {
+     "pos": "number",
+     "ipa": "/ˈθaʊ.zənd/",
+     "zh": "千",
+     "def": "the number 1,000",
+     "ex": "thousands of people",
+     "g": "thousands of + 複數 = 成千上萬的。"
+    },
+    "probably": {
+     "pos": "adverb",
+     "ipa": "/ˈprɑː.bə.bli/",
+     "zh": "大概",
+     "def": "very likely",
+     "ex": "It will probably rain.",
+     "g": "表示推測。"
+    },
+    "tiny": {
+     "pos": "adjective",
+     "ipa": "/ˈtaɪ.ni/",
+     "zh": "極小的",
+     "def": "very small",
+     "ex": "a tiny dog",
+     "g": "from tiny to very large 從很小到很大。"
+    },
+    "loyal": {
+     "pos": "adjective",
+     "ipa": "/ˈlɔɪ.əl/",
+     "zh": "忠誠的",
+     "def": "always supporting a person",
+     "ex": "a loyal friend",
+     "g": "smart and loyal。"
+    },
+    "blind": {
+     "pos": "adjective",
+     "ipa": "/blaɪnd/",
+     "zh": "失明的",
+     "def": "not able to see",
+     "ex": "a blind man",
+     "g": "blind people 視障者。"
+    },
+    "police": {
+     "pos": "noun",
+     "ipa": "/pəˈliːs/",
+     "zh": "警察",
+     "def": "the group of people who keep law and order",
+     "ex": "Call the police!",
+     "g": "police 當複數看待。"
+    },
+    "training": {
+     "pos": "noun",
+     "ipa": "/ˈtreɪ.nɪŋ/",
+     "zh": "訓練",
+     "def": "teaching a skill",
+     "ex": "Dogs need training.",
+     "g": "train + -ing 名詞。"
+    },
+    "owner": {
+     "pos": "noun",
+     "ipa": "/ˈoʊ.nɚ/",
+     "zh": "主人",
+     "def": "a person who has something",
+     "ex": "the dog's owner",
+     "g": "own + -er。"
+    }
+   },
+   "grammar": [
+    {
+     "pt": "現在完成式 have lived",
+     "zh": "從過去到現在一直…。",
+     "ex": "Dogs have lived with people for thousands of years."
+    },
+    {
+     "pt": "some… others…",
+     "zh": "有些…，另一些…。",
+     "ex": "Some dogs work as guide dogs for blind people, and others help police"
+    },
+    {
+     "pt": "take care of",
+     "zh": "照顧。",
+     "ex": "A good owner takes care of a dog for its whole life."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How long have dogs lived with people?",
+     "opts": [
+      "Thousands of years",
+      "Ten years",
+      "One hundred days"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What can guide dogs do?",
+     "opts": [
+      "Help blind people",
+      "Cook food",
+      "Drive cars"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What do dogs need?",
+     "opts": [
+      "Food, walks and training",
+      "Only toys",
+      "Nothing"
+     ],
+     "a": 0
+    }
+   ],
+   "keySentences": [
+    {
+     "s": "Dogs are smart and loyal.",
+     "target": "loyal"
+    },
+    {
+     "s": "Dogs have lived with people for thousands of years.",
+     "target": "thousands"
+    }
+   ],
+   "targetWords": [
+    "thousand",
+    "probably",
+    "tiny"
+   ]
+  },
+  {
+   "id": "a3",
+   "kind": "news",
+   "title": "Robots at Work",
+   "zh": "工作中的機器人",
+   "source": {
+    "name": "Wikipedia：Robot",
+    "url": "https://en.wikipedia.org/wiki/Robot"
+   },
+   "note": "學習用短文，依參考資料改寫成 A2-B1 程度，延伸閱讀請看來源連結。",
+   "paras": [
+    "A robot is a machine that can do jobs by itself. In factories, robots build cars and phones. They work fast, do not get tired and can lift heavy things.",
+    "Robots are now moving into new places. Some clean floors at home, some carry food in restaurants and some help doctors in hospitals. A few robots can even talk with people.",
+    "Some workers worry that robots will take their jobs. Others think robots will do boring or dangerous work, so people can do more creative jobs. Either way, learning new skills is important."
+   ],
+   "glossary": {
+    "machine": {
+     "pos": "noun",
+     "ipa": "/məˈʃiːn/",
+     "zh": "機器",
+     "def": "a thing with parts that does work",
+     "ex": "a washing machine",
+     "g": "a machine that… 關係子句。"
+    },
+    "factory": {
+     "pos": "noun",
+     "ipa": "/ˈfæk.tɚ.i/",
+     "zh": "工廠",
+     "def": "a building where things are made",
+     "ex": "He works in a factory.",
+     "g": "複數 factories。"
+    },
+    "lift": {
+     "pos": "verb",
+     "ipa": "/lɪft/",
+     "zh": "舉起",
+     "def": "to move something up",
+     "ex": "Can you lift this box?",
+     "g": "lift heavy things。"
+    },
+    "floor": {
+     "pos": "noun",
+     "ipa": "/flɔːr/",
+     "zh": "地板",
+     "def": "the surface you walk on inside",
+     "ex": "Clean the floor.",
+     "g": "clean floors 清潔地板。"
+    },
+    "restaurant": {
+     "pos": "noun",
+     "ipa": "/ˈres.tə.rɑːnt/",
+     "zh": "餐廳",
+     "def": "a place where you buy and eat meals",
+     "ex": "a Japanese restaurant",
+     "g": "in restaurants。"
+    },
+    "hospital": {
+     "pos": "noun",
+     "ipa": "/ˈhɑː.spɪ.t̬əl/",
+     "zh": "醫院",
+     "def": "a place where sick people get care",
+     "ex": "She works at a hospital.",
+     "g": "in hospitals。"
+    },
+    "boring": {
+     "pos": "adjective",
+     "ipa": "/ˈbɔːr.ɪŋ/",
+     "zh": "無聊的",
+     "def": "not interesting",
+     "ex": "a boring movie",
+     "g": "-ing 形容詞形容事物。"
+    },
+    "dangerous": {
+     "pos": "adjective",
+     "ipa": "/ˈdeɪn.dʒɚ.əs/",
+     "zh": "危險的",
+     "def": "able to hurt you",
+     "ex": "Fire is dangerous.",
+     "g": "danger + -ous。"
+    }
+   },
+   "grammar": [
+    {
+     "pt": "by itself",
+     "zh": "靠自己、自動地。",
+     "ex": "A robot is a machine that can do jobs by itself."
+    },
+    {
+     "pt": "some… some… some…",
+     "zh": "列出不同的例子。",
+     "ex": "Some clean floors at home, some carry food in restaurants"
+    },
+    {
+     "pt": "worry that…",
+     "zh": "擔心…。",
+     "ex": "Some workers worry that robots will take their jobs."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What do robots do in factories?",
+     "opts": [
+      "Build cars and phones",
+      "Grow flowers",
+      "Write books"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where else do robots work now?",
+     "opts": [
+      "Homes, restaurants and hospitals",
+      "Only in space",
+      "Only in schools"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is important either way?",
+     "opts": [
+      "Learning new skills",
+      "Buying robots",
+      "Sleeping more"
+     ],
+     "a": 0
+    }
+   ],
+   "keySentences": [
+    {
+     "s": "In factories, robots build cars and phones.",
+     "target": "factories"
+    },
+    {
+     "s": "A robot is a machine that can do jobs by itself.",
+     "target": "machine"
+    }
+   ],
+   "targetWords": [
+    "machine",
+    "factory",
+    "lift"
+   ]
+  },
+  {
+   "id": "a4",
+   "kind": "ted",
+   "title": "How great leaders inspire action",
+   "zh": "偉大的領導者如何激勵行動",
+   "source": {
+    "name": "TED：Simon Sinek, How great leaders inspire action",
+    "url": "https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action"
+   },
+   "note": "內容主題取自 TED 熱門演講。內文為學習用改寫，不是講者原話，請看原演講了解細節。",
+   "paras": [
+    "Simon Sinek's TED talk is about leadership and why some people and companies inspire us more than others. It is one of the most viewed TED talks.",
+    "He draws a simple picture called the golden circle. In the middle is the question \"Why?\" Around it are \"How?\" and \"What?\" He says inspiring leaders start with why.",
+    "His examples include Apple, Martin Luther King Jr. and the Wright brothers. The idea is useful for anyone: when you explain why you do something, people understand you better."
+   ],
+   "glossary": {
+    "leader": {
+     "pos": "noun",
+     "ipa": "/ˈliː.dɚ/",
+     "zh": "領導者",
+     "def": "a person who leads a group",
+     "ex": "a team leader",
+     "g": "leadership 名詞「領導力」。"
+    },
+    "company": {
+     "pos": "noun",
+     "ipa": "/ˈkʌm.pə.ni/",
+     "zh": "公司",
+     "def": "a business",
+     "ex": "He works for a big company.",
+     "g": "複數 companies。"
+    },
+    "inspire": {
+     "pos": "verb",
+     "ipa": "/ɪnˈspaɪr/",
+     "zh": "激勵、啟發",
+     "def": "to make someone want to do something",
+     "ex": "Her story inspired me.",
+     "g": "inspiring 形容詞「鼓舞人心的」。"
+    },
+    "draw": {
+     "pos": "verb",
+     "ipa": "/drɑː/",
+     "zh": "畫",
+     "def": "to make a picture with a pen",
+     "ex": "Draw a circle.",
+     "g": "draws 第三人稱單數。"
+    },
+    "circle": {
+     "pos": "noun",
+     "ipa": "/ˈsɝː.kəl/",
+     "zh": "圓圈",
+     "def": "a round shape",
+     "ex": "Sit in a circle.",
+     "g": "the golden circle 黃金圈。"
+    },
+    "middle": {
+     "pos": "noun",
+     "ipa": "/ˈmɪd.əl/",
+     "zh": "中間",
+     "def": "the center",
+     "ex": "in the middle of the room",
+     "g": "In the middle is… 倒裝句。"
+    },
+    "example": {
+     "pos": "noun",
+     "ipa": "/ɪɡˈzæm.pəl/",
+     "zh": "例子",
+     "def": "something that shows what others are like",
+     "ex": "Give me an example.",
+     "g": "His examples include… 他的例子包括…。"
+    },
+    "explain": {
+     "pos": "verb",
+     "ipa": "/ɪkˈspleɪn/",
+     "zh": "解釋",
+     "def": "to make something clear",
+     "ex": "Can you explain this word?",
+     "g": "explain why… 解釋為什麼。"
+    }
+   },
+   "grammar": [
+    {
+     "pt": "more than others",
+     "zh": "比其他人更…。",
+     "ex": "why some people and companies inspire us more than others"
+    },
+    {
+     "pt": "倒裝句 In the middle is…",
+     "zh": "地點放句首時，動詞放主詞前。",
+     "ex": "In the middle is the question \"Why?\""
+    },
+    {
+     "pt": "start with",
+     "zh": "從…開始。",
+     "ex": "inspiring leaders start with why"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the talk about?",
+     "opts": [
+      "Leadership",
+      "Cooking",
+      "Sleep"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is in the middle of the golden circle?",
+     "opts": [
+      "Why",
+      "What",
+      "Where"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which is one of his examples?",
+     "opts": [
+      "The Wright brothers",
+      "A famous chef",
+      "A soccer team"
+     ],
+     "a": 0
+    }
+   ],
+   "keySentences": [
+    {
+     "s": "His examples include Apple, Martin Luther King Jr.",
+     "target": "examples"
+    },
+    {
+     "s": "He draws a simple picture called the golden circle.",
+     "target": "draws"
+    }
+   ],
+   "targetWords": [
+    "leader",
+    "company",
+    "inspire"
+   ]
+  }
+ ],
+ "levels": {
+  "b2": [
+   {
+    "id": "b2-1",
+    "level": "B2",
+    "kind": "news",
+    "title": "The Rise of Solar Power",
+    "zh": "太陽能的崛起",
+    "source": {
+     "name": "Wikipedia：Solar power",
+     "url": "https://en.wikipedia.org/wiki/Solar_power"
+    },
+    "note": "學習用短文，依參考資料改寫成 B2 程度，延伸閱讀請看來源連結。",
+    "paras": [
+     "Solar panels turn sunlight directly into electricity using special materials called photovoltaic cells. Once installed, they produce power without burning fuel or making noise, which is why they are appearing on rooftops, farms and even floating on lakes.",
+     "One reason for their rapid growth is cost. Over the past decade or so, the price of solar panels has dropped dramatically, making solar one of the cheapest ways to generate new electricity in many countries.",
+     "The main challenge is that the sun does not shine all the time. Power drops on cloudy days and disappears at night. To solve this, energy companies are investing in large batteries that store extra electricity during the day and release it when demand is high."
+    ],
+    "glossary": {
+     "panel": {
+      "pos": "noun",
+      "ipa": "/ˈpæn.əl/",
+      "zh": "板",
+      "def": "a flat piece of material",
+      "ex": "solar panels",
+      "g": "solar panels 太陽能板。"
+     },
+     "install": {
+      "pos": "verb",
+      "ipa": "/ɪnˈstɑːl/",
+      "zh": "安裝",
+      "def": "to put equipment in place so it can be used",
+      "ex": "install software",
+      "g": "Once installed 一旦裝好（省略主詞的分詞）。"
+     },
+     "rooftop": {
+      "pos": "noun",
+      "ipa": "/ˈruːf.tɑːp/",
+      "zh": "屋頂",
+      "def": "the outside top surface of a building",
+      "ex": "a rooftop garden",
+      "g": "on rooftops 在屋頂上。"
+     },
+     "dramatically": {
+      "pos": "adverb",
+      "ipa": "/drəˈmæt̬.ɪ.kəl.i/",
+      "zh": "大幅地",
+      "def": "suddenly and greatly",
+      "ex": "Prices rose dramatically.",
+      "g": "dropped dramatically 大幅下降。"
+     },
+     "generate": {
+      "pos": "verb",
+      "ipa": "/ˈdʒen.ə.reɪt/",
+      "zh": "產生（電力）",
+      "def": "to produce energy",
+      "ex": "generate electricity",
+      "g": "generate electricity 發電。"
+     },
+     "store": {
+      "pos": "verb",
+      "ipa": "/stɔːr/",
+      "zh": "儲存",
+      "def": "to keep something to use later",
+      "ex": "store food",
+      "g": "store extra electricity 儲存多餘電力。"
+     },
+     "demand": {
+      "pos": "noun",
+      "ipa": "/dɪˈmænd/",
+      "zh": "需求",
+      "def": "the need or wish for something",
+      "ex": "high demand",
+      "g": "when demand is high 需求高的時候。"
+     }
+    },
+    "grammar": [
+     {
+      "pt": "turn A into B",
+      "zh": "把 A 轉換成 B。",
+      "ex": "Solar panels turn sunlight directly into electricity"
+     },
+     {
+      "pt": "making + 受詞 + 補語",
+      "zh": "分詞表結果：使得…成為…。",
+      "ex": "making solar one of the cheapest ways to generate new electricity"
+     },
+     {
+      "pt": "not… all the time",
+      "zh": "並非一直都…（部分否定）。",
+      "ex": "the sun does not shine all the time"
+     }
+    ],
+    "questions": [
+     {
+      "q": "How do solar panels make electricity?",
+      "opts": [
+       "They turn sunlight directly into electricity",
+       "They burn fuel",
+       "They use wind"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Why has solar power grown quickly?",
+      "opts": [
+       "Its cost has dropped a lot",
+       "It works best at night",
+       "It is very noisy"
+      ],
+      "a": 0
+     },
+     {
+      "q": "How are companies dealing with nights and cloudy days?",
+      "opts": [
+       "Storing energy in large batteries",
+       "Building more rooftops",
+       "Turning off the lights"
+      ],
+      "a": 0
+     }
+    ],
+    "keySentences": [
+     {
+      "s": "Solar panels turn sunlight directly into electricity using special materials called photovoltaic cells.",
+      "target": "panels"
+     },
+     {
+      "s": "To solve this, energy companies are investing in large batteries that store extra electricity during the day and release it when demand is high.",
+      "target": "store"
+     }
+    ],
+    "targetWords": [
+     "panel",
+     "install",
+     "rooftop"
+    ]
+   },
+   {
+    "id": "b2-2",
+    "level": "B2",
+    "kind": "news",
+    "title": "How Dogs Became Our Best Friends",
+    "zh": "狗如何成為我們最好的朋友",
+    "source": {
+     "name": "Wikipedia：Dog",
+     "url": "https://en.wikipedia.org/wiki/Dog"
+    },
+    "note": "學習用短文，依參考資料改寫成 B2 程度，延伸閱讀請看來源連結。",
+    "paras": [
+     "Dogs were the first animals that humans domesticated. Scientists believe they developed from wolves many thousands of years ago, possibly when some wolves began to stay near human camps to eat leftover food.",
+     "Since then, people have bred dogs for many different jobs, from herding sheep to guarding homes, which is why breeds vary so much in size and shape. Their sense of smell is far more powerful than ours, so dogs are also trained to find missing people and detect drugs or even some diseases.",
+     "Dogs are also unusually good at understanding us. They can follow a pointing finger and read our facial expressions. Studies have even found that when dogs and their owners gaze at each other, both experience a rise in oxytocin, a hormone linked to bonding."
+    ],
+    "glossary": {
+     "domesticate": {
+      "pos": "verb",
+      "ipa": "/dəˈmes.tə.keɪt/",
+      "zh": "馴化",
+      "def": "to train an animal to live with people",
+      "ex": "Humans domesticated cattle.",
+      "g": "domesticated 過去式。"
+     },
+     "leftover": {
+      "pos": "adjective",
+      "ipa": "/ˈleftˌoʊ.vɚ/",
+      "zh": "剩下的",
+      "def": "remaining after the rest is used or eaten",
+      "ex": "leftover food",
+      "g": "leftover food 剩菜。"
+     },
+     "breed": {
+      "pos": "verb",
+      "ipa": "/briːd/",
+      "zh": "培育（品種）",
+      "def": "to keep animals to produce young with certain qualities",
+      "ex": "They breed horses.",
+      "g": "過去式、過去分詞 bred。"
+     },
+     "herd": {
+      "pos": "verb",
+      "ipa": "/hɝːd/",
+      "zh": "放牧、趕（牲畜）",
+      "def": "to move animals together as a group",
+      "ex": "herd cattle",
+      "g": "herding sheep 牧羊。"
+     },
+     "detect": {
+      "pos": "verb",
+      "ipa": "/dɪˈtekt/",
+      "zh": "偵測",
+      "def": "to discover or notice something",
+      "ex": "detect a smell",
+      "g": "detect drugs 偵測毒品。"
+     },
+     "expression": {
+      "pos": "noun",
+      "ipa": "/ɪkˈspreʃ.ən/",
+      "zh": "表情",
+      "def": "the look on someone's face",
+      "ex": "a happy expression",
+      "g": "facial expressions 臉部表情。"
+     },
+     "gaze": {
+      "pos": "verb",
+      "ipa": "/ɡeɪz/",
+      "zh": "凝視",
+      "def": "to look at something for a long time",
+      "ex": "gaze at the stars",
+      "g": "gaze at each other 互相凝視。"
+     }
+    },
+    "grammar": [
+     {
+      "pt": "the first + 名詞 + that 子句",
+      "zh": "第一個…的。",
+      "ex": "Dogs were the first animals that humans domesticated."
+     },
+     {
+      "pt": "which is why",
+      "zh": "這就是為什麼…。",
+      "ex": "which is why breeds vary so much in size and shape"
+     },
+     {
+      "pt": "be good at + V-ing",
+      "zh": "擅長…。",
+      "ex": "Dogs are also unusually good at understanding us."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Where did dogs come from?",
+      "opts": [
+       "They developed from wolves",
+       "They came from cats",
+       "They were always pets"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Why do breeds look so different?",
+      "opts": [
+       "People bred dogs for different jobs",
+       "They live in different countries",
+       "They eat different food"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What happens when dogs and owners look at each other?",
+      "opts": [
+       "Both have a rise in a bonding hormone",
+       "Dogs get angry",
+       "Owners get sleepy"
+      ],
+      "a": 0
+     }
+    ],
+    "keySentences": [
+     {
+      "s": "Dogs were the first animals that humans domesticated.",
+      "target": "domesticated"
+     },
+     {
+      "s": "They can follow a pointing finger and read our facial expressions.",
+      "target": "expressions"
+     }
+    ],
+    "targetWords": [
+     "domesticate",
+     "leftover",
+     "breed"
+    ]
+   },
+   {
+    "id": "b2-3",
+    "level": "B2",
+    "kind": "news",
+    "title": "Robots Step Out of the Factory",
+    "zh": "機器人走出工廠",
+    "source": {
+     "name": "Wikipedia：Robot",
+     "url": "https://en.wikipedia.org/wiki/Robot"
+    },
+    "note": "學習用短文，依參考資料改寫成 B2 程度，延伸閱讀請看來源連結。",
+    "paras": [
+     "The word \"robot\" first appeared in a 1920 Czech play, taken from a word meaning forced labor. Today, robots are real, and millions of them work in factories, especially in car and electronics production, where they weld, paint and assemble parts with great precision.",
+     "Robots are now moving into everyday life too. Robot vacuum cleaners tidy floors at home, while machines in warehouses carry goods and some restaurants use robots to deliver meals to tables. Newer \"cobots\" are designed to work safely alongside people instead of behind safety fences.",
+     "Many people worry that robots will replace human workers. Some jobs will certainly change or disappear, but history suggests that new technology also creates new types of work, such as designing, repairing and supervising machines."
+    ],
+    "glossary": {
+     "labor": {
+      "pos": "noun",
+      "ipa": "/ˈleɪ.bɚ/",
+      "zh": "勞動",
+      "def": "work, especially hard physical work",
+      "ex": "manual labor",
+      "g": "forced labor 強迫勞動。"
+     },
+     "assemble": {
+      "pos": "verb",
+      "ipa": "/əˈsem.bəl/",
+      "zh": "組裝",
+      "def": "to put the parts of something together",
+      "ex": "assemble furniture",
+      "g": "assemble parts 組裝零件。"
+     },
+     "precision": {
+      "pos": "noun",
+      "ipa": "/prɪˈsɪʒ.ən/",
+      "zh": "精準",
+      "def": "the quality of being very exact",
+      "ex": "with great precision",
+      "g": "with great precision 非常精準。"
+     },
+     "warehouse": {
+      "pos": "noun",
+      "ipa": "/ˈwer.haʊs/",
+      "zh": "倉庫",
+      "def": "a large building for storing goods",
+      "ex": "a warehouse worker",
+      "g": "in warehouses 在倉庫裡。"
+     },
+     "deliver": {
+      "pos": "verb",
+      "ipa": "/dɪˈlɪv.ɚ/",
+      "zh": "遞送",
+      "def": "to take goods to a place",
+      "ex": "deliver a package",
+      "g": "deliver meals to tables 送餐到桌。"
+     },
+     "alongside": {
+      "pos": "preposition",
+      "ipa": "/əˌlɑːŋˈsaɪd/",
+      "zh": "在旁邊、一起",
+      "def": "next to; together with",
+      "ex": "work alongside colleagues",
+      "g": "alongside people 和人並肩。"
+     },
+     "supervise": {
+      "pos": "verb",
+      "ipa": "/ˈsuː.pɚ.vaɪz/",
+      "zh": "監督",
+      "def": "to watch a person or activity to make sure it is done correctly",
+      "ex": "supervise children",
+      "g": "supervising machines 監控機器。"
+     }
+    },
+    "grammar": [
+     {
+      "pt": "過去分詞片語 taken from…",
+      "zh": "= which was taken from…。",
+      "ex": "taken from a word meaning forced labor"
+     },
+     {
+      "pt": "be designed to + V",
+      "zh": "被設計來…。",
+      "ex": "Newer \"cobots\" are designed to work safely alongside people"
+     },
+     {
+      "pt": "instead of",
+      "zh": "而不是。",
+      "ex": "instead of behind safety fences"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Where did the word 'robot' first appear?",
+      "opts": [
+       "In a 1920 Czech play",
+       "In a Japanese factory",
+       "In an American film"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What makes 'cobots' different?",
+      "opts": [
+       "They work safely alongside people",
+       "They only work at night",
+       "They are bigger"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What does history suggest about new technology?",
+      "opts": [
+       "It also creates new kinds of work",
+       "It destroys all jobs",
+       "It never changes jobs"
+      ],
+      "a": 0
+     }
+    ],
+    "keySentences": [
+     {
+      "s": "Newer \"cobots\" are designed to work safely alongside people instead of behind safety fences.",
+      "target": "alongside"
+     },
+     {
+      "s": "The word \"robot\" first appeared in a 1920 Czech play, taken from a word meaning forced labor.",
+      "target": "labor"
+     }
+    ],
+    "targetWords": [
+     "labor",
+     "assemble",
+     "precision"
+    ]
+   },
+   {
+    "id": "b2-4",
+    "level": "B2",
+    "kind": "ted",
+    "title": "Start With Why",
+    "zh": "從「為什麼」開始",
+    "source": {
+     "name": "TED：Simon Sinek, How great leaders inspire action",
+     "url": "https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action"
+    },
+    "note": "內容主題取自 TED 熱門演講。內文為學習用改寫，不是講者原話，請看原演講了解細節。",
+    "paras": [
+     "In this hugely popular TED talk, Simon Sinek asks why some leaders and companies inspire people while others do not. His answer is a simple idea he calls the Golden Circle, made of three rings: Why, How and What.",
+     "Most organizations communicate from the outside in. They explain what they do and how they do it, but rarely why. Inspiring leaders, Sinek argues, do the opposite and start with their purpose or belief. He uses Apple as an example of a company that talks about challenging the status quo before mentioning its products.",
+     "He also points to Martin Luther King Jr., who inspired thousands of people by sharing a dream rather than a plan. People are attracted to those who share their beliefs, Sinek says, so a clear sense of why can be more powerful than any list of features."
+    ],
+    "glossary": {
+     "inspire": {
+      "pos": "verb",
+      "ipa": "/ɪnˈspaɪr/",
+      "zh": "激勵",
+      "def": "to make someone feel they want to do something",
+      "ex": "Her story inspired me.",
+      "g": "inspire people 激勵人。"
+     },
+     "communicate": {
+      "pos": "verb",
+      "ipa": "/kəˈmjuː.nə.keɪt/",
+      "zh": "溝通、傳達",
+      "def": "to share information or ideas",
+      "ex": "communicate clearly",
+      "g": "communicate from the outside in 由外而內地傳達。"
+     },
+     "opposite": {
+      "pos": "noun",
+      "ipa": "/ˈɑː.pə.zɪt/",
+      "zh": "相反",
+      "def": "something completely different",
+      "ex": "do the opposite",
+      "g": "do the opposite 反其道而行。"
+     },
+     "purpose": {
+      "pos": "noun",
+      "ipa": "/ˈpɝː.pəs/",
+      "zh": "目的、使命",
+      "def": "the reason for doing something",
+      "ex": "a sense of purpose",
+      "g": "their purpose or belief 目的或信念。"
+     },
+     "status quo": {
+      "pos": "noun",
+      "ipa": "/ˌsteɪ.t̬əs ˈkwoʊ/",
+      "zh": "現狀",
+      "def": "the situation as it is now",
+      "ex": "challenge the status quo",
+      "g": "challenge the status quo 挑戰現狀。"
+     },
+     "belief": {
+      "pos": "noun",
+      "ipa": "/bɪˈliːf/",
+      "zh": "信念",
+      "def": "something you think is true or right",
+      "ex": "strong beliefs",
+      "g": "share their beliefs 有相同信念。"
+     },
+     "feature": {
+      "pos": "noun",
+      "ipa": "/ˈfiː.tʃɚ/",
+      "zh": "特色、功能",
+      "def": "an important part or quality of something",
+      "ex": "new features",
+      "g": "any list of features 任何功能清單。"
+     }
+    },
+    "grammar": [
+     {
+      "pt": "while 表對比",
+      "zh": "…而…（對比兩種情況）。",
+      "ex": "why some leaders and companies inspire people while others do not"
+     },
+     {
+      "pt": "過去分詞片語 made of",
+      "zh": "由…構成（補充說明）。",
+      "ex": "the Golden Circle, made of three rings"
+     },
+     {
+      "pt": "before + V-ing",
+      "zh": "在…之前。",
+      "ex": "talks about challenging the status quo before mentioning its products"
+     }
+    ],
+    "questions": [
+     {
+      "q": "What are the three rings of the Golden Circle?",
+      "opts": [
+       "Why, How and What",
+       "Who, When and Where",
+       "Plan, Do and Check"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What do inspiring leaders start with?",
+      "opts": [
+       "Their purpose or belief",
+       "Product prices",
+       "Their competitors"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Why does Sinek mention Martin Luther King Jr.?",
+      "opts": [
+       "He shared a dream, not just a plan",
+       "He invented the Golden Circle",
+       "He worked for Apple"
+      ],
+      "a": 0
+     }
+    ],
+    "keySentences": [
+     {
+      "s": "Most organizations communicate from the outside in.",
+      "target": "communicate"
+     },
+     {
+      "s": "Inspiring leaders, Sinek argues, do the opposite and start with their purpose or belief.",
+      "target": "Inspiring"
+     }
+    ],
+    "targetWords": [
+     "inspire",
+     "communicate",
+     "opposite"
+    ]
+   }
+  ],
+  "c1": [
+   {
+    "id": "c1-1",
+    "level": "C1",
+    "kind": "news",
+    "title": "Solar Power Comes of Age",
+    "zh": "太陽能邁向成熟",
+    "source": {
+     "name": "Wikipedia：Solar power",
+     "url": "https://en.wikipedia.org/wiki/Solar_power"
+    },
+    "note": "學習用短文，依參考資料改寫成 C1 程度，延伸閱讀請看來源連結。",
+    "paras": [
+     "Not long ago, solar power was dismissed as a niche technology, too expensive to matter. That verdict has been overturned with startling speed. Photovoltaic cells, which convert sunlight directly into electricity, have become so cheap that solar now ranks among the least expensive sources of new power in much of the world.",
+     "The plunge in cost owes much to economies of scale. As manufacturing expanded, prices fell and installations proliferated, a virtuous cycle that has carried panels from rooftops to vast desert arrays and even floating platforms on reservoirs.",
+     "Solar's Achilles' heel is intermittency. Output fades on overcast days and vanishes after sunset, so it does not align with demand, which often peaks in the evening.",
+     "Grid operators are tackling this mismatch on several fronts: utility-scale batteries that shift daytime surpluses into the night, stronger transmission links that pool supply over wider areas, and smarter pricing that nudges consumption toward sunnier hours. How quickly storage scales up may ultimately determine how far solar can go."
+    ],
+    "glossary": {
+     "niche": {
+      "pos": "adjective",
+      "ipa": "/niːʃ/",
+      "zh": "小眾的",
+      "def": "appealing to a small group",
+      "ex": "a niche market",
+      "g": "a niche technology 小眾技術。"
+     },
+     "verdict": {
+      "pos": "noun",
+      "ipa": "/ˈvɝː.dɪkt/",
+      "zh": "評斷",
+      "def": "an opinion or decision",
+      "ex": "The verdict was positive.",
+      "g": "That verdict has been overturned 那個評斷被推翻。"
+     },
+     "plunge": {
+      "pos": "noun",
+      "ipa": "/plʌndʒ/",
+      "zh": "暴跌",
+      "def": "a sudden large fall",
+      "ex": "a plunge in prices",
+      "g": "The plunge in cost 成本暴跌。"
+     },
+     "proliferate": {
+      "pos": "verb",
+      "ipa": "/prəˈlɪf.ə.reɪt/",
+      "zh": "激增",
+      "def": "to increase quickly in number",
+      "ex": "Shops proliferated.",
+      "g": "installations proliferated 裝設數量激增。"
+     },
+     "intermittency": {
+      "pos": "noun",
+      "ipa": "/ˌɪn.t̬ɚˈmɪt.ən.si/",
+      "zh": "間歇性",
+      "def": "the state of stopping and starting",
+      "ex": "the intermittency of wind power",
+      "g": "形容詞 intermittent。"
+     },
+     "overcast": {
+      "pos": "adjective",
+      "ipa": "/ˈoʊ.vɚ.kæst/",
+      "zh": "陰天的",
+      "def": "covered with clouds",
+      "ex": "an overcast sky",
+      "g": "overcast days 陰天。"
+     },
+     "surplus": {
+      "pos": "noun",
+      "ipa": "/ˈsɝː.pləs/",
+      "zh": "剩餘",
+      "def": "an amount more than is needed",
+      "ex": "a trade surplus",
+      "g": "daytime surpluses 白天多餘的電。"
+     },
+     "nudge": {
+      "pos": "verb",
+      "ipa": "/nʌdʒ/",
+      "zh": "輕推、引導",
+      "def": "to gently encourage",
+      "ex": "nudge people toward healthy choices",
+      "g": "nudge A toward B 引導 A 走向 B。"
+     }
+    },
+    "grammar": [
+     {
+      "pt": "so… that…",
+      "zh": "如此…以致於…。",
+      "ex": "have become so cheap that solar now ranks among the least expensive sources of new power"
+     },
+     {
+      "pt": "owe much to",
+      "zh": "大部分要歸功於…。",
+      "ex": "The plunge in cost owes much to economies of scale."
+     },
+     {
+      "pt": "名詞子句 How quickly… 當主詞",
+      "zh": "How quickly storage scales up 當主詞。",
+      "ex": "How quickly storage scales up may ultimately determine how far solar can go."
+     }
+    ],
+    "questions": [
+     {
+      "q": "What largely explains the fall in solar costs?",
+      "opts": [
+       "Economies of scale in manufacturing",
+       "New government taxes",
+       "Fewer installations"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is solar's 'Achilles' heel'?",
+      "opts": [
+       "It does not produce power all the time",
+       "It is too expensive",
+       "It is noisy"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What may decide how far solar can go?",
+      "opts": [
+       "How quickly storage grows",
+       "The color of panels",
+       "The number of deserts"
+      ],
+      "a": 0
+     }
+    ],
+    "keySentences": [
+     {
+      "s": "Solar's Achilles' heel is intermittency.",
+      "target": "intermittency"
+     },
+     {
+      "s": "The plunge in cost owes much to economies of scale.",
+      "target": "plunge"
+     }
+    ],
+    "targetWords": [
+     "niche",
+     "verdict",
+     "plunge"
+    ]
+   },
+   {
+    "id": "c1-2",
+    "level": "C1",
+    "kind": "news",
+    "title": "From Wolf to Companion",
+    "zh": "從狼到夥伴",
+    "source": {
+     "name": "Wikipedia：Dog",
+     "url": "https://en.wikipedia.org/wiki/Dog"
+    },
+    "note": "學習用短文，依參考資料改寫成 C1 程度，延伸閱讀請看來源連結。",
+    "paras": [
+     "Of all the animals humans have tamed, the dog was almost certainly the first. Genetic evidence indicates that dogs diverged from wolves many thousands of years ago, though the precise timing and location remain hotly debated.",
+     "One plausible scenario is that less fearful wolves began scavenging around human camps and gradually became tolerated, then valued, as guards and hunting partners. Over millennia, selective breeding sculpted them into an extraordinary array of breeds suited to herding, guarding, hunting and companionship.",
+     "Their olfactory abilities vastly exceed our own, which is why trained dogs are deployed to locate survivors after disasters, sniff out contraband and, in some studies, detect certain illnesses.",
+     "Equally remarkable is their social intelligence. Dogs follow human pointing gestures more readily than our closest primate relatives do, and they are attuned to our facial expressions. Research has even found that mutual gazing between dogs and their owners raises oxytocin levels in both, echoing a bonding mechanism seen between parents and infants."
+    ],
+    "glossary": {
+     "tame": {
+      "pos": "verb",
+      "ipa": "/teɪm/",
+      "zh": "馴服",
+      "def": "to make a wild animal calm and used to people",
+      "ex": "tame a horse",
+      "g": "animals humans have tamed 人類馴服的動物。"
+     },
+     "diverge": {
+      "pos": "verb",
+      "ipa": "/daɪˈvɝːdʒ/",
+      "zh": "分歧、分化",
+      "def": "to separate and go in different directions",
+      "ex": "Their paths diverged.",
+      "g": "diverge from… 從…分化出來。"
+     },
+     "plausible": {
+      "pos": "adjective",
+      "ipa": "/ˈplɑː.zə.bəl/",
+      "zh": "說得通的",
+      "def": "seeming likely to be true",
+      "ex": "a plausible explanation",
+      "g": "One plausible scenario 一個合理的情境。"
+     },
+     "scavenge": {
+      "pos": "verb",
+      "ipa": "/ˈskæv.ɪndʒ/",
+      "zh": "撿食",
+      "def": "to search for food among waste",
+      "ex": "Birds scavenge for scraps.",
+      "g": "scavenging around… 在…附近找吃的。"
+     },
+     "sculpt": {
+      "pos": "verb",
+      "ipa": "/skʌlpt/",
+      "zh": "塑造",
+      "def": "to shape something carefully",
+      "ex": "sculpt clay",
+      "g": "sculpt A into B 把 A 塑造成 B。"
+     },
+     "olfactory": {
+      "pos": "adjective",
+      "ipa": "/ɑːlˈfæk.tɚ.i/",
+      "zh": "嗅覺的",
+      "def": "connected with the sense of smell",
+      "ex": "olfactory nerves",
+      "g": "olfactory abilities 嗅覺能力。"
+     },
+     "contraband": {
+      "pos": "noun",
+      "ipa": "/ˈkɑːn.trə.bænd/",
+      "zh": "違禁品",
+      "def": "goods brought into a country illegally",
+      "ex": "smuggling contraband",
+      "g": "sniff out contraband 嗅出違禁品。"
+     },
+     "attuned": {
+      "pos": "adjective",
+      "ipa": "/əˈtuːnd/",
+      "zh": "敏感的、熟悉的",
+      "def": "able to understand and react to something",
+      "ex": "attuned to her needs",
+      "g": "be attuned to… 對…敏銳。"
+     }
+    },
+    "grammar": [
+     {
+      "pt": "Of all…, … the first",
+      "zh": "在所有…之中，…是第一個。",
+      "ex": "Of all the animals humans have tamed, the dog was almost certainly the first."
+     },
+     {
+      "pt": "though 讓步",
+      "zh": "雖然…（補充保留意見）。",
+      "ex": "though the precise timing and location remain hotly debated"
+     },
+     {
+      "pt": "倒裝 Equally remarkable is…",
+      "zh": "形容詞補語前置強調。",
+      "ex": "Equally remarkable is their social intelligence."
+     }
+    ],
+    "questions": [
+     {
+      "q": "What does the writer say about when dogs split from wolves?",
+      "opts": [
+       "The exact timing is still debated",
+       "It happened 100 years ago",
+       "It is precisely known"
+      ],
+      "a": 0
+     },
+     {
+      "q": "According to the plausible scenario, how did wolves first approach humans?",
+      "opts": [
+       "By scavenging around human camps",
+       "By being captured as pets",
+       "By hunting humans"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What does the oxytocin research suggest?",
+      "opts": [
+       "Dogs and owners bond in a way similar to parents and infants",
+       "Dogs dislike eye contact",
+       "Only owners benefit"
+      ],
+      "a": 0
+     }
+    ],
+    "keySentences": [
+     {
+      "s": "Of all the animals humans have tamed, the dog was almost certainly the first.",
+      "target": "tamed"
+     },
+     {
+      "s": "Dogs follow human pointing gestures more readily than our closest primate relatives do, and they are attuned to our facial expressions.",
+      "target": "attuned"
+     }
+    ],
+    "targetWords": [
+     "tame",
+     "diverge",
+     "plausible"
+    ]
+   },
+   {
+    "id": "c1-3",
+    "level": "C1",
+    "kind": "news",
+    "title": "Robots Beyond the Assembly Line",
+    "zh": "走出生產線的機器人",
+    "source": {
+     "name": "Wikipedia：Robot",
+     "url": "https://en.wikipedia.org/wiki/Robot"
+    },
+    "note": "學習用短文，依參考資料改寫成 C1 程度，延伸閱讀請看來源連結。",
+    "paras": [
+     "The word 'robot' entered the language through Karel Čapek's 1920 play R.U.R., derived from a Czech term for forced labor, and it has carried an undertone of anxiety ever since. In reality, the robots that first transformed the economy were unglamorous industrial arms, tirelessly welding and painting on automotive assembly lines.",
+     "That industrial base continues to expand, but robots are increasingly migrating into less structured settings. Autonomous mobile robots shuttle goods through warehouses, robotic vacuums navigate cluttered living rooms, and collaborative robots, or 'cobots', are built with sensors that allow them to work beside people without protective cages.",
+     "Each step out of the controlled factory environment is technically demanding, because the real world is unpredictable in ways that a production line is not.",
+     "The perennial question is what all this means for work. Automation undoubtedly displaces certain tasks, and the disruption can be painful for those affected. Yet economic history suggests that technology tends to reshape employment rather than simply erase it, generating demand for new roles in design, maintenance and oversight. Whether workers can make that transition depends heavily on access to retraining."
+    ],
+    "glossary": {
+     "undertone": {
+      "pos": "noun",
+      "ipa": "/ˈʌn.dɚ.toʊn/",
+      "zh": "弦外之音",
+      "def": "a feeling that is present but not obvious",
+      "ex": "an undertone of sadness",
+      "g": "an undertone of anxiety 隱含的焦慮。"
+     },
+     "tirelessly": {
+      "pos": "adverb",
+      "ipa": "/ˈtaɪr.ləs.li/",
+      "zh": "不知疲倦地",
+      "def": "without stopping or getting tired",
+      "ex": "work tirelessly",
+      "g": "tireless + -ly。"
+     },
+     "migrate": {
+      "pos": "verb",
+      "ipa": "/ˈmaɪ.ɡreɪt/",
+      "zh": "遷移、轉移",
+      "def": "to move from one place to another",
+      "ex": "Birds migrate south.",
+      "g": "migrating into… 轉進到…。"
+     },
+     "autonomous": {
+      "pos": "adjective",
+      "ipa": "/ɑːˈtɑː.nə.məs/",
+      "zh": "自主的",
+      "def": "able to act independently",
+      "ex": "autonomous vehicles",
+      "g": "autonomous robots 自主機器人。"
+     },
+     "cluttered": {
+      "pos": "adjective",
+      "ipa": "/ˈklʌt̬.ɚd/",
+      "zh": "雜亂的",
+      "def": "full of things in an untidy way",
+      "ex": "a cluttered desk",
+      "g": "cluttered living rooms 雜亂的客廳。"
+     },
+     "perennial": {
+      "pos": "adjective",
+      "ipa": "/pəˈren.i.əl/",
+      "zh": "長期存在的",
+      "def": "lasting a long time or happening again and again",
+      "ex": "a perennial problem",
+      "g": "The perennial question 老問題。"
+     },
+     "displace": {
+      "pos": "verb",
+      "ipa": "/dɪˈspleɪs/",
+      "zh": "取代",
+      "def": "to take the place of something",
+      "ex": "Machines displaced workers.",
+      "g": "displaces 第三人稱單數。"
+     },
+     "oversight": {
+      "pos": "noun",
+      "ipa": "/ˈoʊ.vɚ.saɪt/",
+      "zh": "監督",
+      "def": "the job of watching that something is done correctly",
+      "ex": "government oversight",
+      "g": "design, maintenance and oversight 設計、維修與監管。"
+     }
+    },
+    "grammar": [
+     {
+      "pt": "過去分詞片語 derived from…",
+      "zh": "補充說明字源。",
+      "ex": "derived from a Czech term for forced labor"
+     },
+     {
+      "pt": "in ways that…",
+      "zh": "以…的方式（關係子句修飾 ways）。",
+      "ex": "the real world is unpredictable in ways that a production line is not"
+     },
+     {
+      "pt": "rather than",
+      "zh": "而不是。",
+      "ex": "technology tends to reshape employment rather than simply erase it"
+     }
+    ],
+    "questions": [
+     {
+      "q": "What were the first robots to transform the economy?",
+      "opts": [
+       "Industrial arms on assembly lines",
+       "Robot vacuums",
+       "Talking humanoids"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Why is moving robots beyond factories difficult?",
+      "opts": [
+       "The real world is unpredictable",
+       "Robots are too small",
+       "Factories do not allow it"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What does successful transition for workers depend on, according to the writer?",
+      "opts": [
+       "Access to retraining",
+       "Banning robots",
+       "Working longer hours"
+      ],
+      "a": 0
+     }
+    ],
+    "keySentences": [
+     {
+      "s": "The perennial question is what all this means for work.",
+      "target": "perennial"
+     },
+     {
+      "s": "Automation undoubtedly displaces certain tasks, and the disruption can be painful for those affected.",
+      "target": "displaces"
+     }
+    ],
+    "targetWords": [
+     "undertone",
+     "tirelessly",
+     "migrate"
+    ]
+   },
+   {
+    "id": "c1-4",
+    "level": "C1",
+    "kind": "ted",
+    "title": "Why Purpose Comes First",
+    "zh": "為什麼使命要放在最前面",
+    "source": {
+     "name": "TED：Simon Sinek, How great leaders inspire action",
+     "url": "https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action"
+    },
+    "note": "內容主題取自 TED 熱門演講。內文為學習用改寫，不是講者原話，請看原演講了解細節。",
+    "paras": [
+     "Simon Sinek's talk on the Golden Circle has become a staple of leadership seminars, largely because it offers a compact answer to a puzzling question: why do some organizations and leaders command loyalty while equally capable competitors do not?",
+     "His model consists of three concentric rings. Every organization knows what it does, and many know how, but surprisingly few can articulate why they exist beyond making money. Sinek contends that inspiring leaders communicate from the inside out, leading with conviction and letting products serve as proof of that belief.",
+     "He illustrates the point with Apple, whose marketing foregrounds a challenge to the status quo, and with the Wright brothers, who were driven by purpose rather than by money or prestige.",
+     "Most memorably, he notes that Martin Luther King Jr. mobilized crowds by articulating a dream, not by presenting a plan. Sinek links this to the brain's limbic system, which governs feelings and decisions. His neuroscience has been criticized as oversimplified, yet the practical takeaway remains persuasive: people rally around shared beliefs more readily than around specifications."
+    ],
+    "glossary": {
+     "staple": {
+      "pos": "noun",
+      "ipa": "/ˈsteɪ.pəl/",
+      "zh": "主要部分、必備",
+      "def": "something used or seen very often",
+      "ex": "Rice is a staple food.",
+      "g": "a staple of… …的固定內容。"
+     },
+     "compact": {
+      "pos": "adjective",
+      "ipa": "/kəmˈpækt/",
+      "zh": "簡潔的",
+      "def": "small and well organized",
+      "ex": "a compact summary",
+      "g": "a compact answer 簡潔的答案。"
+     },
+     "concentric": {
+      "pos": "adjective",
+      "ipa": "/kənˈsen.trɪk/",
+      "zh": "同心的",
+      "def": "having the same center",
+      "ex": "concentric circles",
+      "g": "concentric rings 同心圓環。"
+     },
+     "articulate": {
+      "pos": "verb",
+      "ipa": "/ɑːrˈtɪk.jə.leɪt/",
+      "zh": "清楚表達",
+      "def": "to express clearly in words",
+      "ex": "articulate your ideas",
+      "g": "articulate why… 說清楚為何…。"
+     },
+     "contend": {
+      "pos": "verb",
+      "ipa": "/kənˈtend/",
+      "zh": "主張",
+      "def": "to say that something is true",
+      "ex": "She contends that…",
+      "g": "contend that + 子句。"
+     },
+     "conviction": {
+      "pos": "noun",
+      "ipa": "/kənˈvɪk.ʃən/",
+      "zh": "信念",
+      "def": "a strong belief",
+      "ex": "speak with conviction",
+      "g": "leading with conviction 以信念領導。"
+     },
+     "foreground": {
+      "pos": "verb",
+      "ipa": "/ˈfɔːr.ɡraʊnd/",
+      "zh": "突顯",
+      "def": "to make something the most important part",
+      "ex": "The report foregrounds safety.",
+      "g": "foregrounds 第三人稱單數。"
+     },
+     "rally": {
+      "pos": "verb",
+      "ipa": "/ˈræl.i/",
+      "zh": "團結、集結",
+      "def": "to come together to support something",
+      "ex": "rally around a leader",
+      "g": "rally around… 團結在…周圍。"
+     }
+    },
+    "grammar": [
+     {
+      "pt": "while 表對比",
+      "zh": "而…（對比兩種組織）。",
+      "ex": "why do some organizations and leaders command loyalty while equally capable competitors do not"
+     },
+     {
+      "pt": "letting + 受詞 + 原形",
+      "zh": "分詞構句：並讓…。",
+      "ex": "letting products serve as proof of that belief"
+     },
+     {
+      "pt": "more readily than…",
+      "zh": "比…更容易。",
+      "ex": "people rally around shared beliefs more readily than around specifications"
+     }
+    ],
+    "questions": [
+     {
+      "q": "What do surprisingly few organizations know, according to Sinek?",
+      "opts": [
+       "Why they exist beyond making money",
+       "What products they sell",
+       "How to make products"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What criticism of Sinek's talk does the writer mention?",
+      "opts": [
+       "His neuroscience is oversimplified",
+       "His examples are all fictional",
+       "It is too long"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the practical takeaway?",
+      "opts": [
+       "People unite around shared beliefs more than product details",
+       "Products matter more than beliefs",
+       "Plans are more inspiring than dreams"
+      ],
+      "a": 0
+     }
+    ],
+    "keySentences": [
+     {
+      "s": "His model consists of three concentric rings.",
+      "target": "concentric"
+     },
+     {
+      "s": "mobilized crowds by articulating a dream, not by presenting a plan.",
+      "target": "articulating"
+     }
+    ],
+    "targetWords": [
+     "staple",
+     "compact",
+     "concentric"
+    ]
+   }
+  ]
+ }
+}
